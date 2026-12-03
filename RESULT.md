@@ -1,6 +1,6 @@
 # Satz 3 – result of the sealed run
 
-Run: 4 December 2026, 23:54–00:17 CET, once, on the drawn `tasks.json` (sha256 7fb3207f…), run script = sealed `ANNEX_RUN`
+Run: 3/4 December 2026, 23:54–00:17 CET, once, on the drawn `tasks.json` (sha256 7fb3207f…), run script = sealed `ANNEX_RUN`
 (78b2c76d…, hash printed at the top of `run.log`). 243 tasks drawn, 140 valid (97 wrong capital, 6 country said).
 
 | Comparison | discordant pairs | exact one-sided p | bound 1/8000 |
