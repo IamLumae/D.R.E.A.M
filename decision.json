@@ -1,0 +1,48 @@
+{
+ "z": 1,
+ "q": 8000,
+ "vergleiche": [
+  [
+   "V1 vector: own country vs. swapped country",
+   "v_eigen",
+   "v_fremd"
+  ],
+  [
+   "V2 vector: own country vs. the model's own output",
+   "v_eigen",
+   "v_ausgabe"
+  ],
+  [
+   "V3 vector: bridge vs. same city without bridge",
+   "v_eigen",
+   "v_kontrolle"
+  ],
+  [
+   "Z1 switching off the country's writers costs the answer, vs. equally strong neurons",
+   "z1_land",
+   "z1_gleich"
+  ],
+  [
+   "Z2 switching off the country's writers erases it from the vector, vs. equally strong neurons",
+   "z2_land_gleich",
+   "z2_gleich_land"
+  ],
+  [
+   "Z3 switching off the country's writers erases it from the vector, vs. another country's writers",
+   "z2_land_fremd",
+   "z2_fremd_land"
+  ]
+ ],
+ "lean_felder": [
+  "v_eigen",
+  "v_fremd",
+  "v_ausgabe",
+  "v_kontrolle",
+  "z1_land",
+  "z1_gleich",
+  "z2_land_gleich",
+  "z2_gleich_land",
+  "z2_land_fremd",
+  "z2_fremd_land"
+ ]
+}
