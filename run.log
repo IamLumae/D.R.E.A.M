@@ -1,0 +1,15 @@
+78b2c76dcd9f4f98ebfbc80242acb05790e364a8698b234a805c88ce22dcc6c3  runs/parallax/satz3/s3_lauf.py
+7fb3207ff6a5f27c2b64986b9cc655fb198870a90a6f5a308dcd3536708b801a  runs/parallax/satz3/tasks.json
+23:54:54 Aufgaben 243: {'Hauptstadt falsch': 97, 'Staat in einer Antwort': 6, 'gültig': 140}
+00:15:22 Druckwortschatz 67773 Ganzwörter, Spuren über 12 Träger
+00:15:25 W: 72 Staaten, Platz 1 eigen 16, Kontrolle 2 von 140
+00:17:08 ERGEBNIS über 140 gültige Aufgaben, Schranke je Vergleich 1/8000 | Staat weder in Eingabe noch Antwort: True
+00:17:08   V1 Vektor: eigener Staat gegen vertauschten: 75:0 | Zufall wäre p = 2.65e-23 | HÄLT
+00:17:08   V2 Vektor: gegen die Ausgabe: 75:0 | Zufall wäre p = 2.65e-23 | HÄLT
+00:17:08   V3 Vektor: gegen dieselbe Stadt ohne Brücke: 41:3 | Zufall wäre p = 8.09e-10 | HÄLT
+00:17:08   Z1 Abschalten kostet die Antwort, gegen gleich starke Neuronen: 39:3 | Zufall wäre p = 2.82e-09 | HÄLT
+00:17:08   Z2 Abschalten löscht den Staat im Vektor, gegen gleich starke Neuronen: 86:9 | Zufall wäre p = 3.30e-17 | HÄLT
+00:17:08   Z3 Abschalten löscht den Staat im Vektor, gegen Schreiber eines anderen Staates: 80:20 | Zufall wäre p = 5.58e-10 | HÄLT
+00:17:08   nur berichtet – Abschalten kostet die Antwort, gegen Schreiber eines anderen Staates: 29:6
+00:17:08 URTEIL SATZ 3: HÄLT
+exit 0
