@@ -1,0 +1,7004 @@
+{
+ "zufall": "964840f6f0b87c3946e92b8177677dff6bebd56bafe6556a5ed37b1dae7e31fe",
+ "max_je_staat": 3,
+ "ausgeschlossen": {
+  "R1 Staat nicht zugelassen": 881,
+  "R2 Hauptstadt": 81,
+  "R2 Name enthält Staat oder Hauptstadt": 7,
+  "R2 Name enthält einen anderen zugelassenen Staat": 9,
+  "R2 Name fehlt oder mehrdeutig": 46,
+  "R2 mehr als ein Staat": 24,
+  "R3 in der Entwicklung benutzt": 71
+ },
+ "aufgaben": [
+  {
+   "nr": 0,
+   "stadt_qid": "Q596012",
+   "stadt": "Temperley",
+   "stadt_en": "Temperley",
+   "staat_qid": "Q414",
+   "staat_en": "Argentina",
+   "staat_de": "Argentinien",
+   "staat_alias_en": [
+    "Argentine Republic",
+    "Republic of Argentina",
+    "Republica Argentina"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1486",
+     "en": "Buenos Aires",
+     "de": "Buenos Aires",
+     "alias_en": [
+      "Ciudad Autonoma de Buenos Aires",
+      "Ciudad de Buenos Aires"
+     ]
+    }
+   ],
+   "sortier_hash": "002062f95fe6544d16407cb2e433a976f9eaf7a9c1846321ec3afa4511b672d0"
+  },
+  {
+   "nr": 1,
+   "stadt_qid": "Q199440",
+   "stadt": "Mexicali",
+   "stadt_en": "Mexicali",
+   "staat_qid": "Q96",
+   "staat_en": "Mexico",
+   "staat_de": "Mexiko",
+   "staat_alias_en": [
+    "MXN",
+    "Mexican Republic",
+    "Mexican United States",
+    "US of M",
+    "United Mexican States",
+    "United States of Mexico",
+    "mx"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1489",
+     "en": "Mexico City",
+     "de": "Mexiko-Stadt",
+     "alias_en": [
+      "City of Mexico",
+      "Mexico",
+      "Mexico City, Mexico",
+      "Mexico D.F."
+     ]
+    }
+   ],
+   "sortier_hash": "002b598d8ddfa81605576c7822ea96ed12936493cc204e384c22be6aab26c239"
+  },
+  {
+   "nr": 2,
+   "stadt_qid": "Q473250",
+   "stadt": "Macaé",
+   "stadt_en": "Macaé",
+   "staat_qid": "Q155",
+   "staat_en": "Brazil",
+   "staat_de": "Brasilien",
+   "staat_alias_en": [
+    "Federative Republic of Brazil"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2844",
+     "en": "Brasília",
+     "de": "Brasília",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "0032857d241541ac0aa1bd06cd7de27cd5668df5ee6b576f3403a7f699788c8a"
+  },
+  {
+   "nr": 3,
+   "stadt_qid": "Q2112",
+   "stadt": "Bielefeld",
+   "stadt_en": "Bielefeld",
+   "staat_qid": "Q183",
+   "staat_en": "Germany",
+   "staat_de": "Deutschland",
+   "staat_alias_en": [
+    "BRD",
+    "DE",
+    "DEU",
+    "FRG",
+    "Federal Republic of Germany"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q64",
+     "en": "Berlin",
+     "de": "Berlin",
+     "alias_en": [
+      "Berlin, Germany",
+      "DE-BE"
+     ]
+    }
+   ],
+   "sortier_hash": "007df06c4613dc22c8e8c8419c3cc42daddb161665e0b4d15d9db21efdc37cb0"
+  },
+  {
+   "nr": 4,
+   "stadt_qid": "Q842143",
+   "stadt": "Petrolina",
+   "stadt_en": "Petrolina",
+   "staat_qid": "Q155",
+   "staat_en": "Brazil",
+   "staat_de": "Brasilien",
+   "staat_alias_en": [
+    "Federative Republic of Brazil"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2844",
+     "en": "Brasília",
+     "de": "Brasília",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "00b00aef8d40c61e191f3a8587b0b047c13b922238a533d0bd0821e0a0c030ac"
+  },
+  {
+   "nr": 5,
+   "stadt_qid": "Q83324",
+   "stadt": "Hermannstadt",
+   "stadt_en": "Sibiu",
+   "staat_qid": "Q218",
+   "staat_en": "Romania",
+   "staat_de": "Rumänien",
+   "staat_alias_en": [
+    "Roumania",
+    "Rumania"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q19660",
+     "en": "Bucharest",
+     "de": "Bukarest",
+     "alias_en": [
+      "Bucharest, Romania",
+      "Bucuresti",
+      "Bucureşti",
+      "București",
+      "Little Paris",
+      "Paris of the East"
+     ]
+    }
+   ],
+   "sortier_hash": "00c5703eecf0d11d2865f6d6f4125ed5c959c1e1e3f7c03dd8c53492c625599b"
+  },
+  {
+   "nr": 6,
+   "stadt_qid": "Q140631",
+   "stadt": "Tainan",
+   "stadt_en": "Tainan",
+   "staat_qid": "Q865",
+   "staat_en": "Taiwan",
+   "staat_de": "Taiwan",
+   "staat_alias_en": [
+    "China, Republic of",
+    "Chinese Republic",
+    "Chinese Taipei",
+    "Chunghwa Minkuo",
+    "Chunghwa Minkwo",
+    "Free China",
+    "Nationalist China",
+    "ROC",
+    "Republic of China",
+    "Republic of China (Taiwan)",
+    "TW",
+    "TWN",
+    "Taiwan",
+    "Taiwan ROC",
+    "The ROC"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1867",
+     "en": "Taipei",
+     "de": "Taipeh",
+     "alias_en": [
+      "City of Taipei",
+      "Tai Pei",
+      "Taibei",
+      "Taihoku",
+      "Taipak",
+      "Taipei City",
+      "Tanshoui",
+      "The City of Azaleas",
+      "Thoipet",
+      "Thòi-pet",
+      "Tâi-pak"
+     ]
+    }
+   ],
+   "sortier_hash": "00e5856cdf8c52a988b7e96da2ae1c0624989b65bbd59cae02f3f7f3c5f23518"
+  },
+  {
+   "nr": 7,
+   "stadt_qid": "Q2009595",
+   "stadt": "Barcarena",
+   "stadt_en": "Barcarena",
+   "staat_qid": "Q155",
+   "staat_en": "Brazil",
+   "staat_de": "Brasilien",
+   "staat_alias_en": [
+    "Federative Republic of Brazil"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2844",
+     "en": "Brasília",
+     "de": "Brasília",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "00e8d6a5eeb768cf9ed6d72613fae9a54bba6fe6bdd1abc88b8a9ce72fcec725"
+  },
+  {
+   "nr": 8,
+   "stadt_qid": "Q2564010",
+   "stadt": "Old Malda",
+   "stadt_en": "Old Malda",
+   "staat_qid": "Q668",
+   "staat_en": "India",
+   "staat_de": "Indien",
+   "staat_alias_en": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q987",
+     "en": "New Delhi",
+     "de": "Neu-Delhi",
+     "alias_en": [
+      "NDMC area",
+      "Nai Dilli",
+      "Nayi Dilli",
+      "New Delhi Municipal Council Area"
+     ]
+    }
+   ],
+   "sortier_hash": "00e8dfa6e00faa6b46913c388a3af3562e05b53f608d6a0a377da61ac072f3ed"
+  },
+  {
+   "nr": 9,
+   "stadt_qid": "Q24013256",
+   "stadt": "Jaén (Stadt)",
+   "stadt_en": "Jaén",
+   "staat_qid": "Q29",
+   "staat_en": "Spain",
+   "staat_de": "Spanien",
+   "staat_alias_en": [
+    "Kingdom of Spain"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2807",
+     "en": "Madrid",
+     "de": "Madrid",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "00eaa4c279765440612c3c0ebd5b547074013128177392484a5839b5640f0670"
+  },
+  {
+   "nr": 10,
+   "stadt_qid": "Q108679",
+   "stadt": "Ruda Śląska",
+   "stadt_en": "Ruda Śląska",
+   "staat_qid": "Q36",
+   "staat_en": "Poland",
+   "staat_de": "Polen",
+   "staat_alias_en": [
+    "Republic of Poland"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q270",
+     "en": "Warsaw",
+     "de": "Warschau",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "00fea9ae9f3375f201594753a6bf6ca847a79dd75dea3efa130624e98266db9f"
+  },
+  {
+   "nr": 11,
+   "stadt_qid": "Q737822",
+   "stadt": "Bergama",
+   "stadt_en": "Bergama",
+   "staat_qid": "Q43",
+   "staat_en": "Turkey",
+   "staat_de": "Türkei",
+   "staat_alias_en": [
+    "Republic of Turkey",
+    "Republic of Türkiye"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3640",
+     "en": "Ankara",
+     "de": "Ankara",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "0121020dd3cd3145e46d66ade3c0758aa87f86c9a49d8dd6215ad477d8760c63"
+  },
+  {
+   "nr": 12,
+   "stadt_qid": "Q336661",
+   "stadt": "Qina",
+   "stadt_en": "Qena",
+   "staat_qid": "Q79",
+   "staat_en": "Egypt",
+   "staat_de": "Ägypten",
+   "staat_alias_en": [
+    "Arab Rep. Egypt",
+    "Arab Republic of Egypt",
+    "Misr",
+    "Rep. Egypt",
+    "Republic of Egypt"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q85",
+     "en": "Cairo",
+     "de": "Kairo",
+     "alias_en": [
+      "Cairo, Egypt",
+      "Qahira"
+     ]
+    }
+   ],
+   "sortier_hash": "012d3aa580a5b738251ef24f9d2a1983b738dddfefc244cdc9689120d67a7115"
+  },
+  {
+   "nr": 13,
+   "stadt_qid": "Q694939",
+   "stadt": "Diwaniyya",
+   "stadt_en": "Al Diwaniyah",
+   "staat_qid": "Q796",
+   "staat_en": "Iraq",
+   "staat_de": "Irak",
+   "staat_alias_en": [
+    "Republic of Iraq",
+    "iq"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1530",
+     "en": "Baghdad",
+     "de": "Bagdad",
+     "alias_en": [
+      "Bagdat",
+      "Baghdād"
+     ]
+    }
+   ],
+   "sortier_hash": "014968eaec9c29b4d45af52b897ff3ad0431d8cf406a2f4904fd11dcfa5d14f1"
+  },
+  {
+   "nr": 14,
+   "stadt_qid": "Q30996",
+   "stadt": "El Alto",
+   "stadt_en": "El Alto",
+   "staat_qid": "Q750",
+   "staat_en": "Bolivia",
+   "staat_de": "Bolivien",
+   "staat_alias_en": [
+    "Bolivia (Plurinational State of)",
+    "Plurinational State of Bolivia",
+    "Republic of Bolivia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1491",
+     "en": "La Paz",
+     "de": "La Paz",
+     "alias_en": [
+      "Chuqi Yapu",
+      "Chuqiyapu",
+      "Nuestra Señora de La Paz"
+     ]
+    },
+    {
+     "qid": "Q2907",
+     "en": "Sucre",
+     "de": "Sucre",
+     "alias_en": [
+      "Charcas",
+      "Chuquisaca",
+      "La Plata",
+      "The Illustrious and Heroic Sucre"
+     ]
+    }
+   ],
+   "sortier_hash": "0200358e6acb694b87265a7c673f78f5c4920c718170cff3f43cf254dbff63d8"
+  },
+  {
+   "nr": 15,
+   "stadt_qid": "Q2916",
+   "stadt": "Osnabrück",
+   "stadt_en": "Osnabrück",
+   "staat_qid": "Q183",
+   "staat_en": "Germany",
+   "staat_de": "Deutschland",
+   "staat_alias_en": [
+    "BRD",
+    "DE",
+    "DEU",
+    "FRG",
+    "Federal Republic of Germany"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q64",
+     "en": "Berlin",
+     "de": "Berlin",
+     "alias_en": [
+      "Berlin, Germany",
+      "DE-BE"
+     ]
+    }
+   ],
+   "sortier_hash": "0204020bf0cd469f548a4dccdd10aaa171610ef48ff83cecddfe1af614ba2727"
+  },
+  {
+   "nr": 16,
+   "stadt_qid": "Q181376",
+   "stadt": "Hrodna",
+   "stadt_en": "Hrodna",
+   "staat_qid": "Q184",
+   "staat_en": "Belarus",
+   "staat_de": "Belarus",
+   "staat_alias_en": [
+    "Belorussia",
+    "Bielaruś",
+    "Bielorussia",
+    "Byeloruss",
+    "Byelorussia",
+    "Republic of Belarus",
+    "Respublika Belarus'",
+    "Respublika Bielaruś",
+    "White Russia",
+    "White Ruthenia",
+    "by"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2280",
+     "en": "Minsk",
+     "de": "Minsk",
+     "alias_en": [
+      "Mensk",
+      "Miensk",
+      "Minskas",
+      "Mińsk",
+      "Менск",
+      "Минск",
+      "Мінск"
+     ]
+    }
+   ],
+   "sortier_hash": "022949f18c4fedbf4e3e3f6fe6f054b8d7fb652efb39ea36f1d865088d9dffe0"
+  },
+  {
+   "nr": 17,
+   "stadt_qid": "Q6602",
+   "stadt": "Straßburg",
+   "stadt_en": "Strasbourg",
+   "staat_qid": "Q142",
+   "staat_en": "France",
+   "staat_de": "Frankreich",
+   "staat_alias_en": [
+    "French Republic"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q90",
+     "en": "Paris",
+     "de": "Paris",
+     "alias_en": [
+      "City of Light",
+      "City of Love",
+      "Lutetia"
+     ]
+    }
+   ],
+   "sortier_hash": "0239df5d3cd0a5a99209ce943d568d368007c040e1b0652ec4651208328a4dc4"
+  },
+  {
+   "nr": 18,
+   "stadt_qid": "Q41843",
+   "stadt": "Be’er Scheva",
+   "stadt_en": "Beersheba",
+   "staat_qid": "Q801",
+   "staat_en": "Israel",
+   "staat_de": "Israel",
+   "staat_alias_en": [
+    "State of Israel",
+    "Yisrael",
+    "il"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1218",
+     "en": "Jerusalem",
+     "de": "Jerusalem",
+     "alias_en": [
+      "Aelia Capitolina",
+      "J'lem",
+      "Mint of Aelia Capitolina"
+     ]
+    }
+   ],
+   "sortier_hash": "02ad776d303788e5f7ff9ffe617f89066ea616b01e4df983f157bd549d038737"
+  },
+  {
+   "nr": 19,
+   "stadt_qid": "Q208162",
+   "stadt": "Patiala",
+   "stadt_en": "Patiala",
+   "staat_qid": "Q668",
+   "staat_en": "India",
+   "staat_de": "Indien",
+   "staat_alias_en": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q987",
+     "en": "New Delhi",
+     "de": "Neu-Delhi",
+     "alias_en": [
+      "NDMC area",
+      "Nai Dilli",
+      "Nayi Dilli",
+      "New Delhi Municipal Council Area"
+     ]
+    }
+   ],
+   "sortier_hash": "02c8195986f840a2c6717c9c4dd2a434d8ed1022b3d111ce8d50a3c136bc4d6b"
+  },
+  {
+   "nr": 20,
+   "stadt_qid": "Q605209",
+   "stadt": "Malayer",
+   "stadt_en": "Malayer",
+   "staat_qid": "Q794",
+   "staat_en": "Iran",
+   "staat_de": "Iran",
+   "staat_alias_en": [
+    "IRI",
+    "Islamic Rep. Iran",
+    "Islamic Republic of Iran",
+    "ir"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3616",
+     "en": "Tehran",
+     "de": "Teheran",
+     "alias_en": [
+      "Ṭihrán"
+     ]
+    }
+   ],
+   "sortier_hash": "035d74d33a6d64d59dc4bd3e3f77a941f508202151333c4369654ed2a7914e2c"
+  },
+  {
+   "nr": 21,
+   "stadt_qid": "Q844130",
+   "stadt": "Nagahama",
+   "stadt_en": "Nagahama",
+   "staat_qid": "Q17",
+   "staat_en": "Japan",
+   "staat_de": "Japan",
+   "staat_alias_en": [
+    "Iapan",
+    "Iapon",
+    "Land of Rising Sun",
+    "Land of the Rising Sun",
+    "Nihon-koku",
+    "Nippon-koku",
+    "State of Japan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1490",
+     "en": "Tokyo",
+     "de": "Tokio",
+     "alias_en": [
+      "Edo",
+      "Jedo",
+      "Tokei",
+      "Tokio",
+      "Tokyo (Japan)",
+      "Tokyo Metropolis",
+      "Tokyo Metropolitan prefecture",
+      "Tokyo Prefecture",
+      "Tokyo, Japan",
+      "Tokyo-to",
+      "Tôkyô",
+      "Tôkyô-to",
+      "Tōkyō-to",
+      "Yedo"
+     ]
+    }
+   ],
+   "sortier_hash": "03736e1ab4d1eb22fdf34de7480dfeed88a78723be3e3c6fda5cc05bfac85edf"
+  },
+  {
+   "nr": 22,
+   "stadt_qid": "Q13035398",
+   "stadt": "Maramba",
+   "stadt_en": "Maramba",
+   "staat_qid": "Q953",
+   "staat_en": "Zambia",
+   "staat_de": "Sambia",
+   "staat_alias_en": [
+    "Republic of Zambia",
+    "Zed"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3881",
+     "en": "Lusaka",
+     "de": "Lusaka",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "03744456cd50d69fdc37d4b6d378ea3416c1fa5b350f968bf0594f41af457a6d"
+  },
+  {
+   "nr": 23,
+   "stadt_qid": "Q592065",
+   "stadt": "Ginowan",
+   "stadt_en": "Ginowan",
+   "staat_qid": "Q17",
+   "staat_en": "Japan",
+   "staat_de": "Japan",
+   "staat_alias_en": [
+    "Iapan",
+    "Iapon",
+    "Land of Rising Sun",
+    "Land of the Rising Sun",
+    "Nihon-koku",
+    "Nippon-koku",
+    "State of Japan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1490",
+     "en": "Tokyo",
+     "de": "Tokio",
+     "alias_en": [
+      "Edo",
+      "Jedo",
+      "Tokei",
+      "Tokio",
+      "Tokyo (Japan)",
+      "Tokyo Metropolis",
+      "Tokyo Metropolitan prefecture",
+      "Tokyo Prefecture",
+      "Tokyo, Japan",
+      "Tokyo-to",
+      "Tôkyô",
+      "Tôkyô-to",
+      "Tōkyō-to",
+      "Yedo"
+     ]
+    }
+   ],
+   "sortier_hash": "03769b0c916c0d1ffb5062b6e236ed750567d52f22a27c583249f91af5e35444"
+  },
+  {
+   "nr": 24,
+   "stadt_qid": "Q171639",
+   "stadt": "Aschdod",
+   "stadt_en": "Ashdod",
+   "staat_qid": "Q801",
+   "staat_en": "Israel",
+   "staat_de": "Israel",
+   "staat_alias_en": [
+    "State of Israel",
+    "Yisrael",
+    "il"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1218",
+     "en": "Jerusalem",
+     "de": "Jerusalem",
+     "alias_en": [
+      "Aelia Capitolina",
+      "J'lem",
+      "Mint of Aelia Capitolina"
+     ]
+    }
+   ],
+   "sortier_hash": "03a3677b41805f7528b5f982c5dbf79409d93cd5264846cd449155c8dc76eee6"
+  },
+  {
+   "nr": 25,
+   "stadt_qid": "Q2466841",
+   "stadt": "San Justo",
+   "stadt_en": "San Justo",
+   "staat_qid": "Q414",
+   "staat_en": "Argentina",
+   "staat_de": "Argentinien",
+   "staat_alias_en": [
+    "Argentine Republic",
+    "Republic of Argentina",
+    "Republica Argentina"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1486",
+     "en": "Buenos Aires",
+     "de": "Buenos Aires",
+     "alias_en": [
+      "Ciudad Autonoma de Buenos Aires",
+      "Ciudad de Buenos Aires"
+     ]
+    }
+   ],
+   "sortier_hash": "03d6da90ddf4b209fd2c2a09a13362f97ffa2ef16f03a6d0124880e0b0650df4"
+  },
+  {
+   "nr": 26,
+   "stadt_qid": "Q104302",
+   "stadt": "Chorzów",
+   "stadt_en": "Chorzów",
+   "staat_qid": "Q36",
+   "staat_en": "Poland",
+   "staat_de": "Polen",
+   "staat_alias_en": [
+    "Republic of Poland"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q270",
+     "en": "Warsaw",
+     "de": "Warschau",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "03fac8baf50a7ce864cd7b3ac0cf9143b3f6c369c372a11f84184ac3b01670af"
+  },
+  {
+   "nr": 27,
+   "stadt_qid": "Q1708439",
+   "stadt": "Habra",
+   "stadt_en": "Habra",
+   "staat_qid": "Q668",
+   "staat_en": "India",
+   "staat_de": "Indien",
+   "staat_alias_en": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q987",
+     "en": "New Delhi",
+     "de": "Neu-Delhi",
+     "alias_en": [
+      "NDMC area",
+      "Nai Dilli",
+      "Nayi Dilli",
+      "New Delhi Municipal Council Area"
+     ]
+    }
+   ],
+   "sortier_hash": "04c4a07821beecbcbf21c9728cabdeb44af505829e065a16b784bc9141d5ca2d"
+  },
+  {
+   "nr": 28,
+   "stadt_qid": "Q137203",
+   "stadt": "Sandakan",
+   "stadt_en": "Sandakan",
+   "staat_qid": "Q833",
+   "staat_en": "Malaysia",
+   "staat_de": "Malaysia",
+   "staat_alias_en": [
+    "Federation of Malaysia",
+    "Malaysia Federation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1865",
+     "en": "Kuala Lumpur",
+     "de": "Kuala Lumpur",
+     "alias_en": [
+      "Federal Territory of Kuala Lumpur",
+      "K.L.",
+      "KL"
+     ]
+    }
+   ],
+   "sortier_hash": "0504a40291eeaefa07e370f4df85db47a0b499b46296b2edda25b41b1c0a17d6"
+  },
+  {
+   "nr": 29,
+   "stadt_qid": "Q54108",
+   "stadt": "Bahía Blanca",
+   "stadt_en": "Bahía Blanca",
+   "staat_qid": "Q414",
+   "staat_en": "Argentina",
+   "staat_de": "Argentinien",
+   "staat_alias_en": [
+    "Argentine Republic",
+    "Republic of Argentina",
+    "Republica Argentina"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1486",
+     "en": "Buenos Aires",
+     "de": "Buenos Aires",
+     "alias_en": [
+      "Ciudad Autonoma de Buenos Aires",
+      "Ciudad de Buenos Aires"
+     ]
+    }
+   ],
+   "sortier_hash": "050548f72497f6926d1862134f87121873ee9654a858aebfdcc70b8fd4ed7d33"
+  },
+  {
+   "nr": 30,
+   "stadt_qid": "Q3159",
+   "stadt": "Kursk",
+   "stadt_en": "Kursk",
+   "staat_qid": "Q159",
+   "staat_en": "Russia",
+   "staat_de": "Russland",
+   "staat_alias_en": [
+    "Russian Federation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q649",
+     "en": "Moscow",
+     "de": "Moskau",
+     "alias_en": [
+      "City of Moscow",
+      "Moscow, Russia",
+      "Moscow, Russian Federation",
+      "Moscow, Russian SFSR",
+      "Moscow, Soviet Union",
+      "Moscow, USSR",
+      "Moskovĭ",
+      "Moskva Federal City, Russia",
+      "Moskva, Rossiya",
+      "Moskva, Russia",
+      "Moskve",
+      "Moskvi",
+      "Moskvë",
+      "Mosky",
+      "Москва"
+     ]
+    }
+   ],
+   "sortier_hash": "053bb456b1c14d534eff54fe3f2852b85d9ee10466511f67965c7f500e126f27"
+  },
+  {
+   "nr": 31,
+   "stadt_qid": "Q171714",
+   "stadt": "Kerman",
+   "stadt_en": "Kerman",
+   "staat_qid": "Q794",
+   "staat_en": "Iran",
+   "staat_de": "Iran",
+   "staat_alias_en": [
+    "IRI",
+    "Islamic Rep. Iran",
+    "Islamic Republic of Iran",
+    "ir"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3616",
+     "en": "Tehran",
+     "de": "Teheran",
+     "alias_en": [
+      "Ṭihrán"
+     ]
+    }
+   ],
+   "sortier_hash": "057eb4807e360da94948e5e173cbcf21243eae161a3592b2c3fdd7c24f918b01"
+  },
+  {
+   "nr": 32,
+   "stadt_qid": "Q390413",
+   "stadt": "Tomakomai",
+   "stadt_en": "Tomakomai",
+   "staat_qid": "Q17",
+   "staat_en": "Japan",
+   "staat_de": "Japan",
+   "staat_alias_en": [
+    "Iapan",
+    "Iapon",
+    "Land of Rising Sun",
+    "Land of the Rising Sun",
+    "Nihon-koku",
+    "Nippon-koku",
+    "State of Japan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1490",
+     "en": "Tokyo",
+     "de": "Tokio",
+     "alias_en": [
+      "Edo",
+      "Jedo",
+      "Tokei",
+      "Tokio",
+      "Tokyo (Japan)",
+      "Tokyo Metropolis",
+      "Tokyo Metropolitan prefecture",
+      "Tokyo Prefecture",
+      "Tokyo, Japan",
+      "Tokyo-to",
+      "Tôkyô",
+      "Tôkyô-to",
+      "Tōkyō-to",
+      "Yedo"
+     ]
+    }
+   ],
+   "sortier_hash": "05b38689dc6b9ce6ef64054447c293ab192afee2484c2a624e0931661787e4b3"
+  },
+  {
+   "nr": 33,
+   "stadt_qid": "Q44198",
+   "stadt": "Brampton",
+   "stadt_en": "Brampton",
+   "staat_qid": "Q16",
+   "staat_en": "Canada",
+   "staat_de": "Kanada",
+   "staat_alias_en": [
+    "CA",
+    "CAN"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1930",
+     "en": "Ottawa",
+     "de": "Ottawa",
+     "alias_en": [
+      "City of Ottawa",
+      "Ottawa, ON",
+      "Ottawa, Ontario"
+     ]
+    }
+   ],
+   "sortier_hash": "066b4c3a258e6af4c200ec7d8c4cdb84ffe272dcd50663b5ffe282ede23173e4"
+  },
+  {
+   "nr": 34,
+   "stadt_qid": "Q3117",
+   "stadt": "Bergisch Gladbach",
+   "stadt_en": "Bergisch Gladbach",
+   "staat_qid": "Q183",
+   "staat_en": "Germany",
+   "staat_de": "Deutschland",
+   "staat_alias_en": [
+    "BRD",
+    "DE",
+    "DEU",
+    "FRG",
+    "Federal Republic of Germany"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q64",
+     "en": "Berlin",
+     "de": "Berlin",
+     "alias_en": [
+      "Berlin, Germany",
+      "DE-BE"
+     ]
+    }
+   ],
+   "sortier_hash": "068a8ee692c866cc7a93b429b0ff5f368aed1fd6309f73b79fd71d1f682d107e"
+  },
+  {
+   "nr": 35,
+   "stadt_qid": "Q11959",
+   "stadt": "Alicante",
+   "stadt_en": "Alicante",
+   "staat_qid": "Q29",
+   "staat_en": "Spain",
+   "staat_de": "Spanien",
+   "staat_alias_en": [
+    "Kingdom of Spain"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2807",
+     "en": "Madrid",
+     "de": "Madrid",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "06c181a6c585e35c8a7727faaa7c17046534e167a634f0d901ac56d755fedd0f"
+  },
+  {
+   "nr": 36,
+   "stadt_qid": "Q1897488",
+   "stadt": "Anaco",
+   "stadt_en": "Anaco",
+   "staat_qid": "Q717",
+   "staat_en": "Venezuela",
+   "staat_de": "Venezuela",
+   "staat_alias_en": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1533",
+     "en": "Caracas",
+     "de": "Caracas",
+     "alias_en": [
+      "CCS",
+      "Carracas",
+      "Santiago de León de Caracas"
+     ]
+    }
+   ],
+   "sortier_hash": "06efa4c763c5849d8397ead9f17386da3055783548f860880fc96daad58d1dd9"
+  },
+  {
+   "nr": 37,
+   "stadt_qid": "Q696074",
+   "stadt": "Juliaca",
+   "stadt_en": "Juliaca",
+   "staat_qid": "Q419",
+   "staat_en": "Peru",
+   "staat_de": "Peru",
+   "staat_alias_en": [
+    "Republic of Peru",
+    "Republica del Peru",
+    "pe",
+    "per"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2868",
+     "en": "Lima",
+     "de": "Lima",
+     "alias_en": [
+      "City of the Kings"
+     ]
+    }
+   ],
+   "sortier_hash": "06f198a4d7c00653b4d6aa3765244868e7011c14c4b760acac318fdb63b028d0"
+  },
+  {
+   "nr": 38,
+   "stadt_qid": "Q8471",
+   "stadt": "Reggio Calabria",
+   "stadt_en": "Reggio Calabria",
+   "staat_qid": "Q38",
+   "staat_en": "Italy",
+   "staat_de": "Italien",
+   "staat_alias_en": [
+    "Italian Republic",
+    "Republic of Italy"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q220",
+     "en": "Rome",
+     "de": "Rom",
+     "alias_en": [
+      "Capital of the World",
+      "City of Marble",
+      "City of Seven Hills",
+      "Eternal City",
+      "Rome, Italy",
+      "The Capital of the World",
+      "The City of Marble",
+      "The Eternal City"
+     ]
+    }
+   ],
+   "sortier_hash": "0745695915061c2dbf4473b5876934d9e569bf447ab5f8ea124b29451ce591d5"
+  },
+  {
+   "nr": 39,
+   "stadt_qid": "Q139208",
+   "stadt": "Lévis",
+   "stadt_en": "Lévis",
+   "staat_qid": "Q16",
+   "staat_en": "Canada",
+   "staat_de": "Kanada",
+   "staat_alias_en": [
+    "CA",
+    "CAN"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1930",
+     "en": "Ottawa",
+     "de": "Ottawa",
+     "alias_en": [
+      "City of Ottawa",
+      "Ottawa, ON",
+      "Ottawa, Ontario"
+     ]
+    }
+   ],
+   "sortier_hash": "07d8e1661325334d3754b176d6f7be35264def4ff9d5ff6cb601eaebd78d2dda"
+  },
+  {
+   "nr": 40,
+   "stadt_qid": "Q337123",
+   "stadt": "Mit Ghamr",
+   "stadt_en": "Mit Ghamr",
+   "staat_qid": "Q79",
+   "staat_en": "Egypt",
+   "staat_de": "Ägypten",
+   "staat_alias_en": [
+    "Arab Rep. Egypt",
+    "Arab Republic of Egypt",
+    "Misr",
+    "Rep. Egypt",
+    "Republic of Egypt"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q85",
+     "en": "Cairo",
+     "de": "Kairo",
+     "alias_en": [
+      "Cairo, Egypt",
+      "Qahira"
+     ]
+    }
+   ],
+   "sortier_hash": "07f62df25b04fb6c7c7271298e4d87919819b67399d393554b957e34f899ff06"
+  },
+  {
+   "nr": 41,
+   "stadt_qid": "Q738748",
+   "stadt": "Sittwe",
+   "stadt_en": "Sittwe",
+   "staat_qid": "Q836",
+   "staat_en": "Myanmar",
+   "staat_de": "Myanmar",
+   "staat_alias_en": [
+    "Birmania",
+    "MM",
+    "MMR",
+    "Republic of the Union of Myanmar",
+    "Union of Burma"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q37400",
+     "en": "Naypyidaw",
+     "de": "Naypyidaw",
+     "alias_en": [
+      "Nay Pyi Taw",
+      "Naypyitaw"
+     ]
+    }
+   ],
+   "sortier_hash": "0815ff999726bc104f59e9f523fbf53c0045c2f4903b58025017a500d9341834"
+  },
+  {
+   "nr": 42,
+   "stadt_qid": "Q35045",
+   "stadt": "Potosí",
+   "stadt_en": "Potosí",
+   "staat_qid": "Q750",
+   "staat_en": "Bolivia",
+   "staat_de": "Bolivien",
+   "staat_alias_en": [
+    "Bolivia (Plurinational State of)",
+    "Plurinational State of Bolivia",
+    "Republic of Bolivia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1491",
+     "en": "La Paz",
+     "de": "La Paz",
+     "alias_en": [
+      "Chuqi Yapu",
+      "Chuqiyapu",
+      "Nuestra Señora de La Paz"
+     ]
+    },
+    {
+     "qid": "Q2907",
+     "en": "Sucre",
+     "de": "Sucre",
+     "alias_en": [
+      "Charcas",
+      "Chuquisaca",
+      "La Plata",
+      "The Illustrious and Heroic Sucre"
+     ]
+    }
+   ],
+   "sortier_hash": "081c2ca199535f12faf1c88c97b3fa7f49bc34729fa5a8ccff060a42eb0b915b"
+  },
+  {
+   "nr": 43,
+   "stadt_qid": "Q840712",
+   "stadt": "Ica",
+   "stadt_en": "Ica",
+   "staat_qid": "Q419",
+   "staat_en": "Peru",
+   "staat_de": "Peru",
+   "staat_alias_en": [
+    "Republic of Peru",
+    "Republica del Peru",
+    "pe",
+    "per"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2868",
+     "en": "Lima",
+     "de": "Lima",
+     "alias_en": [
+      "City of the Kings"
+     ]
+    }
+   ],
+   "sortier_hash": "08f8e0c874b6a5afa7ab324b8d4e1a06dceabdd988e2491f75a57e01a9d070d9"
+  },
+  {
+   "nr": 44,
+   "stadt_qid": "Q167974",
+   "stadt": "Táriba",
+   "stadt_en": "Táriba",
+   "staat_qid": "Q717",
+   "staat_en": "Venezuela",
+   "staat_de": "Venezuela",
+   "staat_alias_en": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1533",
+     "en": "Caracas",
+     "de": "Caracas",
+     "alias_en": [
+      "CCS",
+      "Carracas",
+      "Santiago de León de Caracas"
+     ]
+    }
+   ],
+   "sortier_hash": "090b6a514166a3811bd56daf38307867c6611e0da305044e4fb7fa3fd8be3e22"
+  },
+  {
+   "nr": 45,
+   "stadt_qid": "Q244509",
+   "stadt": "Kigoma",
+   "stadt_en": "Kigoma",
+   "staat_qid": "Q924",
+   "staat_en": "Tanzania",
+   "staat_de": "Tansania",
+   "staat_alias_en": [
+    "Tanzania, United Republic of",
+    "United Republic of Tanganyika and Zanzibar",
+    "United Republic of Tanzania",
+    "tz",
+    "tza"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3866",
+     "en": "Dodoma",
+     "de": "Dodoma",
+     "alias_en": [
+      "Dodoma City"
+     ]
+    }
+   ],
+   "sortier_hash": "095094d649fbfd2bc71a0dd3f08fd810971537a4d16a05e89c44a4a910962622"
+  },
+  {
+   "nr": 46,
+   "stadt_qid": "Q102350",
+   "stadt": "Bytom",
+   "stadt_en": "Bytom",
+   "staat_qid": "Q36",
+   "staat_en": "Poland",
+   "staat_de": "Polen",
+   "staat_alias_en": [
+    "Republic of Poland"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q270",
+     "en": "Warsaw",
+     "de": "Warschau",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "097b1eeceb4f0d5173cf2d8ef05861c23f7e527c8bb05d2087635f025ce854aa"
+  },
+  {
+   "nr": 47,
+   "stadt_qid": "Q8247",
+   "stadt": "Biratnagar",
+   "stadt_en": "Biratnagar",
+   "staat_qid": "Q837",
+   "staat_en": "Nepal",
+   "staat_de": "Nepal",
+   "staat_alias_en": [
+    "Bal-bo",
+    "Bal-po'i yul",
+    "Bal-yul",
+    "Balbo",
+    "Balpo",
+    "Balpo-yul",
+    "Federal Democratic Republic of Nepal",
+    "Naipala",
+    "Naipál",
+    "Naipála",
+    "Ne-pel",
+    "Necbal",
+    "Nehpal",
+    "Nei-pal",
+    "Nekbal",
+    "Nekpal",
+    "Nepall",
+    "Nepaul",
+    "Nepál",
+    "Nercerri",
+    "Ni-po-lo",
+    "Ni-po-louo",
+    "Niepal",
+    "Nipal",
+    "Népaal",
+    "Népál",
+    "Pa-eul-pou",
+    "Pa-le-pou",
+    "Pa-lo-pou",
+    "Pai-pou",
+    "Palpa",
+    "Palpou",
+    "Paï-pou"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3037",
+     "en": "Kathmandu",
+     "de": "Kathmandu",
+     "alias_en": [
+      "Cadmendu",
+      "Catmandir",
+      "Catmeduour",
+      "City of Temples",
+      "Kadmendu",
+      "Kantipur",
+      "Kasthamandap",
+      "Kathmandu Metropolitan City",
+      "Kathmandu Valley",
+      "Katmandir",
+      "Katmandou",
+      "Katmandu",
+      "Khatmandu",
+      "Káthmándú",
+      "Yambu",
+      "Yen"
+     ]
+    }
+   ],
+   "sortier_hash": "099ae1fb8b9c12c20b268d12beb888b0a4dcf408cbfabeb393043e274737fb73"
+  },
+  {
+   "nr": 48,
+   "stadt_qid": "Q3360716",
+   "stadt": "Pak Kret",
+   "stadt_en": "Pak Kret",
+   "staat_qid": "Q869",
+   "staat_en": "Thailand",
+   "staat_de": "Thailand",
+   "staat_alias_en": [
+    "Kingdom of Siam",
+    "Kingdom of Thailand",
+    "Prathet Thai",
+    "Ratcha-anachak Thai",
+    "Thai",
+    "The Kingdom of Siam",
+    "The Kingdom of Thailand",
+    "th"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1861",
+     "en": "Bangkok",
+     "de": "Bangkok",
+     "alias_en": [
+      "Bangkok, Thailand",
+      "Krung Thep",
+      "Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit",
+      "Sia-Yut'hia"
+     ]
+    }
+   ],
+   "sortier_hash": "09ae8b50bb39bcbe3f0dc0432a8bc638d37994af7b232e06b35b033fd6aa1cfd"
+  },
+  {
+   "nr": 49,
+   "stadt_qid": "Q617",
+   "stadt": "Padua",
+   "stadt_en": "Padua",
+   "staat_qid": "Q38",
+   "staat_en": "Italy",
+   "staat_de": "Italien",
+   "staat_alias_en": [
+    "Italian Republic",
+    "Republic of Italy"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q220",
+     "en": "Rome",
+     "de": "Rom",
+     "alias_en": [
+      "Capital of the World",
+      "City of Marble",
+      "City of Seven Hills",
+      "Eternal City",
+      "Rome, Italy",
+      "The Capital of the World",
+      "The City of Marble",
+      "The Eternal City"
+     ]
+    }
+   ],
+   "sortier_hash": "09b6c67db6ecfe17758f654a27543e4588edf4f03f646353353c768cbe8bd3b7"
+  },
+  {
+   "nr": 50,
+   "stadt_qid": "Q27161",
+   "stadt": "Körfez",
+   "stadt_en": "Körfez",
+   "staat_qid": "Q43",
+   "staat_en": "Turkey",
+   "staat_de": "Türkei",
+   "staat_alias_en": [
+    "Republic of Turkey",
+    "Republic of Türkiye"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3640",
+     "en": "Ankara",
+     "de": "Ankara",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "09bb491637e79636c8c8876607db536171038ec25e559561a655ecbc141f0352"
+  },
+  {
+   "nr": 51,
+   "stadt_qid": "Q2678",
+   "stadt": "Homel",
+   "stadt_en": "Gomel",
+   "staat_qid": "Q184",
+   "staat_en": "Belarus",
+   "staat_de": "Belarus",
+   "staat_alias_en": [
+    "Belorussia",
+    "Bielaruś",
+    "Bielorussia",
+    "Byeloruss",
+    "Byelorussia",
+    "Republic of Belarus",
+    "Respublika Belarus'",
+    "Respublika Bielaruś",
+    "White Russia",
+    "White Ruthenia",
+    "by"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2280",
+     "en": "Minsk",
+     "de": "Minsk",
+     "alias_en": [
+      "Mensk",
+      "Miensk",
+      "Minskas",
+      "Mińsk",
+      "Менск",
+      "Минск",
+      "Мінск"
+     ]
+    }
+   ],
+   "sortier_hash": "0aa07406a176da855393a9bc6ac23dccd91dfa5c20cd5ed0afc251891a975a8b"
+  },
+  {
+   "nr": 52,
+   "stadt_qid": "Q546",
+   "stadt": "Triest",
+   "stadt_en": "Trieste",
+   "staat_qid": "Q38",
+   "staat_en": "Italy",
+   "staat_de": "Italien",
+   "staat_alias_en": [
+    "Italian Republic",
+    "Republic of Italy"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q220",
+     "en": "Rome",
+     "de": "Rom",
+     "alias_en": [
+      "Capital of the World",
+      "City of Marble",
+      "City of Seven Hills",
+      "Eternal City",
+      "Rome, Italy",
+      "The Capital of the World",
+      "The City of Marble",
+      "The Eternal City"
+     ]
+    }
+   ],
+   "sortier_hash": "0aa7723ad9da98ba318702584fbc2b2756f40824ee84bc0274791aec318047b8"
+  },
+  {
+   "nr": 53,
+   "stadt_qid": "Q137454412",
+   "stadt": "Granada (Stadt)",
+   "stadt_en": "Granada (City)",
+   "staat_qid": "Q811",
+   "staat_en": "Nicaragua",
+   "staat_de": "Nicaragua",
+   "staat_alias_en": [
+    "NCA",
+    "NI",
+    "NIC",
+    "Republic of Nicaragua",
+    "ni"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q131546626",
+     "en": "Managua",
+     "de": "Managua",
+     "alias_en": [
+      "City of Managua",
+      "City of Managua (City)",
+      "Managua",
+      "Managua (City)",
+      "Managua City",
+      "Santiago de Managua"
+     ]
+    }
+   ],
+   "sortier_hash": "0adda21699edceaac1110785a1fc9d1980a64fdc2816150de1f92f145a97bece"
+  },
+  {
+   "nr": 54,
+   "stadt_qid": "Q869403",
+   "stadt": "Ciudad de la Costa",
+   "stadt_en": "Ciudad de la Costa",
+   "staat_qid": "Q77",
+   "staat_en": "Uruguay",
+   "staat_de": "Uruguay",
+   "staat_alias_en": [
+    "Eastern Republic of Uruguay",
+    "Oriental Republic of Uruguay",
+    "URU",
+    "uy"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1335",
+     "en": "Montevideo",
+     "de": "Montevideo",
+     "alias_en": [
+      "Montevideo, Uruguay"
+     ]
+    }
+   ],
+   "sortier_hash": "0ae58306a50492ab6049e62daf5cb2d3f002d7e89f6308c6916406860aa4c73b"
+  },
+  {
+   "nr": 55,
+   "stadt_qid": "Q204150",
+   "stadt": "Pinsk",
+   "stadt_en": "Pinsk",
+   "staat_qid": "Q184",
+   "staat_en": "Belarus",
+   "staat_de": "Belarus",
+   "staat_alias_en": [
+    "Belorussia",
+    "Bielaruś",
+    "Bielorussia",
+    "Byeloruss",
+    "Byelorussia",
+    "Republic of Belarus",
+    "Respublika Belarus'",
+    "Respublika Bielaruś",
+    "White Russia",
+    "White Ruthenia",
+    "by"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2280",
+     "en": "Minsk",
+     "de": "Minsk",
+     "alias_en": [
+      "Mensk",
+      "Miensk",
+      "Minskas",
+      "Mińsk",
+      "Менск",
+      "Минск",
+      "Мінск"
+     ]
+    }
+   ],
+   "sortier_hash": "0b4f6a284b2a601f0039475fbcae855a023313270dfee21d817bcc0dad54907d"
+  },
+  {
+   "nr": 56,
+   "stadt_qid": "Q914",
+   "stadt": "Wolgograd",
+   "stadt_en": "Volgograd",
+   "staat_qid": "Q159",
+   "staat_en": "Russia",
+   "staat_de": "Russland",
+   "staat_alias_en": [
+    "Russian Federation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q649",
+     "en": "Moscow",
+     "de": "Moskau",
+     "alias_en": [
+      "City of Moscow",
+      "Moscow, Russia",
+      "Moscow, Russian Federation",
+      "Moscow, Russian SFSR",
+      "Moscow, Soviet Union",
+      "Moscow, USSR",
+      "Moskovĭ",
+      "Moskva Federal City, Russia",
+      "Moskva, Rossiya",
+      "Moskva, Russia",
+      "Moskve",
+      "Moskvi",
+      "Moskvë",
+      "Mosky",
+      "Москва"
+     ]
+    }
+   ],
+   "sortier_hash": "0bda27991110678d2999175aea0d3b99a18a6afd30a813faed3600e94008f01e"
+  },
+  {
+   "nr": 57,
+   "stadt_qid": "Q240475",
+   "stadt": "Kaschan",
+   "stadt_en": "Kashan",
+   "staat_qid": "Q794",
+   "staat_en": "Iran",
+   "staat_de": "Iran",
+   "staat_alias_en": [
+    "IRI",
+    "Islamic Rep. Iran",
+    "Islamic Republic of Iran",
+    "ir"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3616",
+     "en": "Tehran",
+     "de": "Teheran",
+     "alias_en": [
+      "Ṭihrán"
+     ]
+    }
+   ],
+   "sortier_hash": "0c5f485877d87516f56b00d18af06225f382ecbaa1f197fe1dd1d454e0715e81"
+  },
+  {
+   "nr": 58,
+   "stadt_qid": "Q170415",
+   "stadt": "Stara Sagora",
+   "stadt_en": "Stara Zagora",
+   "staat_qid": "Q219",
+   "staat_en": "Bulgaria",
+   "staat_de": "Bulgarien",
+   "staat_alias_en": [
+    "Bulgarian Republic",
+    "Republic of Bulgaria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q472",
+     "en": "Sofia",
+     "de": "Sofia",
+     "alias_en": [
+      "Serdica",
+      "Sofija",
+      "Sredets",
+      "Sredez"
+     ]
+    }
+   ],
+   "sortier_hash": "0c63ea9ff48c00eb88e64072ef3297c689685fe7e1b893bf176755285da38791"
+  },
+  {
+   "nr": 59,
+   "stadt_qid": "Q876526",
+   "stadt": "Khon Kaen",
+   "stadt_en": "Khon Kaen",
+   "staat_qid": "Q869",
+   "staat_en": "Thailand",
+   "staat_de": "Thailand",
+   "staat_alias_en": [
+    "Kingdom of Siam",
+    "Kingdom of Thailand",
+    "Prathet Thai",
+    "Ratcha-anachak Thai",
+    "Thai",
+    "The Kingdom of Siam",
+    "The Kingdom of Thailand",
+    "th"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1861",
+     "en": "Bangkok",
+     "de": "Bangkok",
+     "alias_en": [
+      "Bangkok, Thailand",
+      "Krung Thep",
+      "Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit",
+      "Sia-Yut'hia"
+     ]
+    }
+   ],
+   "sortier_hash": "0c6902f81e3b8bec8c9c7cc4c4e0596e3ab8f2eba7ba8e8dc1845969ec58117a"
+  },
+  {
+   "nr": 60,
+   "stadt_qid": "Q1026987",
+   "stadt": "Guatire",
+   "stadt_en": "Guatire",
+   "staat_qid": "Q717",
+   "staat_en": "Venezuela",
+   "staat_de": "Venezuela",
+   "staat_alias_en": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1533",
+     "en": "Caracas",
+     "de": "Caracas",
+     "alias_en": [
+      "CCS",
+      "Carracas",
+      "Santiago de León de Caracas"
+     ]
+    }
+   ],
+   "sortier_hash": "0ccad1f1e00b667e9662b0f5a8733f54b8e99867bd634e3b7e223f5e070defdd"
+  },
+  {
+   "nr": 61,
+   "stadt_qid": "Q840957",
+   "stadt": "Samandağ",
+   "stadt_en": "Samandağ",
+   "staat_qid": "Q43",
+   "staat_en": "Turkey",
+   "staat_de": "Türkei",
+   "staat_alias_en": [
+    "Republic of Turkey",
+    "Republic of Türkiye"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3640",
+     "en": "Ankara",
+     "de": "Ankara",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "0d0b705d2d328ab55331df751f030e84103f939a566b2fbf8c15abe3ee55b861"
+  },
+  {
+   "nr": 62,
+   "stadt_qid": "Q842407",
+   "stadt": "Umm Qasr",
+   "stadt_en": "Umm Qasr",
+   "staat_qid": "Q796",
+   "staat_en": "Iraq",
+   "staat_de": "Irak",
+   "staat_alias_en": [
+    "Republic of Iraq",
+    "iq"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1530",
+     "en": "Baghdad",
+     "de": "Bagdad",
+     "alias_en": [
+      "Bagdat",
+      "Baghdād"
+     ]
+    }
+   ],
+   "sortier_hash": "0db5317b755d46c6999867372e7012ddf3bb412b8ecdfa19f6a87d2842e982eb"
+  },
+  {
+   "nr": 63,
+   "stadt_qid": "Q394080",
+   "stadt": "Bani Suwaif",
+   "stadt_en": "Beni Suef",
+   "staat_qid": "Q79",
+   "staat_en": "Egypt",
+   "staat_de": "Ägypten",
+   "staat_alias_en": [
+    "Arab Rep. Egypt",
+    "Arab Republic of Egypt",
+    "Misr",
+    "Rep. Egypt",
+    "Republic of Egypt"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q85",
+     "en": "Cairo",
+     "de": "Kairo",
+     "alias_en": [
+      "Cairo, Egypt",
+      "Qahira"
+     ]
+    }
+   ],
+   "sortier_hash": "0dd6562d9abac1db542fea9eb7815639135b3781a50a1f807b83effb030a5e9d"
+  },
+  {
+   "nr": 64,
+   "stadt_qid": "Q34218",
+   "stadt": "Burlington",
+   "stadt_en": "Burlington",
+   "staat_qid": "Q16",
+   "staat_en": "Canada",
+   "staat_de": "Kanada",
+   "staat_alias_en": [
+    "CA",
+    "CAN"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1930",
+     "en": "Ottawa",
+     "de": "Ottawa",
+     "alias_en": [
+      "City of Ottawa",
+      "Ottawa, ON",
+      "Ottawa, Ontario"
+     ]
+    }
+   ],
+   "sortier_hash": "0e350dea07946e177f24d31f64e1d51c9968bf2e58eecbeaf559fca7f8d2ef79"
+  },
+  {
+   "nr": 65,
+   "stadt_qid": "Q476800",
+   "stadt": "Laschkar Gah",
+   "stadt_en": "Lashkar Gah",
+   "staat_qid": "Q889",
+   "staat_en": "Afghanistan",
+   "staat_de": "Afghanistan",
+   "staat_alias_en": [
+    "Affghanistan",
+    "Affghanisthan",
+    "Affghaunistan",
+    "Afghania",
+    "Afghanisthan",
+    "Afghaunistan",
+    "Afghaunistaun"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q5838",
+     "en": "Kabul",
+     "de": "Kabul",
+     "alias_en": [
+      "Cabool",
+      "Cabul",
+      "Caubul",
+      "Kabol",
+      "Kaboul"
+     ]
+    }
+   ],
+   "sortier_hash": "0e9e228b79bd019276ccdeee82ef8793779a5aa515be8aeec7c09c595858c1b2"
+  },
+  {
+   "nr": 66,
+   "stadt_qid": "Q198989",
+   "stadt": "Aqtau",
+   "stadt_en": "Aktau",
+   "staat_qid": "Q232",
+   "staat_en": "Kazakhstan",
+   "staat_de": "Kasachstan",
+   "staat_alias_en": [
+    "Republic of Kazakhstan",
+    "Republic of Qazaqstan",
+    "kz"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1520",
+     "en": "Astana",
+     "de": "Astana",
+     "alias_en": [
+      "Akmola",
+      "Akmolinsk",
+      "Aqmola",
+      "Nur-Sultan",
+      "Tselinograd"
+     ]
+    }
+   ],
+   "sortier_hash": "0f8cbf3ed76c00eb9eb5f30b4654045968167f5b40f6ffb842038302db52ee92"
+  },
+  {
+   "nr": 67,
+   "stadt_qid": "Q477148",
+   "stadt": "Pol-e Chomri",
+   "stadt_en": "Pul-e Khomri",
+   "staat_qid": "Q889",
+   "staat_en": "Afghanistan",
+   "staat_de": "Afghanistan",
+   "staat_alias_en": [
+    "Affghanistan",
+    "Affghanisthan",
+    "Affghaunistan",
+    "Afghania",
+    "Afghanisthan",
+    "Afghaunistan",
+    "Afghaunistaun"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q5838",
+     "en": "Kabul",
+     "de": "Kabul",
+     "alias_en": [
+      "Cabool",
+      "Cabul",
+      "Caubul",
+      "Kabol",
+      "Kaboul"
+     ]
+    }
+   ],
+   "sortier_hash": "0fec673afdb7dfde13545bda65f2df820fa24246b49b78bd218c5f3bdbecdc0e"
+  },
+  {
+   "nr": 68,
+   "stadt_qid": "Q116442617",
+   "stadt": "Salamanca City",
+   "stadt_en": "Salamanca City",
+   "staat_qid": "Q29",
+   "staat_en": "Spain",
+   "staat_de": "Spanien",
+   "staat_alias_en": [
+    "Kingdom of Spain"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2807",
+     "en": "Madrid",
+     "de": "Madrid",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "107ad1223847b67df192a7f1b45c665f31b2f942dbe604dafeaa5bc12e653e55"
+  },
+  {
+   "nr": 69,
+   "stadt_qid": "Q165806",
+   "stadt": "Newinnomyssk",
+   "stadt_en": "Nevinnomyssk",
+   "staat_qid": "Q159",
+   "staat_en": "Russia",
+   "staat_de": "Russland",
+   "staat_alias_en": [
+    "Russian Federation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q649",
+     "en": "Moscow",
+     "de": "Moskau",
+     "alias_en": [
+      "City of Moscow",
+      "Moscow, Russia",
+      "Moscow, Russian Federation",
+      "Moscow, Russian SFSR",
+      "Moscow, Soviet Union",
+      "Moscow, USSR",
+      "Moskovĭ",
+      "Moskva Federal City, Russia",
+      "Moskva, Rossiya",
+      "Moskva, Russia",
+      "Moskve",
+      "Moskvi",
+      "Moskvë",
+      "Mosky",
+      "Москва"
+     ]
+    }
+   ],
+   "sortier_hash": "10c480bdcc061687dd270129debef3f3cb2559a1c1078c931493f65f5228e5ce"
+  },
+  {
+   "nr": 70,
+   "stadt_qid": "Q49292315",
+   "stadt": "Vila Nova de Gaia",
+   "stadt_en": "Vila Nova de Gaia",
+   "staat_qid": "Q45",
+   "staat_en": "Portugal",
+   "staat_de": "Portugal",
+   "staat_alias_en": [
+    "POR",
+    "Portuguese Republic"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q597",
+     "en": "Lisbon",
+     "de": "Lissabon",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "10c826acc65e3b2e94e19fe8d4af05fedae8fd62022b57b8013e0e5e5c0478f7"
+  },
+  {
+   "nr": 71,
+   "stadt_qid": "Q335135",
+   "stadt": "Popayán",
+   "stadt_en": "Popayán",
+   "staat_qid": "Q739",
+   "staat_en": "Colombia",
+   "staat_de": "Kolumbien",
+   "staat_alias_en": [
+    "Colombiá",
+    "Republic of Colombia",
+    "The Republic of Colombia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2841",
+     "en": "Bogotá",
+     "de": "Bogotá",
+     "alias_en": [
+      "Bogota, Colombia",
+      "Bogotá, D.C.",
+      "Santafé de Bogotá"
+     ]
+    }
+   ],
+   "sortier_hash": "1150312b48bbb291916b5999e6a669f46d4d33e1b748a80da3da73d2d84abf98"
+  },
+  {
+   "nr": 72,
+   "stadt_qid": "Q851576",
+   "stadt": "Nyala",
+   "stadt_en": "Nyala",
+   "staat_qid": "Q1049",
+   "staat_en": "Sudan",
+   "staat_de": "Sudan",
+   "staat_alias_en": [
+    "North Sudan",
+    "Republic of Sudan",
+    "Republic of the Sudan",
+    "SUD",
+    "Soudan",
+    "al-Sudan",
+    "as-Sudan",
+    "as-Sūdān",
+    "sd",
+    "the Sudan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1963",
+     "en": "Khartoum",
+     "de": "Chartum",
+     "alias_en": [
+      "Khartum"
+     ]
+    }
+   ],
+   "sortier_hash": "11a2bf0184d058d5e87deb47edef40751815c65691387e72cfcf246bcdf9dc41"
+  },
+  {
+   "nr": 73,
+   "stadt_qid": "Q574469",
+   "stadt": "Taza",
+   "stadt_en": "Taza",
+   "staat_qid": "Q1028",
+   "staat_en": "Morocco",
+   "staat_de": "Marokko",
+   "staat_alias_en": [
+    "Kingdom of Morocco",
+    "Lmaġrib",
+    "Maroc",
+    "Marocco",
+    "al-Maġrib"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3551",
+     "en": "Rabat",
+     "de": "Rabat",
+     "alias_en": [
+      "Rabbat"
+     ]
+    }
+   ],
+   "sortier_hash": "1223768dae50adaa2a1c1949299ce89c260845b4b717cbbf267c6aad065a7e32"
+  },
+  {
+   "nr": 74,
+   "stadt_qid": "Q192961",
+   "stadt": "Ramadi",
+   "stadt_en": "Ramadi",
+   "staat_qid": "Q796",
+   "staat_en": "Iraq",
+   "staat_de": "Irak",
+   "staat_alias_en": [
+    "Republic of Iraq",
+    "iq"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1530",
+     "en": "Baghdad",
+     "de": "Bagdad",
+     "alias_en": [
+      "Bagdat",
+      "Baghdād"
+     ]
+    }
+   ],
+   "sortier_hash": "122bd06b8e0899b10312dc0e6839cb281d0eb743e074a08f5f259e1c3d97e3a9"
+  },
+  {
+   "nr": 75,
+   "stadt_qid": "Q377588",
+   "stadt": "Sheikh Othman",
+   "stadt_en": "Sheikh Othman",
+   "staat_qid": "Q805",
+   "staat_en": "Yemen",
+   "staat_de": "Jemen",
+   "staat_alias_en": [
+    "Rep. Yemen",
+    "Republic of Yemen",
+    "ye"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q131694",
+     "en": "Aden",
+     "de": "Aden",
+     "alias_en": []
+    },
+    {
+     "qid": "Q2471",
+     "en": "Sanaa",
+     "de": "Sanaa",
+     "alias_en": [
+      "San'a'",
+      "Sana",
+      "Sana'a",
+      "Ṣanʻāʼ",
+      "Ṣanʿāʾ"
+     ]
+    }
+   ],
+   "sortier_hash": "12828bc614bcdb0e669e5d8ab6cce19ef9121fc9fed808a48e23707f9a99b93e"
+  },
+  {
+   "nr": 76,
+   "stadt_qid": "Q11739",
+   "stadt": "Lahore",
+   "stadt_en": "Lahore",
+   "staat_qid": "Q843",
+   "staat_en": "Pakistan",
+   "staat_de": "Pakistan",
+   "staat_alias_en": [
+    "Hồi Quốc",
+    "Islamic Republic of Pakistan",
+    "Republic of Pakistan",
+    "Tây Hồi",
+    "pk"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1362",
+     "en": "Islamabad",
+     "de": "Islamabad",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "1331a4ce22a1545a44ec219831eed6b884ccf1d1b92cc7c99a1d0accc423b5f5"
+  },
+  {
+   "nr": 77,
+   "stadt_qid": "Q995380",
+   "stadt": "San Luis Río Colorado",
+   "stadt_en": "San Luis Río Colorado",
+   "staat_qid": "Q96",
+   "staat_en": "Mexico",
+   "staat_de": "Mexiko",
+   "staat_alias_en": [
+    "MXN",
+    "Mexican Republic",
+    "Mexican United States",
+    "US of M",
+    "United Mexican States",
+    "United States of Mexico",
+    "mx"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1489",
+     "en": "Mexico City",
+     "de": "Mexiko-Stadt",
+     "alias_en": [
+      "City of Mexico",
+      "Mexico",
+      "Mexico City, Mexico",
+      "Mexico D.F."
+     ]
+    }
+   ],
+   "sortier_hash": "136ebd865fe68df94c80b62266b7bad467f5254e702b45f57303afb97d1628dc"
+  },
+  {
+   "nr": 78,
+   "stadt_qid": "Q636209",
+   "stadt": "Mufulira",
+   "stadt_en": "Mufulira",
+   "staat_qid": "Q953",
+   "staat_en": "Zambia",
+   "staat_de": "Sambia",
+   "staat_alias_en": [
+    "Republic of Zambia",
+    "Zed"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3881",
+     "en": "Lusaka",
+     "de": "Lusaka",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "13851e319099d96c843ab39488f485748fe942fbf7a1caa32a29d951b7814712"
+  },
+  {
+   "nr": 79,
+   "stadt_qid": "Q170287",
+   "stadt": "Subotica",
+   "stadt_en": "Subotica",
+   "staat_qid": "Q403",
+   "staat_en": "Serbia",
+   "staat_de": "Serbien",
+   "staat_alias_en": [
+    "RS",
+    "Republic of Serbia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3711",
+     "en": "Belgrade",
+     "de": "Belgrad",
+     "alias_en": [
+      "Belgrade, Serbia",
+      "City of Belgrade"
+     ]
+    }
+   ],
+   "sortier_hash": "1420f9e213994c4c3a7bcc965cd82c6a28af78d82114c728368268191d32487e"
+  },
+  {
+   "nr": 80,
+   "stadt_qid": "Q11711",
+   "stadt": "Siem Reap",
+   "stadt_en": "Siem Reap",
+   "staat_qid": "Q424",
+   "staat_en": "Cambodia",
+   "staat_de": "Kambodscha",
+   "staat_alias_en": [
+    "Camboya",
+    "Campuchia",
+    "Kambodzha",
+    "Kamboja",
+    "Kampuchea",
+    "Kingdom of Cambodia",
+    "kh"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1850",
+     "en": "Phnom Penh",
+     "de": "Phnom Penh",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "14b4e6196865367ef1bd37ba106647a698f3ab5d4ee0c1b805b73b578ed8d013"
+  },
+  {
+   "nr": 81,
+   "stadt_qid": "Q745906",
+   "stadt": "Ngaoundéré",
+   "stadt_en": "Ngaoundéré",
+   "staat_qid": "Q1009",
+   "staat_en": "Cameroon",
+   "staat_de": "Kamerun",
+   "staat_alias_en": [
+    "Republic of Cameroon"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3808",
+     "en": "Yaoundé",
+     "de": "Yaoundé",
+     "alias_en": [
+      "Ongola",
+      "Yaounde",
+      "Yaounde, Cameroon",
+      "Yaoundé, Cameroon"
+     ]
+    }
+   ],
+   "sortier_hash": "14be746c679001227468d2d04e20ddfa664ba210e18e3df5d624d433a941f477"
+  },
+  {
+   "nr": 82,
+   "stadt_qid": "Q219583",
+   "stadt": "El Jadida",
+   "stadt_en": "El Jadida",
+   "staat_qid": "Q1028",
+   "staat_en": "Morocco",
+   "staat_de": "Marokko",
+   "staat_alias_en": [
+    "Kingdom of Morocco",
+    "Lmaġrib",
+    "Maroc",
+    "Marocco",
+    "al-Maġrib"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3551",
+     "en": "Rabat",
+     "de": "Rabat",
+     "alias_en": [
+      "Rabbat"
+     ]
+    }
+   ],
+   "sortier_hash": "14da76c007ce270f8758bf89892dc97dd977ebfd3a82b6856ea26da94b3762a1"
+  },
+  {
+   "nr": 83,
+   "stadt_qid": "Q243322",
+   "stadt": "Gujranwala",
+   "stadt_en": "Gujranwala",
+   "staat_qid": "Q843",
+   "staat_en": "Pakistan",
+   "staat_de": "Pakistan",
+   "staat_alias_en": [
+    "Hồi Quốc",
+    "Islamic Republic of Pakistan",
+    "Republic of Pakistan",
+    "Tây Hồi",
+    "pk"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1362",
+     "en": "Islamabad",
+     "de": "Islamabad",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "14ffde6129da60a04df3f6ff1f706317b18b8a9785b0498ef3f8cfb2c7ddeb4a"
+  },
+  {
+   "nr": 84,
+   "stadt_qid": "Q478518",
+   "stadt": "Kallithea",
+   "stadt_en": "Kallithea",
+   "staat_qid": "Q41",
+   "staat_en": "Greece",
+   "staat_de": "Griechenland",
+   "staat_alias_en": [
+    "Greek Republic",
+    "Hellas, Greece",
+    "Hellenic Republic",
+    "el",
+    "gr"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1524",
+     "en": "Athens",
+     "de": "Athen",
+     "alias_en": [
+      "Athenae",
+      "Athens city"
+     ]
+    }
+   ],
+   "sortier_hash": "159acbba070a07f6774d67d7e8682ff0d8a3ec0cf10af20914e954b2bc626ab6"
+  },
+  {
+   "nr": 85,
+   "stadt_qid": "Q793809",
+   "stadt": "Huaraz",
+   "stadt_en": "Huaraz",
+   "staat_qid": "Q419",
+   "staat_en": "Peru",
+   "staat_de": "Peru",
+   "staat_alias_en": [
+    "Republic of Peru",
+    "Republica del Peru",
+    "pe",
+    "per"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2868",
+     "en": "Lima",
+     "de": "Lima",
+     "alias_en": [
+      "City of the Kings"
+     ]
+    }
+   ],
+   "sortier_hash": "15eca9f2c765c99056b8cc95e78c0f2cb846bb8f8f115d0ac813d4f0d5db4ef1"
+  },
+  {
+   "nr": 86,
+   "stadt_qid": "Q486913",
+   "stadt": "Atyrau",
+   "stadt_en": "Atyrau",
+   "staat_qid": "Q232",
+   "staat_en": "Kazakhstan",
+   "staat_de": "Kasachstan",
+   "staat_alias_en": [
+    "Republic of Kazakhstan",
+    "Republic of Qazaqstan",
+    "kz"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1520",
+     "en": "Astana",
+     "de": "Astana",
+     "alias_en": [
+      "Akmola",
+      "Akmolinsk",
+      "Aqmola",
+      "Nur-Sultan",
+      "Tselinograd"
+     ]
+    }
+   ],
+   "sortier_hash": "161357c7b34e38289c875cf0b222bc42e544e7e46e9acc002ee2df16de7fb9c0"
+  },
+  {
+   "nr": 87,
+   "stadt_qid": "Q25412",
+   "stadt": "Västerås",
+   "stadt_en": "Västerås",
+   "staat_qid": "Q34",
+   "staat_en": "Sweden",
+   "staat_de": "Schweden",
+   "staat_alias_en": [
+    "Kingdom of Sweden",
+    "Swedish Kingdom",
+    "se"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1754",
+     "en": "Stockholm",
+     "de": "Stockholm",
+     "alias_en": [
+      "STHLM",
+      "Sthlm"
+     ]
+    }
+   ],
+   "sortier_hash": "17b4c4dfc86a1c5ec6b936cceabd01b079d8382141d8186e2ddfff5286b6efa9"
+  },
+  {
+   "nr": 88,
+   "stadt_qid": "Q528432",
+   "stadt": "Bamenda",
+   "stadt_en": "Bamenda",
+   "staat_qid": "Q1009",
+   "staat_en": "Cameroon",
+   "staat_de": "Kamerun",
+   "staat_alias_en": [
+    "Republic of Cameroon"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3808",
+     "en": "Yaoundé",
+     "de": "Yaoundé",
+     "alias_en": [
+      "Ongola",
+      "Yaounde",
+      "Yaounde, Cameroon",
+      "Yaoundé, Cameroon"
+     ]
+    }
+   ],
+   "sortier_hash": "1815bfc075a74ea6ef193c2c429f224b348ec8c18b2e295b977a125eb5cb8bc5"
+  },
+  {
+   "nr": 89,
+   "stadt_qid": "Q818019",
+   "stadt": "Settat",
+   "stadt_en": "Settat",
+   "staat_qid": "Q1028",
+   "staat_en": "Morocco",
+   "staat_de": "Marokko",
+   "staat_alias_en": [
+    "Kingdom of Morocco",
+    "Lmaġrib",
+    "Maroc",
+    "Marocco",
+    "al-Maġrib"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3551",
+     "en": "Rabat",
+     "de": "Rabat",
+     "alias_en": [
+      "Rabbat"
+     ]
+    }
+   ],
+   "sortier_hash": "1854750cb17d4bba161e17b29a9b1a8bd385440cdc30e2807b63c5145579a574"
+  },
+  {
+   "nr": 90,
+   "stadt_qid": "Q185632",
+   "stadt": "Limassol",
+   "stadt_en": "Limassol",
+   "staat_qid": "Q229",
+   "staat_en": "Cyprus",
+   "staat_de": "Zypern",
+   "staat_alias_en": [
+    "Greek Administration of Southern Cyprus",
+    "Greek Cypriot State",
+    "Republic of Cyprus"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3856",
+     "en": "Nicosia",
+     "de": "Nikosia",
+     "alias_en": [
+      "Ledra",
+      "Ledrae",
+      "Ledroi",
+      "Ledron",
+      "Lefkosa",
+      "Lefkosia",
+      "Leucopolis",
+      "Leucosia",
+      "Leucotheon",
+      "Leukoi Theoi",
+      "Leuteon",
+      "Nicosie"
+     ]
+    }
+   ],
+   "sortier_hash": "18ac3b4984c78f3cf72245ce124e25dd150b2d0d229720ce78c16c0d34e9ed17"
+  },
+  {
+   "nr": 91,
+   "stadt_qid": "Q45604",
+   "stadt": "Kandahar",
+   "stadt_en": "Kandahar",
+   "staat_qid": "Q889",
+   "staat_en": "Afghanistan",
+   "staat_de": "Afghanistan",
+   "staat_alias_en": [
+    "Affghanistan",
+    "Affghanisthan",
+    "Affghaunistan",
+    "Afghania",
+    "Afghanisthan",
+    "Afghaunistan",
+    "Afghaunistaun"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q5838",
+     "en": "Kabul",
+     "de": "Kabul",
+     "alias_en": [
+      "Cabool",
+      "Cabul",
+      "Caubul",
+      "Kabol",
+      "Kaboul"
+     ]
+    }
+   ],
+   "sortier_hash": "1936e2daf9cb3305731f4f4905ff385d52467651af4a819b2a9ad1eed5732323"
+  },
+  {
+   "nr": 92,
+   "stadt_qid": "Q204271",
+   "stadt": "San Luis Potosí",
+   "stadt_en": "San Luis Potosí",
+   "staat_qid": "Q96",
+   "staat_en": "Mexico",
+   "staat_de": "Mexiko",
+   "staat_alias_en": [
+    "MXN",
+    "Mexican Republic",
+    "Mexican United States",
+    "US of M",
+    "United Mexican States",
+    "United States of Mexico",
+    "mx"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1489",
+     "en": "Mexico City",
+     "de": "Mexiko-Stadt",
+     "alias_en": [
+      "City of Mexico",
+      "Mexico",
+      "Mexico City, Mexico",
+      "Mexico D.F."
+     ]
+    }
+   ],
+   "sortier_hash": "1968ef3fe1ce6824cb323b0ac3d43298ae981c19a74297d278a6bae966446c49"
+  },
+  {
+   "nr": 93,
+   "stadt_qid": "Q478302",
+   "stadt": "Toowoomba",
+   "stadt_en": "Toowoomba",
+   "staat_qid": "Q408",
+   "staat_en": "Australia",
+   "staat_de": "Australien",
+   "staat_alias_en": [
+    "'Straya",
+    "Aussieland",
+    "Commonwealth of Australia",
+    "Down Under",
+    "New Holland",
+    "New Hollandia",
+    "Nova Hollandia",
+    "Oz",
+    "Stralia",
+    "Straya",
+    "Stria",
+    "The Commonwealth of Australia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3114",
+     "en": "Canberra",
+     "de": "Canberra",
+     "alias_en": [
+      "Canberra, Australia",
+      "Canberra, Australian Capital Territory"
+     ]
+    }
+   ],
+   "sortier_hash": "1a31dc18a5aef332f3897b9a2fa27afebdc49c1541537294788847aa3786b4c0"
+  },
+  {
+   "nr": 94,
+   "stadt_qid": "Q852238",
+   "stadt": "Onitsha",
+   "stadt_en": "Onitsha",
+   "staat_qid": "Q1033",
+   "staat_en": "Nigeria",
+   "staat_de": "Nigeria",
+   "staat_alias_en": [
+    "Federal Republic of Nigeria",
+    "Naija"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3787",
+     "en": "Abuja",
+     "de": null,
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "1b2d3b4b97455a32b154a5f1d0c6d1d1995338866b532a9a0ae688dc2d3773ef"
+  },
+  {
+   "nr": 95,
+   "stadt_qid": "Q25409",
+   "stadt": "Košice",
+   "stadt_en": "Košice",
+   "staat_qid": "Q214",
+   "staat_en": "Slovakia",
+   "staat_de": "Slowakei",
+   "staat_alias_en": [
+    "SK",
+    "SVK",
+    "Slovak Republic"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1780",
+     "en": "Bratislava",
+     "de": "Bratislava",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "1bcdff1c52391cf427cb6b650b021fec24bf7739eff15a415fa2dea3f6d17a79"
+  },
+  {
+   "nr": 96,
+   "stadt_qid": "Q459360",
+   "stadt": "Cabinda",
+   "stadt_en": "Cabinda",
+   "staat_qid": "Q916",
+   "staat_en": "Angola",
+   "staat_de": "Angola",
+   "staat_alias_en": [
+    "Ngola",
+    "Republic of Angola",
+    "ao"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3897",
+     "en": "Luanda",
+     "de": "Luanda",
+     "alias_en": [
+      "Loanda",
+      "Loanda, Angola",
+      "Luanda, Angola",
+      "Saint Paul of Loanda",
+      "Saint Paul of Luanda",
+      "Sao Paulo de Loanda",
+      "Sao Paulo, Angola",
+      "St Paul of Loanda",
+      "St Paul of Luanda",
+      "St. Paul of Loanda",
+      "St. Paul of Luanda",
+      "São Paulo da Assunção de Loanda",
+      "São Paulo de Loanda",
+      "São Paulo, Angola"
+     ]
+    }
+   ],
+   "sortier_hash": "1c478529234cfe703ec09e57b74166e6ab11d926fdb34023c8c2ba82e31f1a15"
+  },
+  {
+   "nr": 97,
+   "stadt_qid": "Q673275",
+   "stadt": "Soddo",
+   "stadt_en": "Wolaita Sodo",
+   "staat_qid": "Q115",
+   "staat_en": "Ethiopia",
+   "staat_de": "Äthiopien",
+   "staat_alias_en": [
+    "Federal Democratic Republic of Ethiopia",
+    "et"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3624",
+     "en": "Addis Ababa",
+     "de": "Addis Abeba",
+     "alias_en": [
+      "Addis Abäba",
+      "Finfinne"
+     ]
+    }
+   ],
+   "sortier_hash": "1c48d4e195ed75a1bba2576e5f617d37842626f7ce3315fb479173fc6ee9d75c"
+  },
+  {
+   "nr": 98,
+   "stadt_qid": "Q696605",
+   "stadt": "Larkana",
+   "stadt_en": "Larkana",
+   "staat_qid": "Q843",
+   "staat_en": "Pakistan",
+   "staat_de": "Pakistan",
+   "staat_alias_en": [
+    "Hồi Quốc",
+    "Islamic Republic of Pakistan",
+    "Republic of Pakistan",
+    "Tây Hồi",
+    "pk"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1362",
+     "en": "Islamabad",
+     "de": "Islamabad",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "1c864f5b85ed99256122e0bf90a16cd00d4fbb4b5d40dbcec1a1b12f0b12e75a"
+  },
+  {
+   "nr": 99,
+   "stadt_qid": "Q174916",
+   "stadt": "Tartus",
+   "stadt_en": "Tartus",
+   "staat_qid": "Q858",
+   "staat_en": "Syria",
+   "staat_de": "Syrien",
+   "staat_alias_en": [
+    "Syrian Arab Republic",
+    "Sūriyā"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3766",
+     "en": "Damascus",
+     "de": "Damaskus",
+     "alias_en": [
+      "Jasmine city",
+      "Mint of Damascus",
+      "Sham city"
+     ]
+    }
+   ],
+   "sortier_hash": "1cece5c2a8f43475a2c9078f2ca0115c23d866aa0c4ad00c5342b0d8ebe03dc6"
+  },
+  {
+   "nr": 100,
+   "stadt_qid": "Q33848291",
+   "stadt": "Rio Tinto",
+   "stadt_en": "Rio Tinto",
+   "staat_qid": "Q45",
+   "staat_en": "Portugal",
+   "staat_de": "Portugal",
+   "staat_alias_en": [
+    "POR",
+    "Portuguese Republic"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q597",
+     "en": "Lisbon",
+     "de": "Lissabon",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "1da591e87a90feebc2301b1b1c2f6ec1453a7a378e4fade3cdae2f71c47ce4ee"
+  },
+  {
+   "nr": 101,
+   "stadt_qid": "Q35784",
+   "stadt": "al-Baida",
+   "stadt_en": "Al Bayda",
+   "staat_qid": "Q1016",
+   "staat_en": "Libya",
+   "staat_de": "Libyen",
+   "staat_alias_en": [
+    "LBA",
+    "State of Libya",
+    "ly"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3579",
+     "en": "Tripoli",
+     "de": "Tripolis",
+     "alias_en": [
+      "Tarabulus"
+     ]
+    }
+   ],
+   "sortier_hash": "1db4f34eb8017874aabf281719df4ece9dc3fee452be12f2d9969bc915c28c17"
+  },
+  {
+   "nr": 102,
+   "stadt_qid": "Q933439",
+   "stadt": "Masaya",
+   "stadt_en": "Masaya",
+   "staat_qid": "Q811",
+   "staat_en": "Nicaragua",
+   "staat_de": "Nicaragua",
+   "staat_alias_en": [
+    "NCA",
+    "NI",
+    "NIC",
+    "Republic of Nicaragua",
+    "ni"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q131546626",
+     "en": "Managua",
+     "de": "Managua",
+     "alias_en": [
+      "City of Managua",
+      "City of Managua (City)",
+      "Managua",
+      "Managua (City)",
+      "Managua City",
+      "Santiago de Managua"
+     ]
+    }
+   ],
+   "sortier_hash": "1e251a31c382b98186b4095ab49e53ee7f9094b4a39e4a6ad7f843f06a0d7461"
+  },
+  {
+   "nr": 103,
+   "stadt_qid": "Q192225",
+   "stadt": "Netanja",
+   "stadt_en": "Netanya",
+   "staat_qid": "Q801",
+   "staat_en": "Israel",
+   "staat_de": "Israel",
+   "staat_alias_en": [
+    "State of Israel",
+    "Yisrael",
+    "il"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1218",
+     "en": "Jerusalem",
+     "de": "Jerusalem",
+     "alias_en": [
+      "Aelia Capitolina",
+      "J'lem",
+      "Mint of Aelia Capitolina"
+     ]
+    }
+   ],
+   "sortier_hash": "1f81b7abf58ae32f7750bd102e20a2f1fac720832253372b4144daff0d6bca8f"
+  },
+  {
+   "nr": 104,
+   "stadt_qid": "Q722827",
+   "stadt": "Sikasso",
+   "stadt_en": "Sikasso",
+   "staat_qid": "Q912",
+   "staat_en": "Mali",
+   "staat_de": "Mali",
+   "staat_alias_en": [
+    "Republic of Mali",
+    "ml"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3703",
+     "en": "Bamako",
+     "de": "Bamako",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "20acb0c5ac2ee940e5297bd5f4351776dcdbc0b31dfb52e9e63f50f132f942c7"
+  },
+  {
+   "nr": 105,
+   "stadt_qid": "Q2222874",
+   "stadt": "Sansibar Stadt",
+   "stadt_en": "Zanzibar City",
+   "staat_qid": "Q924",
+   "staat_en": "Tanzania",
+   "staat_de": "Tansania",
+   "staat_alias_en": [
+    "Tanzania, United Republic of",
+    "United Republic of Tanganyika and Zanzibar",
+    "United Republic of Tanzania",
+    "tz",
+    "tza"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3866",
+     "en": "Dodoma",
+     "de": "Dodoma",
+     "alias_en": [
+      "Dodoma City"
+     ]
+    }
+   ],
+   "sortier_hash": "2173bb6ccca3225ab5f5b3dcce6d3be53951652116e3cc81baac6723844d94a5"
+  },
+  {
+   "nr": 106,
+   "stadt_qid": "Q46400",
+   "stadt": "Suceava",
+   "stadt_en": "Suceava",
+   "staat_qid": "Q218",
+   "staat_en": "Romania",
+   "staat_de": "Rumänien",
+   "staat_alias_en": [
+    "Roumania",
+    "Rumania"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q19660",
+     "en": "Bucharest",
+     "de": "Bukarest",
+     "alias_en": [
+      "Bucharest, Romania",
+      "Bucuresti",
+      "Bucureşti",
+      "București",
+      "Little Paris",
+      "Paris of the East"
+     ]
+    }
+   ],
+   "sortier_hash": "2237341780da5940b141c100e01d0d14e5c7b4420e50ad213bd667af2e19bb43"
+  },
+  {
+   "nr": 107,
+   "stadt_qid": "Q4986926",
+   "stadt": "Bukit Merah",
+   "stadt_en": "Bukit Merah",
+   "staat_qid": "Q334",
+   "staat_en": "Singapore",
+   "staat_de": "Singapur",
+   "staat_alias_en": [
+    "Garden City",
+    "Lion City",
+    "Republic of Singapore",
+    "S'pore",
+    "Singapore City",
+    "sg"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q334",
+     "en": "Singapore",
+     "de": "Singapur",
+     "alias_en": [
+      "Garden City",
+      "Lion City",
+      "Republic of Singapore",
+      "S'pore",
+      "Singapore City",
+      "sg"
+     ]
+    }
+   ],
+   "sortier_hash": "23250b4a86b39df504a7f197d426cd33e5c2311f345667f1525b51c96ce6cf3b"
+  },
+  {
+   "nr": 108,
+   "stadt_qid": "Q867102",
+   "stadt": "Garian",
+   "stadt_en": "Gharyan",
+   "staat_qid": "Q1016",
+   "staat_en": "Libya",
+   "staat_de": "Libyen",
+   "staat_alias_en": [
+    "LBA",
+    "State of Libya",
+    "ly"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3579",
+     "en": "Tripoli",
+     "de": "Tripolis",
+     "alias_en": [
+      "Tarabulus"
+     ]
+    }
+   ],
+   "sortier_hash": "23aa67de7c7ed26ffeab2ae74c1c8c5ce4e046e4998e500df824d551e2da7c93"
+  },
+  {
+   "nr": 109,
+   "stadt_qid": "Q1062370",
+   "stadt": "Myitkyina",
+   "stadt_en": "Myitkyina",
+   "staat_qid": "Q836",
+   "staat_en": "Myanmar",
+   "staat_de": "Myanmar",
+   "staat_alias_en": [
+    "Birmania",
+    "MM",
+    "MMR",
+    "Republic of the Union of Myanmar",
+    "Union of Burma"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q37400",
+     "en": "Naypyidaw",
+     "de": "Naypyidaw",
+     "alias_en": [
+      "Nay Pyi Taw",
+      "Naypyitaw"
+     ]
+    }
+   ],
+   "sortier_hash": "23b6a0e2cfb488a3bda26cd22161bac59de4f17163d166e5dfc84c4c427db6ee"
+  },
+  {
+   "nr": 110,
+   "stadt_qid": "Q309475",
+   "stadt": "Al-Ubayyid",
+   "stadt_en": "El-Obeid",
+   "staat_qid": "Q1049",
+   "staat_en": "Sudan",
+   "staat_de": "Sudan",
+   "staat_alias_en": [
+    "North Sudan",
+    "Republic of Sudan",
+    "Republic of the Sudan",
+    "SUD",
+    "Soudan",
+    "al-Sudan",
+    "as-Sudan",
+    "as-Sūdān",
+    "sd",
+    "the Sudan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1963",
+     "en": "Khartoum",
+     "de": "Chartum",
+     "alias_en": [
+      "Khartum"
+     ]
+    }
+   ],
+   "sortier_hash": "23ef402944c21c02509d0c5114b963c3551a8b4c51b74cc72fe37ebb4b7657ef"
+  },
+  {
+   "nr": 111,
+   "stadt_qid": "Q373214",
+   "stadt": "Châu Đốc",
+   "stadt_en": "Châu Đốc",
+   "staat_qid": "Q881",
+   "staat_en": "Vietnam",
+   "staat_de": "Vietnam",
+   "staat_alias_en": [
+    "SRV",
+    "Socialist Republic of Viet Nam",
+    "VIE",
+    "VNM"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1858",
+     "en": "Hanoi",
+     "de": "Hanoi",
+     "alias_en": [
+      "Dong Do",
+      "Ha Noi",
+      "Hà Nội",
+      "Thang Long",
+      "Tonkin",
+      "Đại La"
+     ]
+    }
+   ],
+   "sortier_hash": "24133ebe0a66b8d0be3aa7ea8eee876f74fc59942484a4905462d904bd63aab5"
+  },
+  {
+   "nr": 112,
+   "stadt_qid": "Q41185",
+   "stadt": "Caen",
+   "stadt_en": "Caen",
+   "staat_qid": "Q142",
+   "staat_en": "France",
+   "staat_de": "Frankreich",
+   "staat_alias_en": [
+    "French Republic"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q90",
+     "en": "Paris",
+     "de": "Paris",
+     "alias_en": [
+      "City of Light",
+      "City of Love",
+      "Lutetia"
+     ]
+    }
+   ],
+   "sortier_hash": "24edc2c99549e5203223b132c30616346334f58771fecbfbb2155f22694ee603"
+  },
+  {
+   "nr": 113,
+   "stadt_qid": "Q740236",
+   "stadt": "Assela",
+   "stadt_en": "Assela",
+   "staat_qid": "Q115",
+   "staat_en": "Ethiopia",
+   "staat_de": "Äthiopien",
+   "staat_alias_en": [
+    "Federal Democratic Republic of Ethiopia",
+    "et"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3624",
+     "en": "Addis Ababa",
+     "de": "Addis Abeba",
+     "alias_en": [
+      "Addis Abäba",
+      "Finfinne"
+     ]
+    }
+   ],
+   "sortier_hash": "2639110fd487f5d6077a13b16b1d5c91bbf0329ff052bb2ab10fd5efdf7e204c"
+  },
+  {
+   "nr": 114,
+   "stadt_qid": "Q42168",
+   "stadt": "Clermont-Ferrand",
+   "stadt_en": "Clermont-Ferrand",
+   "staat_qid": "Q142",
+   "staat_en": "France",
+   "staat_de": "Frankreich",
+   "staat_alias_en": [
+    "French Republic"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q90",
+     "en": "Paris",
+     "de": "Paris",
+     "alias_en": [
+      "City of Light",
+      "City of Love",
+      "Lutetia"
+     ]
+    }
+   ],
+   "sortier_hash": "26442ef754948018228c8668b87fb5b2b3156e3d671d805b8dad31597d3ed8a5"
+  },
+  {
+   "nr": 115,
+   "stadt_qid": "Q170688",
+   "stadt": "Santa Cruz de la Sierra",
+   "stadt_en": "Santa Cruz de la Sierra",
+   "staat_qid": "Q750",
+   "staat_en": "Bolivia",
+   "staat_de": "Bolivien",
+   "staat_alias_en": [
+    "Bolivia (Plurinational State of)",
+    "Plurinational State of Bolivia",
+    "Republic of Bolivia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1491",
+     "en": "La Paz",
+     "de": "La Paz",
+     "alias_en": [
+      "Chuqi Yapu",
+      "Chuqiyapu",
+      "Nuestra Señora de La Paz"
+     ]
+    },
+    {
+     "qid": "Q2907",
+     "en": "Sucre",
+     "de": "Sucre",
+     "alias_en": [
+      "Charcas",
+      "Chuquisaca",
+      "La Plata",
+      "The Illustrious and Heroic Sucre"
+     ]
+    }
+   ],
+   "sortier_hash": "26ebc1759212bd50fe77ba927aeb049555bf72e869d7bf8d6406844a50ce734c"
+  },
+  {
+   "nr": 116,
+   "stadt_qid": "Q333476",
+   "stadt": "Ségou",
+   "stadt_en": "Ségou",
+   "staat_qid": "Q912",
+   "staat_en": "Mali",
+   "staat_de": "Mali",
+   "staat_alias_en": [
+    "Republic of Mali",
+    "ml"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3703",
+     "en": "Bamako",
+     "de": "Bamako",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "271a0e8b2f8c4c3ee6179f6e1dd27d43553ba1150adcb48756d89af01bfe8bdf"
+  },
+  {
+   "nr": 117,
+   "stadt_qid": "Q168057",
+   "stadt": "Craiova",
+   "stadt_en": "Craiova",
+   "staat_qid": "Q218",
+   "staat_en": "Romania",
+   "staat_de": "Rumänien",
+   "staat_alias_en": [
+    "Roumania",
+    "Rumania"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q19660",
+     "en": "Bucharest",
+     "de": "Bukarest",
+     "alias_en": [
+      "Bucharest, Romania",
+      "Bucuresti",
+      "Bucureşti",
+      "București",
+      "Little Paris",
+      "Paris of the East"
+     ]
+    }
+   ],
+   "sortier_hash": "28864c97d3b4f383ed2d8c992e01b5e5b23dff903de3f5d1fd63a3ffd21c2ce0"
+  },
+  {
+   "nr": 118,
+   "stadt_qid": "Q431533",
+   "stadt": "Chingola",
+   "stadt_en": "Chingola",
+   "staat_qid": "Q953",
+   "staat_en": "Zambia",
+   "staat_de": "Sambia",
+   "staat_alias_en": [
+    "Republic of Zambia",
+    "Zed"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3881",
+     "en": "Lusaka",
+     "de": "Lusaka",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "28f23efa0a97e379408e4cff3ebd69c0e93830fd56af6b07f231760f3fcd07e9"
+  },
+  {
+   "nr": 119,
+   "stadt_qid": "Q3774",
+   "stadt": "Chillán",
+   "stadt_en": "Chillán",
+   "staat_qid": "Q298",
+   "staat_en": "Chile",
+   "staat_de": "Chile",
+   "staat_alias_en": [
+    "CHI",
+    "Republic of Chile"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2887",
+     "en": "Santiago",
+     "de": "Santiago de Chile",
+     "alias_en": [
+      "Greater Santiago",
+      "Santiago, Chile"
+     ]
+    }
+   ],
+   "sortier_hash": "2a9b85d10a742003caf591bbbe77f4698762f56e8847905a550cb3051c2d87af"
+  },
+  {
+   "nr": 120,
+   "stadt_qid": "Q279009",
+   "stadt": "David",
+   "stadt_en": "David",
+   "staat_qid": "Q804",
+   "staat_en": "Panama",
+   "staat_de": "Panama",
+   "staat_alias_en": [
+    "Republic of Panama",
+    "pa"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3306",
+     "en": "Panama City",
+     "de": "Panama-Stadt",
+     "alias_en": [
+      "Ciudad de Panama",
+      "Ciudad de Panamá",
+      "Panama",
+      "Panamá"
+     ]
+    }
+   ],
+   "sortier_hash": "2aef27b5ec8e0680dc9c4a0c58e976d3aecd747d2d36b6e8f9d90ffa22de9c96"
+  },
+  {
+   "nr": 121,
+   "stadt_qid": "Q193486",
+   "stadt": "Dire Dawa",
+   "stadt_en": "Dire Dawa",
+   "staat_qid": "Q115",
+   "staat_en": "Ethiopia",
+   "staat_de": "Äthiopien",
+   "staat_alias_en": [
+    "Federal Democratic Republic of Ethiopia",
+    "et"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3624",
+     "en": "Addis Ababa",
+     "de": "Addis Abeba",
+     "alias_en": [
+      "Addis Abäba",
+      "Finfinne"
+     ]
+    }
+   ],
+   "sortier_hash": "2b8df302ae2fa3f6edbb33fe228fdeb8de14ccecc9e2f1281b586b474afb4086"
+  },
+  {
+   "nr": 122,
+   "stadt_qid": "Q35747",
+   "stadt": "Tuy Hòa",
+   "stadt_en": "Tuy Hòa",
+   "staat_qid": "Q881",
+   "staat_en": "Vietnam",
+   "staat_de": "Vietnam",
+   "staat_alias_en": [
+    "SRV",
+    "Socialist Republic of Viet Nam",
+    "VIE",
+    "VNM"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1858",
+     "en": "Hanoi",
+     "de": "Hanoi",
+     "alias_en": [
+      "Dong Do",
+      "Ha Noi",
+      "Hà Nội",
+      "Thang Long",
+      "Tonkin",
+      "Đại La"
+     ]
+    }
+   ],
+   "sortier_hash": "2bae484721c3d4bfc8f08e75bc820c033eaeef2e3d78f95a643d6aa677330f43"
+  },
+  {
+   "nr": 123,
+   "stadt_qid": "Q72818",
+   "stadt": "Hải Phòng",
+   "stadt_en": "Haiphong",
+   "staat_qid": "Q881",
+   "staat_en": "Vietnam",
+   "staat_de": "Vietnam",
+   "staat_alias_en": [
+    "SRV",
+    "Socialist Republic of Viet Nam",
+    "VIE",
+    "VNM"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1858",
+     "en": "Hanoi",
+     "de": "Hanoi",
+     "alias_en": [
+      "Dong Do",
+      "Ha Noi",
+      "Hà Nội",
+      "Thang Long",
+      "Tonkin",
+      "Đại La"
+     ]
+    }
+   ],
+   "sortier_hash": "2bb98185103963864306a9613aa07e5e6744d726b332c90301d56b7cc0ca0ef7"
+  },
+  {
+   "nr": 124,
+   "stadt_qid": "Q1643",
+   "stadt": "Taguig",
+   "stadt_en": "Taguig",
+   "staat_qid": "Q928",
+   "staat_en": "Philippines",
+   "staat_de": "Philippinen",
+   "staat_alias_en": [
+    "Philippine Islands",
+    "RP",
+    "Republic of the Philippines",
+    "The Philippines"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1461",
+     "en": "Manila",
+     "de": "Manila",
+     "alias_en": [
+      "City of Manila",
+      "Pearl of the Orient",
+      "Queen City of the Pacific and others"
+     ]
+    }
+   ],
+   "sortier_hash": "2c0d9dfbf2d665300ca5db9e5b4dab9fc50624b4ba0055208f4aeccf723dd451"
+  },
+  {
+   "nr": 125,
+   "stadt_qid": "Q157144",
+   "stadt": "Winnyzja",
+   "stadt_en": "Vinnytsia",
+   "staat_qid": "Q212",
+   "staat_en": "Ukraine",
+   "staat_de": "Ukraine",
+   "staat_alias_en": [
+    "Ukr.",
+    "Ukrainia",
+    "Ukraïna"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1899",
+     "en": "Kyiv",
+     "de": "Kiew",
+     "alias_en": [
+      "Kief",
+      "Kieff",
+      "Kiew",
+      "Kiof",
+      "Kioff",
+      "Kiou",
+      "Kiovia",
+      "Kiow",
+      "Kiowia",
+      "Kiyev",
+      "Kyiw",
+      "Kyjiw",
+      "Kyïv",
+      "Kyїv"
+     ]
+    }
+   ],
+   "sortier_hash": "2c8490bcf8315588d371415d8a78a2410bc39a5ceb5a0220571661688ca768b4"
+  },
+  {
+   "nr": 126,
+   "stadt_qid": "Q485496",
+   "stadt": "Schymkent",
+   "stadt_en": "Shymkent",
+   "staat_qid": "Q232",
+   "staat_en": "Kazakhstan",
+   "staat_de": "Kasachstan",
+   "staat_alias_en": [
+    "Republic of Kazakhstan",
+    "Republic of Qazaqstan",
+    "kz"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1520",
+     "en": "Astana",
+     "de": "Astana",
+     "alias_en": [
+      "Akmola",
+      "Akmolinsk",
+      "Aqmola",
+      "Nur-Sultan",
+      "Tselinograd"
+     ]
+    }
+   ],
+   "sortier_hash": "2dbdf28b634c33b069a6b965742cc77f6dd2ec5d9dc94e77f1755549ad526d35"
+  },
+  {
+   "nr": 127,
+   "stadt_qid": "Q1023359",
+   "stadt": "Jalapa",
+   "stadt_en": "Jalapa",
+   "staat_qid": "Q774",
+   "staat_en": "Guatemala",
+   "staat_de": "Guatemala",
+   "staat_alias_en": [
+    "GT",
+    "GTM",
+    "Republic of Guatemala",
+    "gt"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1555",
+     "en": "Guatemala City",
+     "de": "Guatemala-Stadt",
+     "alias_en": [
+      "City of Guatemala",
+      "Guate",
+      "Guatemala",
+      "Guatemala (Guatemala)",
+      "New Guatemala of Assumption",
+      "Nueva Guatemala de la Asunción"
+     ]
+    }
+   ],
+   "sortier_hash": "2e28eaa16e213c94119263af657afadaa67d256ef08435fb2923cb8becd5ab21"
+  },
+  {
+   "nr": 128,
+   "stadt_qid": "Q102397",
+   "stadt": "Miskolc",
+   "stadt_en": "Miskolc",
+   "staat_qid": "Q28",
+   "staat_en": "Hungary",
+   "staat_de": "Ungarn",
+   "staat_alias_en": [],
+   "hauptstadt": [
+    {
+     "qid": "Q1781",
+     "en": "Budapest",
+     "de": "Budapest",
+     "alias_en": [
+      "Alt-Ofen",
+      "Buda",
+      "Buda Pest",
+      "Buda-Pest",
+      "Buda-Pesth",
+      "Budapest, Hungary",
+      "Budapesta",
+      "Budapeszt",
+      "Budapešť",
+      "Budim",
+      "Budon",
+      "Budín",
+      "Ofen",
+      "Pest",
+      "Pešta",
+      "Pešť"
+     ]
+    }
+   ],
+   "sortier_hash": "2efe8d7d6c8c7d60fc9a08fc383459737b6c8c2d0992a6532487293d7a9cfc99"
+  },
+  {
+   "nr": 129,
+   "stadt_qid": "Q406358",
+   "stadt": "Koforidua",
+   "stadt_en": "Koforidua",
+   "staat_qid": "Q117",
+   "staat_en": "Ghana",
+   "staat_de": "Ghana",
+   "staat_alias_en": [],
+   "hauptstadt": [
+    {
+     "qid": "Q3761",
+     "en": "Accra",
+     "de": "Accra",
+     "alias_en": [
+      "Akra"
+     ]
+    }
+   ],
+   "sortier_hash": "2f02d8206e7985f3e0583d9d40a42659be4cf745528df3334205e3e455a9ef3b"
+  },
+  {
+   "nr": 130,
+   "stadt_qid": "Q664550",
+   "stadt": "Maradi",
+   "stadt_en": "Maradi",
+   "staat_qid": "Q1032",
+   "staat_en": "Niger",
+   "staat_de": "Niger",
+   "staat_alias_en": [
+    "Republic Niger",
+    "Republic of Niger",
+    "Republic of the Niger",
+    "The Niger",
+    "ne"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3674",
+     "en": "Niamey",
+     "de": "Niamey",
+     "alias_en": [
+      "Niamey Urban Community"
+     ]
+    }
+   ],
+   "sortier_hash": "304fadc481b04431669f198d623bea79df42b0abcbae16979723db1bf7f00b6b"
+  },
+  {
+   "nr": 131,
+   "stadt_qid": "Q986207",
+   "stadt": "Carrefour",
+   "stadt_en": "Carrefour",
+   "staat_qid": "Q790",
+   "staat_en": "Haiti",
+   "staat_de": "Haiti",
+   "staat_alias_en": [
+    "Ayiti",
+    "HAI",
+    "Haitian Republic",
+    "Hayti",
+    "Republic of Haiti",
+    "ht"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q34261",
+     "en": "Port-au-Prince",
+     "de": "Port-au-Prince",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "311cfd2c65f37fbf39e85eeddfdc9e391fd38ad8ca8b78e265be153954e9ca12"
+  },
+  {
+   "nr": 132,
+   "stadt_qid": "Q740687",
+   "stadt": "Guéckédou",
+   "stadt_en": "Guéckédougou",
+   "staat_qid": "Q1006",
+   "staat_en": "Guinea",
+   "staat_de": "Guinea",
+   "staat_alias_en": [
+    "GUI",
+    "Guinea-Conakry",
+    "Republic of Guinea",
+    "gn"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3733",
+     "en": "Conakry",
+     "de": "Conakry",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "31215040989304d7b0a09eb5bdde93e32b72dfb84060c44c9100f54037d46c21"
+  },
+  {
+   "nr": 133,
+   "stadt_qid": "Q320015",
+   "stadt": "Pasto",
+   "stadt_en": "Pasto",
+   "staat_qid": "Q739",
+   "staat_en": "Colombia",
+   "staat_de": "Kolumbien",
+   "staat_alias_en": [
+    "Colombiá",
+    "Republic of Colombia",
+    "The Republic of Colombia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2841",
+     "en": "Bogotá",
+     "de": "Bogotá",
+     "alias_en": [
+      "Bogota, Colombia",
+      "Bogotá, D.C.",
+      "Santafé de Bogotá"
+     ]
+    }
+   ],
+   "sortier_hash": "3150946573768b774b1ed75146518ee07aaf20f31cfc05d838f23d4e73211f5c"
+  },
+  {
+   "nr": 134,
+   "stadt_qid": "Q131818",
+   "stadt": "Oran",
+   "stadt_en": "Oran",
+   "staat_qid": "Q262",
+   "staat_en": "Algeria",
+   "staat_de": "Algerien",
+   "staat_alias_en": [
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3561",
+     "en": "Algiers",
+     "de": "Algier",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "3362a7e9d230d38895d35fde6efa58fcf324ad5a2fbb199a408049cc2a5c1e69"
+  },
+  {
+   "nr": 135,
+   "stadt_qid": "Q245023",
+   "stadt": "Taichung",
+   "stadt_en": "Taichung",
+   "staat_qid": "Q865",
+   "staat_en": "Taiwan",
+   "staat_de": "Taiwan",
+   "staat_alias_en": [
+    "China, Republic of",
+    "Chinese Republic",
+    "Chinese Taipei",
+    "Chunghwa Minkuo",
+    "Chunghwa Minkwo",
+    "Free China",
+    "Nationalist China",
+    "ROC",
+    "Republic of China",
+    "Republic of China (Taiwan)",
+    "TW",
+    "TWN",
+    "Taiwan",
+    "Taiwan ROC",
+    "The ROC"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1867",
+     "en": "Taipei",
+     "de": "Taipeh",
+     "alias_en": [
+      "City of Taipei",
+      "Tai Pei",
+      "Taibei",
+      "Taihoku",
+      "Taipak",
+      "Taipei City",
+      "Tanshoui",
+      "The City of Azaleas",
+      "Thoipet",
+      "Thòi-pet",
+      "Tâi-pak"
+     ]
+    }
+   ],
+   "sortier_hash": "336372147e367a480ce06510e9a711e0b13ea6c2b0135923f6d920eafc3104c0"
+  },
+  {
+   "nr": 136,
+   "stadt_qid": "Q180522",
+   "stadt": "Aqaba",
+   "stadt_en": "Aqaba",
+   "staat_qid": "Q810",
+   "staat_en": "Jordan",
+   "staat_de": "Jordanien",
+   "staat_alias_en": [
+    "Giordania",
+    "HKJ",
+    "Hashemite Kingdom of Jordan",
+    "ISO 3166-1:JO",
+    "Kingdom of Jordan",
+    "State of Jordan",
+    "Yarden"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3805",
+     "en": "Amman",
+     "de": "Amman",
+     "alias_en": [
+      "Aman",
+      "Amman, Jordan",
+      "Ammon",
+      "Mint of Philadelphia",
+      "Philadelphia",
+      "ʿAmmān"
+     ]
+    }
+   ],
+   "sortier_hash": "346352e253afd780e0548665d15a09f62d60b875575ac6de3709043d7ed4c211"
+  },
+  {
+   "nr": 137,
+   "stadt_qid": "Q192918",
+   "stadt": "Sabrata",
+   "stadt_en": "Sabratha",
+   "staat_qid": "Q1016",
+   "staat_en": "Libya",
+   "staat_de": "Libyen",
+   "staat_alias_en": [
+    "LBA",
+    "State of Libya",
+    "ly"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3579",
+     "en": "Tripoli",
+     "de": "Tripolis",
+     "alias_en": [
+      "Tarabulus"
+     ]
+    }
+   ],
+   "sortier_hash": "36377eb391b0faeb78a54d62e820f6f3c96d2efadf86692c74b49d3ae4142730"
+  },
+  {
+   "nr": 138,
+   "stadt_qid": "Q1020384",
+   "stadt": "Labé",
+   "stadt_en": "Labé",
+   "staat_qid": "Q1006",
+   "staat_en": "Guinea",
+   "staat_de": "Guinea",
+   "staat_alias_en": [
+    "GUI",
+    "Guinea-Conakry",
+    "Republic of Guinea",
+    "gn"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3733",
+     "en": "Conakry",
+     "de": "Conakry",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "36ae476b8e5dafe9072ee72e76b60071d4a458b17cbcc3b298b943953c582794"
+  },
+  {
+   "nr": 139,
+   "stadt_qid": "Q137271",
+   "stadt": "Kota Kinabalu",
+   "stadt_en": "Kota Kinabalu",
+   "staat_qid": "Q833",
+   "staat_en": "Malaysia",
+   "staat_de": "Malaysia",
+   "staat_alias_en": [
+    "Federation of Malaysia",
+    "Malaysia Federation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1865",
+     "en": "Kuala Lumpur",
+     "de": "Kuala Lumpur",
+     "alias_en": [
+      "Federal Territory of Kuala Lumpur",
+      "K.L.",
+      "KL"
+     ]
+    }
+   ],
+   "sortier_hash": "385ecac69db8877bcb09b7647099cbf9b78b8e61a93637f44d7e1df531f49c37"
+  },
+  {
+   "nr": 140,
+   "stadt_qid": "Q134712",
+   "stadt": "Šiauliai",
+   "stadt_en": "Šiauliai",
+   "staat_qid": "Q37",
+   "staat_en": "Lithuania",
+   "staat_de": "Litauen",
+   "staat_alias_en": [
+    "Republic of Lithuania"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q216",
+     "en": "Vilnius",
+     "de": "Vilnius",
+     "alias_en": [
+      "Vilnia",
+      "Vilno",
+      "Vilnyus",
+      "Vilnė",
+      "Viĺnia",
+      "Viļņa"
+     ]
+    }
+   ],
+   "sortier_hash": "387a9b3f8cbdcc9a87108ca1fc91af99f7a50fd8fa3b4e0b833afa062ebec733"
+  },
+  {
+   "nr": 141,
+   "stadt_qid": "Q849859",
+   "stadt": "Florencia",
+   "stadt_en": "Florencia",
+   "staat_qid": "Q739",
+   "staat_en": "Colombia",
+   "staat_de": "Kolumbien",
+   "staat_alias_en": [
+    "Colombiá",
+    "Republic of Colombia",
+    "The Republic of Colombia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2841",
+     "en": "Bogotá",
+     "de": "Bogotá",
+     "alias_en": [
+      "Bogota, Colombia",
+      "Bogotá, D.C.",
+      "Santafé de Bogotá"
+     ]
+    }
+   ],
+   "sortier_hash": "388ac8f6b999a23033937f9e98986639b37dcf97affe3fae93cf211f3d2b4113"
+  },
+  {
+   "nr": 142,
+   "stadt_qid": "Q131301",
+   "stadt": "Homs",
+   "stadt_en": "Homs",
+   "staat_qid": "Q858",
+   "staat_en": "Syria",
+   "staat_de": "Syrien",
+   "staat_alias_en": [
+    "Syrian Arab Republic",
+    "Sūriyā"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3766",
+     "en": "Damascus",
+     "de": "Damaskus",
+     "alias_en": [
+      "Jasmine city",
+      "Mint of Damascus",
+      "Sham city"
+     ]
+    }
+   ],
+   "sortier_hash": "38d5080972d9b44641949b212213e24edc93f5fbec88837182e987849448fac7"
+  },
+  {
+   "nr": 143,
+   "stadt_qid": "Q221914",
+   "stadt": "Moçâmedes",
+   "stadt_en": "Moçâmedes",
+   "staat_qid": "Q916",
+   "staat_en": "Angola",
+   "staat_de": "Angola",
+   "staat_alias_en": [
+    "Ngola",
+    "Republic of Angola",
+    "ao"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3897",
+     "en": "Luanda",
+     "de": "Luanda",
+     "alias_en": [
+      "Loanda",
+      "Loanda, Angola",
+      "Luanda, Angola",
+      "Saint Paul of Loanda",
+      "Saint Paul of Luanda",
+      "Sao Paulo de Loanda",
+      "Sao Paulo, Angola",
+      "St Paul of Loanda",
+      "St Paul of Luanda",
+      "St. Paul of Loanda",
+      "St. Paul of Luanda",
+      "São Paulo da Assunção de Loanda",
+      "São Paulo de Loanda",
+      "São Paulo, Angola"
+     ]
+    }
+   ],
+   "sortier_hash": "39d26cdbc4a4f9d4352a0b6835d46d27456c7d8fcffb2eb530aa0eba987d1a09"
+  },
+  {
+   "nr": 144,
+   "stadt_qid": "Q2794758",
+   "stadt": "El Djelfa",
+   "stadt_en": "Djelfa",
+   "staat_qid": "Q262",
+   "staat_en": "Algeria",
+   "staat_de": "Algerien",
+   "staat_alias_en": [
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3561",
+     "en": "Algiers",
+     "de": "Algier",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "3a01397abfcea26a7240ba15cc3f31300f32e9dfb196e70918df4c1a95a1d062"
+  },
+  {
+   "nr": 145,
+   "stadt_qid": "Q1771398",
+   "stadt": "Riffa",
+   "stadt_en": "Riffa",
+   "staat_qid": "Q398",
+   "staat_en": "Bahrain",
+   "staat_de": "Bahrain",
+   "staat_alias_en": [
+    "Bahrein Islands",
+    "Dawlat al-Bahrain",
+    "ISO 3166-1:BH",
+    "Kingdom of Bahrain",
+    "Mamlakat al-Baḥrayn",
+    "bh"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3882",
+     "en": "Manama",
+     "de": "Manama",
+     "alias_en": [
+      "al-Manāmah"
+     ]
+    }
+   ],
+   "sortier_hash": "3a68b40016d1416ecd690ffb82aa18fb75667cf4ca612b7251b1272552ed14c9"
+  },
+  {
+   "nr": 146,
+   "stadt_qid": "Q231765",
+   "stadt": "Geelong",
+   "stadt_en": "Geelong",
+   "staat_qid": "Q408",
+   "staat_en": "Australia",
+   "staat_de": "Australien",
+   "staat_alias_en": [
+    "'Straya",
+    "Aussieland",
+    "Commonwealth of Australia",
+    "Down Under",
+    "New Holland",
+    "New Hollandia",
+    "Nova Hollandia",
+    "Oz",
+    "Stralia",
+    "Straya",
+    "Stria",
+    "The Commonwealth of Australia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3114",
+     "en": "Canberra",
+     "de": "Canberra",
+     "alias_en": [
+      "Canberra, Australia",
+      "Canberra, Australian Capital Territory"
+     ]
+    }
+   ],
+   "sortier_hash": "3add981254e35db8d8e8b7bfac65181fa55156dcfb6215540a8bd17895f0f63d"
+  },
+  {
+   "nr": 147,
+   "stadt_qid": "Q49292312",
+   "stadt": "Vila Franca de Xira",
+   "stadt_en": "Vila Franca de Xira",
+   "staat_qid": "Q45",
+   "staat_en": "Portugal",
+   "staat_de": "Portugal",
+   "staat_alias_en": [
+    "POR",
+    "Portuguese Republic"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q597",
+     "en": "Lisbon",
+     "de": "Lissabon",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "3b0fa8491b50f53ea444b1386bcc96649579b1d875c244909cb40198a313c54b"
+  },
+  {
+   "nr": 148,
+   "stadt_qid": "Q185134",
+   "stadt": "Tlemcen",
+   "stadt_en": "Tlemcen",
+   "staat_qid": "Q262",
+   "staat_en": "Algeria",
+   "staat_de": "Algerien",
+   "staat_alias_en": [
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3561",
+     "en": "Algiers",
+     "de": "Algier",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "3df2029b9947376cad6dfa296b01c85c849ddfca32ebe477c078cf753eebd56e"
+  },
+  {
+   "nr": 149,
+   "stadt_qid": "Q986803",
+   "stadt": "Miri",
+   "stadt_en": "Miri",
+   "staat_qid": "Q833",
+   "staat_en": "Malaysia",
+   "staat_de": "Malaysia",
+   "staat_alias_en": [
+    "Federation of Malaysia",
+    "Malaysia Federation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1865",
+     "en": "Kuala Lumpur",
+     "de": "Kuala Lumpur",
+     "alias_en": [
+      "Federal Territory of Kuala Lumpur",
+      "K.L.",
+      "KL"
+     ]
+    }
+   ],
+   "sortier_hash": "3e0e971a802ad42d358e68a2831a5d4608a07c911fd82b5364627680cad3525b"
+  },
+  {
+   "nr": 150,
+   "stadt_qid": "Q178405",
+   "stadt": "Larisa",
+   "stadt_en": "Larissa",
+   "staat_qid": "Q41",
+   "staat_en": "Greece",
+   "staat_de": "Griechenland",
+   "staat_alias_en": [
+    "Greek Republic",
+    "Hellas, Greece",
+    "Hellenic Republic",
+    "el",
+    "gr"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1524",
+     "en": "Athens",
+     "de": "Athen",
+     "alias_en": [
+      "Athenae",
+      "Athens city"
+     ]
+    }
+   ],
+   "sortier_hash": "3e9689295dd25d5e67e8f77a9f025973e1bc45a40a27aa4054f44d37900806fd"
+  },
+  {
+   "nr": 151,
+   "stadt_qid": "Q583619",
+   "stadt": "Owerri",
+   "stadt_en": "Owerri",
+   "staat_qid": "Q1033",
+   "staat_en": "Nigeria",
+   "staat_de": "Nigeria",
+   "staat_alias_en": [
+    "Federal Republic of Nigeria",
+    "Naija"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3787",
+     "en": "Abuja",
+     "de": null,
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "3f117224f7680e36582efa0b41c83e02797489bcd7f5eaff1af86b2a4e4fa29a"
+  },
+  {
+   "nr": 152,
+   "stadt_qid": "Q1209404",
+   "stadt": "Hpa-an",
+   "stadt_en": "Hpa-An",
+   "staat_qid": "Q836",
+   "staat_en": "Myanmar",
+   "staat_de": "Myanmar",
+   "staat_alias_en": [
+    "Birmania",
+    "MM",
+    "MMR",
+    "Republic of the Union of Myanmar",
+    "Union of Burma"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q37400",
+     "en": "Naypyidaw",
+     "de": "Naypyidaw",
+     "alias_en": [
+      "Nay Pyi Taw",
+      "Naypyitaw"
+     ]
+    }
+   ],
+   "sortier_hash": "409ae677a6ead4f25f2bfd3a3e909e9e5714f70554c26f72255d5b614e99d4d4"
+  },
+  {
+   "nr": 153,
+   "stadt_qid": "Q325164",
+   "stadt": "Kayes",
+   "stadt_en": "Kayes",
+   "staat_qid": "Q912",
+   "staat_en": "Mali",
+   "staat_de": "Mali",
+   "staat_alias_en": [
+    "Republic of Mali",
+    "ml"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3703",
+     "en": "Bamako",
+     "de": "Bamako",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "42f3343f27e350e3f1f48267ee93afda8752467c377dcf681060ef258647ff2b"
+  },
+  {
+   "nr": 154,
+   "stadt_qid": "Q115527",
+   "stadt": "Las Tunas",
+   "stadt_en": "Las Tunas",
+   "staat_qid": "Q241",
+   "staat_en": "Cuba",
+   "staat_de": "Kuba",
+   "staat_alias_en": [
+    "Republic of Cuba",
+    "cu"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1563",
+     "en": "Havana",
+     "de": "Havanna",
+     "alias_en": [
+      "Habana",
+      "Havana, Cuba",
+      "La Habana"
+     ]
+    }
+   ],
+   "sortier_hash": "42f80363a5207d4ad60cc60186a9f2841e2f7389a73c9382e88a32be9e472a8b"
+  },
+  {
+   "nr": 155,
+   "stadt_qid": "Q58976",
+   "stadt": "Piräus",
+   "stadt_en": "Piraeus",
+   "staat_qid": "Q41",
+   "staat_en": "Greece",
+   "staat_de": "Griechenland",
+   "staat_alias_en": [
+    "Greek Republic",
+    "Hellas, Greece",
+    "Hellenic Republic",
+    "el",
+    "gr"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1524",
+     "en": "Athens",
+     "de": "Athen",
+     "alias_en": [
+      "Athenae",
+      "Athens city"
+     ]
+    }
+   ],
+   "sortier_hash": "435877123d747c704263885073ebd44ed1e280eab2de6f0798c01e439671c421"
+  },
+  {
+   "nr": 156,
+   "stadt_qid": "Q48256",
+   "stadt": "Dnipro",
+   "stadt_en": "Dnipro",
+   "staat_qid": "Q212",
+   "staat_en": "Ukraine",
+   "staat_de": "Ukraine",
+   "staat_alias_en": [
+    "Ukr.",
+    "Ukrainia",
+    "Ukraïna"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1899",
+     "en": "Kyiv",
+     "de": "Kiew",
+     "alias_en": [
+      "Kief",
+      "Kieff",
+      "Kiew",
+      "Kiof",
+      "Kioff",
+      "Kiou",
+      "Kiovia",
+      "Kiow",
+      "Kiowia",
+      "Kiyev",
+      "Kyiw",
+      "Kyjiw",
+      "Kyïv",
+      "Kyїv"
+     ]
+    }
+   ],
+   "sortier_hash": "439c7fe7c22e569c0ec0a888f436ccf10efca7b9c0281a2a896c158d9f16e7d1"
+  },
+  {
+   "nr": 157,
+   "stadt_qid": "Q217040",
+   "stadt": "Tamale",
+   "stadt_en": "Tamale",
+   "staat_qid": "Q117",
+   "staat_en": "Ghana",
+   "staat_de": "Ghana",
+   "staat_alias_en": [],
+   "hauptstadt": [
+    {
+     "qid": "Q3761",
+     "en": "Accra",
+     "de": "Accra",
+     "alias_en": [
+      "Akra"
+     ]
+    }
+   ],
+   "sortier_hash": "445ad544a4dad634f397336aaa7572a745934f3162472f31508c0734781922d3"
+  },
+  {
+   "nr": 158,
+   "stadt_qid": "Q997821",
+   "stadt": "Delmas",
+   "stadt_en": "Delmas",
+   "staat_qid": "Q790",
+   "staat_en": "Haiti",
+   "staat_de": "Haiti",
+   "staat_alias_en": [
+    "Ayiti",
+    "HAI",
+    "Haitian Republic",
+    "Hayti",
+    "Republic of Haiti",
+    "ht"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q34261",
+     "en": "Port-au-Prince",
+     "de": "Port-au-Prince",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "446e65c0336ce1513cde2d551ae1524d257d627105565c61d3ab0668510452fd"
+  },
+  {
+   "nr": 159,
+   "stadt_qid": "Q25732",
+   "stadt": "Örebro",
+   "stadt_en": "Örebro",
+   "staat_qid": "Q34",
+   "staat_en": "Sweden",
+   "staat_de": "Schweden",
+   "staat_alias_en": [
+    "Kingdom of Sweden",
+    "Swedish Kingdom",
+    "se"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1754",
+     "en": "Stockholm",
+     "de": "Stockholm",
+     "alias_en": [
+      "STHLM",
+      "Sthlm"
+     ]
+    }
+   ],
+   "sortier_hash": "473c93524c3eea7c572fc0ccd1cd979f1898e8c88196ae9f202da0d70fbbbd48"
+  },
+  {
+   "nr": 160,
+   "stadt_qid": "Q1018592",
+   "stadt": "Porto Amboim",
+   "stadt_en": "Porto Amboim",
+   "staat_qid": "Q916",
+   "staat_en": "Angola",
+   "staat_de": "Angola",
+   "staat_alias_en": [
+    "Ngola",
+    "Republic of Angola",
+    "ao"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3897",
+     "en": "Luanda",
+     "de": "Luanda",
+     "alias_en": [
+      "Loanda",
+      "Loanda, Angola",
+      "Luanda, Angola",
+      "Saint Paul of Loanda",
+      "Saint Paul of Luanda",
+      "Sao Paulo de Loanda",
+      "Sao Paulo, Angola",
+      "St Paul of Loanda",
+      "St Paul of Luanda",
+      "St. Paul of Loanda",
+      "St. Paul of Luanda",
+      "São Paulo da Assunção de Loanda",
+      "São Paulo de Loanda",
+      "São Paulo, Angola"
+     ]
+    }
+   ],
+   "sortier_hash": "47d49df239e137326a13901c10a7a6db956ba7294338d4f34e301d527480bd72"
+  },
+  {
+   "nr": 161,
+   "stadt_qid": "Q4253369",
+   "stadt": "Laksham",
+   "stadt_en": "Laksham",
+   "staat_qid": "Q902",
+   "staat_en": "Bangladesh",
+   "staat_de": "Bangladesch",
+   "staat_alias_en": [
+    "Bangla Desh",
+    "Country of Bengal",
+    "Land of Bengal",
+    "People's Republic of Bangladesh",
+    "bd"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1354",
+     "en": "Dhaka",
+     "de": "Dhaka",
+     "alias_en": [
+      "Dacca",
+      "Dhaka City"
+     ]
+    }
+   ],
+   "sortier_hash": "48adeda45ad2fb81e31cf5f7d0b0e6c96bfa04cee3895902b8da14de4d6673c0"
+  },
+  {
+   "nr": 162,
+   "stadt_qid": "Q12825018",
+   "stadt": "Colón",
+   "stadt_en": "Colón City",
+   "staat_qid": "Q804",
+   "staat_en": "Panama",
+   "staat_de": "Panama",
+   "staat_alias_en": [
+    "Republic of Panama",
+    "pa"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3306",
+     "en": "Panama City",
+     "de": "Panama-Stadt",
+     "alias_en": [
+      "Ciudad de Panama",
+      "Ciudad de Panamá",
+      "Panama",
+      "Panamá"
+     ]
+    }
+   ],
+   "sortier_hash": "48b4d8af373cb21548069b80e53e46f4a1d57e25fd3bad10ccff7596895a1532"
+  },
+  {
+   "nr": 163,
+   "stadt_qid": "Q855724",
+   "stadt": "Kampong Cham",
+   "stadt_en": "Kampong Cham",
+   "staat_qid": "Q424",
+   "staat_en": "Cambodia",
+   "staat_de": "Kambodscha",
+   "staat_alias_en": [
+    "Camboya",
+    "Campuchia",
+    "Kambodzha",
+    "Kamboja",
+    "Kampuchea",
+    "Kingdom of Cambodia",
+    "kh"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1850",
+     "en": "Phnom Penh",
+     "de": "Phnom Penh",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "4918bfadcc7ac854ad7cbeb6e3703f76d11dd9412f6c0c6e9ea371283bf960e8"
+  },
+  {
+   "nr": 164,
+   "stadt_qid": "Q1020901",
+   "stadt": "Obuasi",
+   "stadt_en": "Obuasi",
+   "staat_qid": "Q117",
+   "staat_en": "Ghana",
+   "staat_de": "Ghana",
+   "staat_alias_en": [],
+   "hauptstadt": [
+    {
+     "qid": "Q3761",
+     "en": "Accra",
+     "de": "Accra",
+     "alias_en": [
+      "Akra"
+     ]
+    }
+   ],
+   "sortier_hash": "4aa8a16c713e8e14a5fb6916e2eb615591e24ee4b63d3dabb898f6bd48916156"
+  },
+  {
+   "nr": 165,
+   "stadt_qid": "Q1001440",
+   "stadt": "Pétionville",
+   "stadt_en": "Pétion-Ville",
+   "staat_qid": "Q790",
+   "staat_en": "Haiti",
+   "staat_de": "Haiti",
+   "staat_alias_en": [
+    "Ayiti",
+    "HAI",
+    "Haitian Republic",
+    "Hayti",
+    "Republic of Haiti",
+    "ht"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q34261",
+     "en": "Port-au-Prince",
+     "de": "Port-au-Prince",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "4af97859b051712331bbab974528a1d98006116f7aa9eef837f38369bce80281"
+  },
+  {
+   "nr": 166,
+   "stadt_qid": "Q82070",
+   "stadt": "Tyros",
+   "stadt_en": "Tyre",
+   "staat_qid": "Q822",
+   "staat_en": "Lebanon",
+   "staat_de": "Libanon",
+   "staat_alias_en": [
+    "Lebanese Republic",
+    "Lubnan",
+    "Republic of Lebanon",
+    "State of Lebanon",
+    "lb"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3820",
+     "en": "Beirut",
+     "de": "Beirut",
+     "alias_en": [
+      "Beyrout"
+     ]
+    }
+   ],
+   "sortier_hash": "4badfd3467acd59f0f971a812510467664ffd556d2149f1c13b4569e3219c2ef"
+  },
+  {
+   "nr": 167,
+   "stadt_qid": "Q55630",
+   "stadt": "Novi Sad",
+   "stadt_en": "Novi Sad",
+   "staat_qid": "Q403",
+   "staat_en": "Serbia",
+   "staat_de": "Serbien",
+   "staat_alias_en": [
+    "RS",
+    "Republic of Serbia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3711",
+     "en": "Belgrade",
+     "de": "Belgrad",
+     "alias_en": [
+      "Belgrade, Serbia",
+      "City of Belgrade"
+     ]
+    }
+   ],
+   "sortier_hash": "4bfc2211f081ff0390517d857c6a9289f43ffe08ffd05c0371937b2fdefaaa5e"
+  },
+  {
+   "nr": 168,
+   "stadt_qid": "Q312209",
+   "stadt": "Buea",
+   "stadt_en": "Buea",
+   "staat_qid": "Q1009",
+   "staat_en": "Cameroon",
+   "staat_de": "Kamerun",
+   "staat_alias_en": [
+    "Republic of Cameroon"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3808",
+     "en": "Yaoundé",
+     "de": "Yaoundé",
+     "alias_en": [
+      "Ongola",
+      "Yaounde",
+      "Yaounde, Cameroon",
+      "Yaoundé, Cameroon"
+     ]
+    }
+   ],
+   "sortier_hash": "4c7d95e5038caaab70a1500cac4ea5119f2f7e06d335cf167b56e3f2cfaadfb3"
+  },
+  {
+   "nr": 169,
+   "stadt_qid": "Q193965",
+   "stadt": "Kamjanez-Podilskyj",
+   "stadt_en": "Kamianets-Podilskyi",
+   "staat_qid": "Q212",
+   "staat_en": "Ukraine",
+   "staat_de": "Ukraine",
+   "staat_alias_en": [
+    "Ukr.",
+    "Ukrainia",
+    "Ukraïna"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1899",
+     "en": "Kyiv",
+     "de": "Kiew",
+     "alias_en": [
+      "Kief",
+      "Kieff",
+      "Kiew",
+      "Kiof",
+      "Kioff",
+      "Kiou",
+      "Kiovia",
+      "Kiow",
+      "Kiowia",
+      "Kiyev",
+      "Kyiw",
+      "Kyjiw",
+      "Kyïv",
+      "Kyїv"
+     ]
+    }
+   ],
+   "sortier_hash": "4cce8478d95ab6fc85f3558114490a85977c8c9158f8383314dd289e021d6b9d"
+  },
+  {
+   "nr": 170,
+   "stadt_qid": "Q643112",
+   "stadt": "Tabora",
+   "stadt_en": "Tabora",
+   "staat_qid": "Q924",
+   "staat_en": "Tanzania",
+   "staat_de": "Tansania",
+   "staat_alias_en": [
+    "Tanzania, United Republic of",
+    "United Republic of Tanganyika and Zanzibar",
+    "United Republic of Tanzania",
+    "tz",
+    "tza"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3866",
+     "en": "Dodoma",
+     "de": "Dodoma",
+     "alias_en": [
+      "Dodoma City"
+     ]
+    }
+   ],
+   "sortier_hash": "4da328f95da980a9d09ce4279d27b4c175170ff9b6f9572addd7a008c32a10da"
+  },
+  {
+   "nr": 171,
+   "stadt_qid": "Q178385",
+   "stadt": "Sliwen",
+   "stadt_en": "Sliven",
+   "staat_qid": "Q219",
+   "staat_en": "Bulgaria",
+   "staat_de": "Bulgarien",
+   "staat_alias_en": [
+    "Bulgarian Republic",
+    "Republic of Bulgaria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q472",
+     "en": "Sofia",
+     "de": "Sofia",
+     "alias_en": [
+      "Serdica",
+      "Sofija",
+      "Sredets",
+      "Sredez"
+     ]
+    }
+   ],
+   "sortier_hash": "4f20540698fc88fb486e3d930bec9e14b01405b100de47ae643139f8b5ef3945"
+  },
+  {
+   "nr": 172,
+   "stadt_qid": "Q768864",
+   "stadt": "Nonthaburi",
+   "stadt_en": "Nonthaburi",
+   "staat_qid": "Q869",
+   "staat_en": "Thailand",
+   "staat_de": "Thailand",
+   "staat_alias_en": [
+    "Kingdom of Siam",
+    "Kingdom of Thailand",
+    "Prathet Thai",
+    "Ratcha-anachak Thai",
+    "Thai",
+    "The Kingdom of Siam",
+    "The Kingdom of Thailand",
+    "th"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1861",
+     "en": "Bangkok",
+     "de": "Bangkok",
+     "alias_en": [
+      "Bangkok, Thailand",
+      "Krung Thep",
+      "Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit",
+      "Sia-Yut'hia"
+     ]
+    }
+   ],
+   "sortier_hash": "51e49334bc8abf65e212294e3c723fe4a2a007ad6327526b961d496e0d77231f"
+  },
+  {
+   "nr": 173,
+   "stadt_qid": "Q244139",
+   "stadt": "Pinar del Río",
+   "stadt_en": "Pinar del Río",
+   "staat_qid": "Q241",
+   "staat_en": "Cuba",
+   "staat_de": "Kuba",
+   "staat_alias_en": [
+    "Republic of Cuba",
+    "cu"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1563",
+     "en": "Havana",
+     "de": "Havanna",
+     "alias_en": [
+      "Habana",
+      "Havana, Cuba",
+      "La Habana"
+     ]
+    }
+   ],
+   "sortier_hash": "52146ec2c70f6ea843c1919abf71fd5873b7b0bae0066a8d2512be5d30de670b"
+  },
+  {
+   "nr": 174,
+   "stadt_qid": "Q849292",
+   "stadt": "Pedro Juan Caballero",
+   "stadt_en": "Pedro Juan Caballero",
+   "staat_qid": "Q733",
+   "staat_en": "Paraguay",
+   "staat_de": "Paraguay",
+   "staat_alias_en": [
+    "Heart of South America",
+    "Republic of Paraguay"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2933",
+     "en": "Asunción",
+     "de": "Asunción",
+     "alias_en": [
+      "Assumption",
+      "Asu",
+      "Asuncion"
+     ]
+    }
+   ],
+   "sortier_hash": "52260ceb0757b2e3db828844285d8d8083e45d04d25cbed14c1e9205068391e2"
+  },
+  {
+   "nr": 175,
+   "stadt_qid": "Q178067",
+   "stadt": "Toamasina",
+   "stadt_en": "Toamasina",
+   "staat_qid": "Q1019",
+   "staat_en": "Madagascar",
+   "staat_de": "Madagaskar",
+   "staat_alias_en": [
+    "Malagascar",
+    "Malagaskar",
+    "Republic of Madagascar",
+    "mg"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3915",
+     "en": "Antananarivo",
+     "de": "Antananarivo",
+     "alias_en": [
+      "Analamanga",
+      "Iarivo",
+      "Tananarive"
+     ]
+    }
+   ],
+   "sortier_hash": "53be4f9fa6a671642587f6a23d838e1580e0c3f68517f71de62498770a62cd52"
+  },
+  {
+   "nr": 176,
+   "stadt_qid": "Q14467",
+   "stadt": "La Serena",
+   "stadt_en": "La Serena",
+   "staat_qid": "Q298",
+   "staat_en": "Chile",
+   "staat_de": "Chile",
+   "staat_alias_en": [
+    "CHI",
+    "Republic of Chile"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2887",
+     "en": "Santiago",
+     "de": "Santiago de Chile",
+     "alias_en": [
+      "Greater Santiago",
+      "Santiago, Chile"
+     ]
+    }
+   ],
+   "sortier_hash": "55de062e5763c3bc293637fd014f61e9414c06e70dff1a3821db5aa81f1470e5"
+  },
+  {
+   "nr": 177,
+   "stadt_qid": "Q2320876",
+   "stadt": "Sai'ūn",
+   "stadt_en": "Seiyun",
+   "staat_qid": "Q805",
+   "staat_en": "Yemen",
+   "staat_de": "Jemen",
+   "staat_alias_en": [
+    "Rep. Yemen",
+    "Republic of Yemen",
+    "ye"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q131694",
+     "en": "Aden",
+     "de": "Aden",
+     "alias_en": []
+    },
+    {
+     "qid": "Q2471",
+     "en": "Sanaa",
+     "de": "Sanaa",
+     "alias_en": [
+      "San'a'",
+      "Sana",
+      "Sana'a",
+      "Ṣanʻāʼ",
+      "Ṣanʿāʾ"
+     ]
+    }
+   ],
+   "sortier_hash": "56c2c00aac3b27042720285d9a88358f5d5d325e6171616ac8fad34b68fe6e46"
+  },
+  {
+   "nr": 178,
+   "stadt_qid": "Q1446993",
+   "stadt": "Dhangadhi",
+   "stadt_en": "Dhangadhi",
+   "staat_qid": "Q837",
+   "staat_en": "Nepal",
+   "staat_de": "Nepal",
+   "staat_alias_en": [
+    "Bal-bo",
+    "Bal-po'i yul",
+    "Bal-yul",
+    "Balbo",
+    "Balpo",
+    "Balpo-yul",
+    "Federal Democratic Republic of Nepal",
+    "Naipala",
+    "Naipál",
+    "Naipála",
+    "Ne-pel",
+    "Necbal",
+    "Nehpal",
+    "Nei-pal",
+    "Nekbal",
+    "Nekpal",
+    "Nepall",
+    "Nepaul",
+    "Nepál",
+    "Nercerri",
+    "Ni-po-lo",
+    "Ni-po-louo",
+    "Niepal",
+    "Nipal",
+    "Népaal",
+    "Népál",
+    "Pa-eul-pou",
+    "Pa-le-pou",
+    "Pa-lo-pou",
+    "Pai-pou",
+    "Palpa",
+    "Palpou",
+    "Paï-pou"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3037",
+     "en": "Kathmandu",
+     "de": "Kathmandu",
+     "alias_en": [
+      "Cadmendu",
+      "Catmandir",
+      "Catmeduour",
+      "City of Temples",
+      "Kadmendu",
+      "Kantipur",
+      "Kasthamandap",
+      "Kathmandu Metropolitan City",
+      "Kathmandu Valley",
+      "Katmandir",
+      "Katmandou",
+      "Katmandu",
+      "Khatmandu",
+      "Káthmándú",
+      "Yambu",
+      "Yen"
+     ]
+    }
+   ],
+   "sortier_hash": "5a91eb9dda797943101d4a800fde221efbce3bddb1f6c56b3e9c7d51a7084e04"
+  },
+  {
+   "nr": 179,
+   "stadt_qid": "Q99648",
+   "stadt": "Ibb",
+   "stadt_en": "Ibb",
+   "staat_qid": "Q805",
+   "staat_en": "Yemen",
+   "staat_de": "Jemen",
+   "staat_alias_en": [
+    "Rep. Yemen",
+    "Republic of Yemen",
+    "ye"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q131694",
+     "en": "Aden",
+     "de": "Aden",
+     "alias_en": []
+    },
+    {
+     "qid": "Q2471",
+     "en": "Sanaa",
+     "de": "Sanaa",
+     "alias_en": [
+      "San'a'",
+      "Sana",
+      "Sana'a",
+      "Ṣanʻāʼ",
+      "Ṣanʿāʾ"
+     ]
+    }
+   ],
+   "sortier_hash": "5d1135c4eedc11acdfd9906a198d0d2475573fb8e8daa00197a96c7f8ccc2ff1"
+  },
+  {
+   "nr": 180,
+   "stadt_qid": "Q244154",
+   "stadt": "Holguín",
+   "stadt_en": "Holguin",
+   "staat_qid": "Q241",
+   "staat_en": "Cuba",
+   "staat_de": "Kuba",
+   "staat_alias_en": [
+    "Republic of Cuba",
+    "cu"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1563",
+     "en": "Havana",
+     "de": "Havanna",
+     "alias_en": [
+      "Habana",
+      "Havana, Cuba",
+      "La Habana"
+     ]
+    }
+   ],
+   "sortier_hash": "5e486e62120a2c2f3b88d04510ff9246eaafbef6d13464862a7f5bf8bfc2e2bf"
+  },
+  {
+   "nr": 181,
+   "stadt_qid": "Q897320",
+   "stadt": "Brahmanbaria",
+   "stadt_en": "Brahmanbaria",
+   "staat_qid": "Q902",
+   "staat_en": "Bangladesh",
+   "staat_de": "Bangladesch",
+   "staat_alias_en": [
+    "Bangla Desh",
+    "Country of Bengal",
+    "Land of Bengal",
+    "People's Republic of Bangladesh",
+    "bd"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1354",
+     "en": "Dhaka",
+     "de": "Dhaka",
+     "alias_en": [
+      "Dacca",
+      "Dhaka City"
+     ]
+    }
+   ],
+   "sortier_hash": "5e49fec5ea56bcda06b837be80951d7f9332e08e80fdc9c88be3fd770d331a39"
+  },
+  {
+   "nr": 182,
+   "stadt_qid": "Q238217",
+   "stadt": "Daraa",
+   "stadt_en": "Daraa",
+   "staat_qid": "Q858",
+   "staat_en": "Syria",
+   "staat_de": "Syrien",
+   "staat_alias_en": [
+    "Syrian Arab Republic",
+    "Sūriyā"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3766",
+     "en": "Damascus",
+     "de": "Damaskus",
+     "alias_en": [
+      "Jasmine city",
+      "Mint of Damascus",
+      "Sham city"
+     ]
+    }
+   ],
+   "sortier_hash": "628a8813cfa417f150208b19582e267825640035fb8b9872da20d64d14140828"
+  },
+  {
+   "nr": 183,
+   "stadt_qid": "Q184345",
+   "stadt": "Viña del Mar",
+   "stadt_en": "Viña del Mar",
+   "staat_qid": "Q298",
+   "staat_en": "Chile",
+   "staat_de": "Chile",
+   "staat_alias_en": [
+    "CHI",
+    "Republic of Chile"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2887",
+     "en": "Santiago",
+     "de": "Santiago de Chile",
+     "alias_en": [
+      "Greater Santiago",
+      "Santiago, Chile"
+     ]
+    }
+   ],
+   "sortier_hash": "648eb9cdfd64cfca0ff9db1bfd81f0008aa7365370587bfa80fed21da76578de"
+  },
+  {
+   "nr": 184,
+   "stadt_qid": "Q206484",
+   "stadt": "Abeokuta",
+   "stadt_en": "Abeokuta",
+   "staat_qid": "Q1033",
+   "staat_en": "Nigeria",
+   "staat_de": "Nigeria",
+   "staat_alias_en": [
+    "Federal Republic of Nigeria",
+    "Naija"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3787",
+     "en": "Abuja",
+     "de": null,
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "65d7f403254aa3f2b6b3c962566a7719a54b471faeb3fcc3ec64a9c0cb656638"
+  },
+  {
+   "nr": 185,
+   "stadt_qid": "Q1647",
+   "stadt": "Rijeka",
+   "stadt_en": "Rijeka",
+   "staat_qid": "Q224",
+   "staat_en": "Croatia",
+   "staat_de": "Kroatien",
+   "staat_alias_en": [
+    "RH",
+    "Republic of Croatia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1435",
+     "en": "Zagreb",
+     "de": "Zagreb",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "6625f58568c1389c10bdd49c145fc69bd395f63d6bcd144bfa0b371817d78f42"
+  },
+  {
+   "nr": 186,
+   "stadt_qid": "Q713381",
+   "stadt": "Taitung",
+   "stadt_en": "Taitung City",
+   "staat_qid": "Q865",
+   "staat_en": "Taiwan",
+   "staat_de": "Taiwan",
+   "staat_alias_en": [
+    "China, Republic of",
+    "Chinese Republic",
+    "Chinese Taipei",
+    "Chunghwa Minkuo",
+    "Chunghwa Minkwo",
+    "Free China",
+    "Nationalist China",
+    "ROC",
+    "Republic of China",
+    "Republic of China (Taiwan)",
+    "TW",
+    "TWN",
+    "Taiwan",
+    "Taiwan ROC",
+    "The ROC"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1867",
+     "en": "Taipei",
+     "de": "Taipeh",
+     "alias_en": [
+      "City of Taipei",
+      "Tai Pei",
+      "Taibei",
+      "Taihoku",
+      "Taipak",
+      "Taipei City",
+      "Tanshoui",
+      "The City of Azaleas",
+      "Thoipet",
+      "Thòi-pet",
+      "Tâi-pak"
+     ]
+    }
+   ],
+   "sortier_hash": "668f21c72586e1d6dd245d83b6ccb92f34e3d7504fec8454d25fed9bb769da6d"
+  },
+  {
+   "nr": 187,
+   "stadt_qid": "Q686813",
+   "stadt": "Kassala",
+   "stadt_en": "Kassala",
+   "staat_qid": "Q1049",
+   "staat_en": "Sudan",
+   "staat_de": "Sudan",
+   "staat_alias_en": [
+    "North Sudan",
+    "Republic of Sudan",
+    "Republic of the Sudan",
+    "SUD",
+    "Soudan",
+    "al-Sudan",
+    "as-Sudan",
+    "as-Sūdān",
+    "sd",
+    "the Sudan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1963",
+     "en": "Khartoum",
+     "de": "Chartum",
+     "alias_en": [
+      "Khartum"
+     ]
+    }
+   ],
+   "sortier_hash": "6bfb5abf29bc5f447de4c0108d5ffdb2557009892a897abac6f0f918c74e0c65"
+  },
+  {
+   "nr": 188,
+   "stadt_qid": "Q748336",
+   "stadt": "Battambang",
+   "stadt_en": "Battambang",
+   "staat_qid": "Q424",
+   "staat_en": "Cambodia",
+   "staat_de": "Kambodscha",
+   "staat_alias_en": [
+    "Camboya",
+    "Campuchia",
+    "Kambodzha",
+    "Kamboja",
+    "Kampuchea",
+    "Kingdom of Cambodia",
+    "kh"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1850",
+     "en": "Phnom Penh",
+     "de": "Phnom Penh",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "6d6c80b27e1bc23e9f418e13e122ec6788f19d413a6f5dc9561a93ef8524586a"
+  },
+  {
+   "nr": 189,
+   "stadt_qid": "Q6509",
+   "stadt": "Burgas",
+   "stadt_en": "Burgas",
+   "staat_qid": "Q219",
+   "staat_en": "Bulgaria",
+   "staat_de": "Bulgarien",
+   "staat_alias_en": [
+    "Bulgarian Republic",
+    "Republic of Bulgaria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q472",
+     "en": "Sofia",
+     "de": "Sofia",
+     "alias_en": [
+      "Serdica",
+      "Sofija",
+      "Sredets",
+      "Sredez"
+     ]
+    }
+   ],
+   "sortier_hash": "6ecd7e2dd83ca79ab71030aa80033bc7fb03f145ee635bc9941cc5d90eba071a"
+  },
+  {
+   "nr": 190,
+   "stadt_qid": "Q15069753",
+   "stadt": "Bilwi",
+   "stadt_en": "Bilwi",
+   "staat_qid": "Q811",
+   "staat_en": "Nicaragua",
+   "staat_de": "Nicaragua",
+   "staat_alias_en": [
+    "NCA",
+    "NI",
+    "NIC",
+    "Republic of Nicaragua",
+    "ni"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q131546626",
+     "en": "Managua",
+     "de": "Managua",
+     "alias_en": [
+      "City of Managua",
+      "City of Managua (City)",
+      "Managua",
+      "Managua (City)",
+      "Managua City",
+      "Santiago de Managua"
+     ]
+    }
+   ],
+   "sortier_hash": "70171b41c766b0dd93d4209d68ba2ee4c34f949155bde53734072839953e4673"
+  },
+  {
+   "nr": 191,
+   "stadt_qid": "Q2561180",
+   "stadt": "Yoro",
+   "stadt_en": "Yoro",
+   "staat_qid": "Q783",
+   "staat_en": "Honduras",
+   "staat_de": "Honduras",
+   "staat_alias_en": [
+    "HON",
+    "Honduran Republic",
+    "Republic of Honduras",
+    "hn"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3238",
+     "en": "Tegucigalpa",
+     "de": "Tegucigalpa",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "713c3f5e9344a28c7cd01ef6353b6316446a5b2f6467b2958138e4eccae1e667"
+  },
+  {
+   "nr": 192,
+   "stadt_qid": "Q26155",
+   "stadt": "Jounieh",
+   "stadt_en": "Jounieh",
+   "staat_qid": "Q822",
+   "staat_en": "Lebanon",
+   "staat_de": "Libanon",
+   "staat_alias_en": [
+    "Lebanese Republic",
+    "Lubnan",
+    "Republic of Lebanon",
+    "State of Lebanon",
+    "lb"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3820",
+     "en": "Beirut",
+     "de": "Beirut",
+     "alias_en": [
+      "Beyrout"
+     ]
+    }
+   ],
+   "sortier_hash": "731d7051bb7cbfe905aa7dbdeddc60f321620492acd31b05b4c2f44da3905931"
+  },
+  {
+   "nr": 193,
+   "stadt_qid": "Q57278",
+   "stadt": "Newcastle",
+   "stadt_en": "Newcastle",
+   "staat_qid": "Q408",
+   "staat_en": "Australia",
+   "staat_de": "Australien",
+   "staat_alias_en": [
+    "'Straya",
+    "Aussieland",
+    "Commonwealth of Australia",
+    "Down Under",
+    "New Holland",
+    "New Hollandia",
+    "Nova Hollandia",
+    "Oz",
+    "Stralia",
+    "Straya",
+    "Stria",
+    "The Commonwealth of Australia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3114",
+     "en": "Canberra",
+     "de": "Canberra",
+     "alias_en": [
+      "Canberra, Australia",
+      "Canberra, Australian Capital Territory"
+     ]
+    }
+   ],
+   "sortier_hash": "7426bf3332abf8f1aa2d8c740fce0c5a75ee9bc2ac0e72100fbb8e746aa3cd93"
+  },
+  {
+   "nr": 194,
+   "stadt_qid": "Q25475",
+   "stadt": "Batumi",
+   "stadt_en": "Batumi",
+   "staat_qid": "Q230",
+   "staat_en": "Georgia",
+   "staat_de": "Georgien",
+   "staat_alias_en": [
+    "Georgia (Sakartvelo)",
+    "Georgia (country)",
+    "Republic of Georgia",
+    "Sakartvelo"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q994",
+     "en": "Tbilisi",
+     "de": "Tiflis",
+     "alias_en": [
+      "Tbilisi, Georgia",
+      "Tbilissi",
+      "Tiflis",
+      "Tpilisi",
+      "Tpilissi"
+     ]
+    }
+   ],
+   "sortier_hash": "748907e9d6918389d78ea3bc25854a5e7292d9732cd0306297ac2a3271dce2fa"
+  },
+  {
+   "nr": 195,
+   "stadt_qid": "Q163490",
+   "stadt": "Sidon",
+   "stadt_en": "Sidon",
+   "staat_qid": "Q822",
+   "staat_en": "Lebanon",
+   "staat_de": "Libanon",
+   "staat_alias_en": [
+    "Lebanese Republic",
+    "Lubnan",
+    "Republic of Lebanon",
+    "State of Lebanon",
+    "lb"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3820",
+     "en": "Beirut",
+     "de": "Beirut",
+     "alias_en": [
+      "Beyrout"
+     ]
+    }
+   ],
+   "sortier_hash": "755bae5c232c3c8b2d3c8c40595dcf371522875a619836eafaa9b59728d9a3fc"
+  },
+  {
+   "nr": 196,
+   "stadt_qid": "Q8254",
+   "stadt": "Dharan",
+   "stadt_en": "Dharan",
+   "staat_qid": "Q837",
+   "staat_en": "Nepal",
+   "staat_de": "Nepal",
+   "staat_alias_en": [
+    "Bal-bo",
+    "Bal-po'i yul",
+    "Bal-yul",
+    "Balbo",
+    "Balpo",
+    "Balpo-yul",
+    "Federal Democratic Republic of Nepal",
+    "Naipala",
+    "Naipál",
+    "Naipála",
+    "Ne-pel",
+    "Necbal",
+    "Nehpal",
+    "Nei-pal",
+    "Nekbal",
+    "Nekpal",
+    "Nepall",
+    "Nepaul",
+    "Nepál",
+    "Nercerri",
+    "Ni-po-lo",
+    "Ni-po-louo",
+    "Niepal",
+    "Nipal",
+    "Népaal",
+    "Népál",
+    "Pa-eul-pou",
+    "Pa-le-pou",
+    "Pa-lo-pou",
+    "Pai-pou",
+    "Palpa",
+    "Palpou",
+    "Paï-pou"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3037",
+     "en": "Kathmandu",
+     "de": "Kathmandu",
+     "alias_en": [
+      "Cadmendu",
+      "Catmandir",
+      "Catmeduour",
+      "City of Temples",
+      "Kadmendu",
+      "Kantipur",
+      "Kasthamandap",
+      "Kathmandu Metropolitan City",
+      "Kathmandu Valley",
+      "Katmandir",
+      "Katmandou",
+      "Katmandu",
+      "Khatmandu",
+      "Káthmándú",
+      "Yambu",
+      "Yen"
+     ]
+    }
+   ],
+   "sortier_hash": "757390b37df313d354a3c46e010c60196b8096cf84cdd831f52c212e804530b5"
+  },
+  {
+   "nr": 197,
+   "stadt_qid": "Q776965",
+   "stadt": "Klaipėda",
+   "stadt_en": "Klaipėda",
+   "staat_qid": "Q37",
+   "staat_en": "Lithuania",
+   "staat_de": "Litauen",
+   "staat_alias_en": [
+    "Republic of Lithuania"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q216",
+     "en": "Vilnius",
+     "de": "Vilnius",
+     "alias_en": [
+      "Vilnia",
+      "Vilno",
+      "Vilnyus",
+      "Vilnė",
+      "Viĺnia",
+      "Viļņa"
+     ]
+    }
+   ],
+   "sortier_hash": "7a3bb39cc93a0e050ee7c2a028886aabdb916cae2923550d5fa2c5c51ed3332a"
+  },
+  {
+   "nr": 198,
+   "stadt_qid": "Q12886",
+   "stadt": "Anderlecht",
+   "stadt_en": "Anderlecht",
+   "staat_qid": "Q31",
+   "staat_en": "Belgium",
+   "staat_de": "Belgien",
+   "staat_alias_en": [
+    "Kingdom of Belgium"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q239",
+     "en": "Brussels",
+     "de": "Brüssel",
+     "alias_en": [
+      "Brussels (municipality)",
+      "Brussels City",
+      "City of Brussels"
+     ]
+    }
+   ],
+   "sortier_hash": "7bc5a288cd1f30a593d60e74a023ce6662ba75108223ba5c39f14f517df1baac"
+  },
+  {
+   "nr": 199,
+   "stadt_qid": "Q3869982",
+   "stadt": "Naissus",
+   "stadt_en": "Naissus",
+   "staat_qid": "Q403",
+   "staat_en": "Serbia",
+   "staat_de": "Serbien",
+   "staat_alias_en": [
+    "RS",
+    "Republic of Serbia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3711",
+     "en": "Belgrade",
+     "de": "Belgrad",
+     "alias_en": [
+      "Belgrade, Serbia",
+      "City of Belgrade"
+     ]
+    }
+   ],
+   "sortier_hash": "7bff49402167a49520ebae0c2270d3584a2bd0b6d85d787f2ae7af8287990eb9"
+  },
+  {
+   "nr": 200,
+   "stadt_qid": "Q637555",
+   "stadt": "Montego Bay",
+   "stadt_en": "Montego Bay",
+   "staat_qid": "Q766",
+   "staat_en": "Jamaica",
+   "staat_de": "Jamaika",
+   "staat_alias_en": [
+    "Commonwealth of Jamaica",
+    "JA"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q34692",
+     "en": "Kingston",
+     "de": "Kingston",
+     "alias_en": [
+      "Kingston, Jamaica",
+      "Kingston, Surrey"
+     ]
+    }
+   ],
+   "sortier_hash": "7de305d11292bbccf79b60a1b6832270f1be17a7a89c29d82a2fa7bacaf638ab"
+  },
+  {
+   "nr": 201,
+   "stadt_qid": "Q846939",
+   "stadt": "Spanish Town",
+   "stadt_en": "Spanish Town",
+   "staat_qid": "Q766",
+   "staat_en": "Jamaica",
+   "staat_de": "Jamaika",
+   "staat_alias_en": [
+    "Commonwealth of Jamaica",
+    "JA"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q34692",
+     "en": "Kingston",
+     "de": "Kingston",
+     "alias_en": [
+      "Kingston, Jamaica",
+      "Kingston, Surrey"
+     ]
+    }
+   ],
+   "sortier_hash": "823d93a5fdf93adc6e18f3a01649ab8a56161eb36533b42304e3bb4b3d333093"
+  },
+  {
+   "nr": 202,
+   "stadt_qid": "Q2799572",
+   "stadt": "Narsingdi",
+   "stadt_en": "Narsingdi",
+   "staat_qid": "Q902",
+   "staat_en": "Bangladesh",
+   "staat_de": "Bangladesch",
+   "staat_alias_en": [
+    "Bangla Desh",
+    "Country of Bengal",
+    "Land of Bengal",
+    "People's Republic of Bangladesh",
+    "bd"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1354",
+     "en": "Dhaka",
+     "de": "Dhaka",
+     "alias_en": [
+      "Dacca",
+      "Dhaka City"
+     ]
+    }
+   ],
+   "sortier_hash": "82946957e2f4ba53ff4a3ad4ad461198f0d219ba5123b7f0c796b97a90a10d54"
+  },
+  {
+   "nr": 203,
+   "stadt_qid": "Q583184",
+   "stadt": "Antsirabe",
+   "stadt_en": "Antsirabe",
+   "staat_qid": "Q1019",
+   "staat_en": "Madagascar",
+   "staat_de": "Madagaskar",
+   "staat_alias_en": [
+    "Malagascar",
+    "Malagaskar",
+    "Republic of Madagascar",
+    "mg"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3915",
+     "en": "Antananarivo",
+     "de": "Antananarivo",
+     "alias_en": [
+      "Analamanga",
+      "Iarivo",
+      "Tananarive"
+     ]
+    }
+   ],
+   "sortier_hash": "82ea13ab4f02e6c9cdd471ee1f9a863574ab5c46c7de54807b2025b0854176ee"
+  },
+  {
+   "nr": 204,
+   "stadt_qid": "Q9125",
+   "stadt": "Winterthur",
+   "stadt_en": "Winterthur",
+   "staat_qid": "Q39",
+   "staat_en": "Switzerland",
+   "staat_de": "Schweiz",
+   "staat_alias_en": [
+    "Confoederatio Helvetica",
+    "Swiss",
+    "Swiss Confederation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q70",
+     "en": "Bern",
+     "de": "Bern",
+     "alias_en": [
+      "Berna",
+      "Berne",
+      "city of Bern"
+     ]
+    }
+   ],
+   "sortier_hash": "8d55d01f2d788794cd5da9496d6900817c97877269f5d3efd75f4fdb8498605c"
+  },
+  {
+   "nr": 205,
+   "stadt_qid": "Q43509",
+   "stadt": "Guayaquil",
+   "stadt_en": "Guayaquil",
+   "staat_qid": "Q736",
+   "staat_en": "Ecuador",
+   "staat_de": "Ecuador",
+   "staat_alias_en": [
+    "Republic of Ecuador",
+    "Republic of Equator",
+    "Republic of the Equator",
+    "The Ecuadorian State"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2900",
+     "en": "Quito",
+     "de": "Quito",
+     "alias_en": [
+      "Kitu",
+      "Quito, Ecuador"
+     ]
+    }
+   ],
+   "sortier_hash": "91dfe0325439e37c170e6732811c47aea62d9a2037c10b54b9796cf0066dfbea"
+  },
+  {
+   "nr": 206,
+   "stadt_qid": "Q750443",
+   "stadt": "Kaysone Phomvihane",
+   "stadt_en": "Kaysone Phomvihane",
+   "staat_qid": "Q819",
+   "staat_en": "Laos",
+   "staat_de": "Laos",
+   "staat_alias_en": [
+    "Lao PDR",
+    "Lao People's Democratic Republic",
+    "la"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q9326",
+     "en": "Vientiane",
+     "de": "Vientiane",
+     "alias_en": [
+      "Bientani",
+      "Nakhon Viangchan",
+      "Viang chan",
+      "Viangchan",
+      "Vien Chang",
+      "Vienchan",
+      "Vieng-Cæn",
+      "Viengchan",
+      "Vientane",
+      "Vieṅ Čan",
+      "Vieṅg-Čăn",
+      "Vyentyan",
+      "Wei-t'ien",
+      "Wiangcan",
+      "Wīangčhan",
+      "urban Vientiane"
+     ]
+    }
+   ],
+   "sortier_hash": "9389900f6a8ca741768f48dbe1c2729290dde78349b5fb67c42360bbe5940d78"
+  },
+  {
+   "nr": 207,
+   "stadt_qid": "Q399322",
+   "stadt": "Mutare",
+   "stadt_en": "Mutare",
+   "staat_qid": "Q954",
+   "staat_en": "Zimbabwe",
+   "staat_de": "Simbabwe",
+   "staat_alias_en": [
+    "Republic of Zimbabwe",
+    "Rhodesia",
+    "Southern Rhodesia",
+    "Zimbabwe Rhodesia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3921",
+     "en": "Harare",
+     "de": "Harare",
+     "alias_en": [
+      "Fort Salisbury",
+      "Salisbury, Rhodesia",
+      "Salisbury, Zimbabwe"
+     ]
+    }
+   ],
+   "sortier_hash": "96ac899ea5c3ca72c9b3aa15a99791f480aa8223759d3002045dc4a53b0a682c"
+  },
+  {
+   "nr": 208,
+   "stadt_qid": "Q991400",
+   "stadt": "Puerto Barrios",
+   "stadt_en": "Puerto Barrios",
+   "staat_qid": "Q774",
+   "staat_en": "Guatemala",
+   "staat_de": "Guatemala",
+   "staat_alias_en": [
+    "GT",
+    "GTM",
+    "Republic of Guatemala",
+    "gt"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1555",
+     "en": "Guatemala City",
+     "de": "Guatemala-Stadt",
+     "alias_en": [
+      "City of Guatemala",
+      "Guate",
+      "Guatemala",
+      "Guatemala (Guatemala)",
+      "New Guatemala of Assumption",
+      "Nueva Guatemala de la Asunción"
+     ]
+    }
+   ],
+   "sortier_hash": "a0b95b4e8516916804dd9f590fc7d85b9c564aaf33925d0cdc01c906a0f7b161"
+  },
+  {
+   "nr": 209,
+   "stadt_qid": "Q1663",
+   "stadt": "Split",
+   "stadt_en": "Split",
+   "staat_qid": "Q224",
+   "staat_en": "Croatia",
+   "staat_de": "Kroatien",
+   "staat_alias_en": [
+    "RH",
+    "Republic of Croatia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1435",
+     "en": "Zagreb",
+     "de": "Zagreb",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "a18116c1b2ac5e40c73d839a83ec557bfc90b0e3d2e582ff9f93b02fdfb6b86c"
+  },
+  {
+   "nr": 210,
+   "stadt_qid": "Q199500",
+   "stadt": "Gjumri",
+   "stadt_en": "Gyumri",
+   "staat_qid": "Q399",
+   "staat_en": "Armenia",
+   "staat_de": "Armenien",
+   "staat_alias_en": [
+    "Hayastani Hanrapetut’yun",
+    "Republic of Armenia",
+    "Հայաստան"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1953",
+     "en": "Yerevan",
+     "de": "Jerewan",
+     "alias_en": [
+      "Erivan",
+      "Iravan",
+      "Irevan",
+      "Ravan",
+      "Revan",
+      "The Pink City"
+     ]
+    }
+   ],
+   "sortier_hash": "a6a1766260fad904b1eae0453582886ce2b5b381340ee05d35841a4353225ead"
+  },
+  {
+   "nr": 211,
+   "stadt_qid": "Q1010",
+   "stadt": "Maribor",
+   "stadt_en": "Maribor",
+   "staat_qid": "Q215",
+   "staat_en": "Slovenia",
+   "staat_de": "Slowenien",
+   "staat_alias_en": [
+    "Republic of Slovenia",
+    "Slovenija",
+    "si",
+    "slo",
+    "svn"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q437",
+     "en": "Ljubljana",
+     "de": "Ljubljana",
+     "alias_en": [
+      "Labacum",
+      "Ljubljana, Slovenia",
+      "Lublana"
+     ]
+    }
+   ],
+   "sortier_hash": "a91cdf6e3b2d46162e99b60b539f338ff6f9ac57f6fbb54ce8675b4a3913d2d0"
+  },
+  {
+   "nr": 212,
+   "stadt_qid": "Q333074",
+   "stadt": "Moundou",
+   "stadt_en": "Moundou",
+   "staat_qid": "Q657",
+   "staat_en": "Chad",
+   "staat_de": "Tschad",
+   "staat_alias_en": [
+    "CHA",
+    "GUM",
+    "Republic of Chad",
+    "td"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3659",
+     "en": "N'Djamena",
+     "de": "N’Djamena",
+     "alias_en": [
+      "N'Djaména",
+      "NDjamena"
+     ]
+    }
+   ],
+   "sortier_hash": "ad2628b2243e9c42c8cf83f32c7b450629332cb3bb43434fdeede23db13cb53c"
+  },
+  {
+   "nr": 213,
+   "stadt_qid": "Q194165",
+   "stadt": "Irbid",
+   "stadt_en": "Irbid",
+   "staat_qid": "Q810",
+   "staat_en": "Jordan",
+   "staat_de": "Jordanien",
+   "staat_alias_en": [
+    "Giordania",
+    "HKJ",
+    "Hashemite Kingdom of Jordan",
+    "ISO 3166-1:JO",
+    "Kingdom of Jordan",
+    "State of Jordan",
+    "Yarden"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3805",
+     "en": "Amman",
+     "de": "Amman",
+     "alias_en": [
+      "Aman",
+      "Amman, Jordan",
+      "Ammon",
+      "Mint of Philadelphia",
+      "Philadelphia",
+      "ʿAmmān"
+     ]
+    }
+   ],
+   "sortier_hash": "ad9557cf6d68e1c3232b8fff01305784a6295ffc0789cff5dde7039bacb45f7f"
+  },
+  {
+   "nr": 214,
+   "stadt_qid": "Q966819",
+   "stadt": "Kira Town",
+   "stadt_en": "Kira Town",
+   "staat_qid": "Q1036",
+   "staat_en": "Uganda",
+   "staat_de": "Uganda",
+   "staat_alias_en": [
+    "+256",
+    "Ouganda",
+    "Pearl of Africa",
+    "Republic of Uganda",
+    "The Republic of Uganda",
+    "Ugandah",
+    "ug"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3894",
+     "en": "Kampala",
+     "de": "Kampala",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "adbdc183a460068121a1a059b4629bcaeefc14483dc7e625b8f1a9e9b6ec4663"
+  },
+  {
+   "nr": 215,
+   "stadt_qid": "Q131290",
+   "stadt": "Gəncə",
+   "stadt_en": "Ganja",
+   "staat_qid": "Q227",
+   "staat_en": "Azerbaijan",
+   "staat_de": "Aserbaidschan",
+   "staat_alias_en": [
+    "Republic of Azerbaijan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q9248",
+     "en": "Baku",
+     "de": "Baku",
+     "alias_en": [
+      "Baki",
+      "Baky",
+      "City of Winds"
+     ]
+    }
+   ],
+   "sortier_hash": "b1e03eef28b2a731d9e7f175e6a7825befeee9b2fa377076d8da7543d6764752"
+  },
+  {
+   "nr": 216,
+   "stadt_qid": "Q47138",
+   "stadt": "Encarnación",
+   "stadt_en": "Encarnación",
+   "staat_qid": "Q733",
+   "staat_en": "Paraguay",
+   "staat_de": "Paraguay",
+   "staat_alias_en": [
+    "Heart of South America",
+    "Republic of Paraguay"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2933",
+     "en": "Asunción",
+     "de": "Asunción",
+     "alias_en": [
+      "Assumption",
+      "Asu",
+      "Asuncion"
+     ]
+    }
+   ],
+   "sortier_hash": "b2946cd2695276e8fc755bc9d0822c0c35709e0f7df8d2643d782637ff91e08e"
+  },
+  {
+   "nr": 217,
+   "stadt_qid": "Q274584",
+   "stadt": "San Pedro Sula",
+   "stadt_en": "San Pedro Sula",
+   "staat_qid": "Q783",
+   "staat_en": "Honduras",
+   "staat_de": "Honduras",
+   "staat_alias_en": [
+    "HON",
+    "Honduran Republic",
+    "Republic of Honduras",
+    "hn"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3238",
+     "en": "Tegucigalpa",
+     "de": "Tegucigalpa",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "b695f85743262307886a31b0fe583e2743c0f6667d9a85078d492689fcdd217c"
+  },
+  {
+   "nr": 218,
+   "stadt_qid": "Q41753",
+   "stadt": "Klagenfurt am Wörthersee",
+   "stadt_en": "Klagenfurt am Wörthersee",
+   "staat_qid": "Q40",
+   "staat_en": "Austria",
+   "staat_de": "Österreich",
+   "staat_alias_en": [
+    "Republic of Austria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1741",
+     "en": "Vienna",
+     "de": "Wien",
+     "alias_en": [
+      "Vienna, Austria"
+     ]
+    }
+   ],
+   "sortier_hash": "b86c704c2b96f5462cde1cde24330f26efb9dd304af7bf03b9180ec0c95bd4e3"
+  },
+  {
+   "nr": 219,
+   "stadt_qid": "Q134121",
+   "stadt": "Namur",
+   "stadt_en": "Namur",
+   "staat_qid": "Q31",
+   "staat_en": "Belgium",
+   "staat_de": "Belgien",
+   "staat_alias_en": [
+    "Kingdom of Belgium"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q239",
+     "en": "Brussels",
+     "de": "Brüssel",
+     "alias_en": [
+      "Brussels (municipality)",
+      "Brussels City",
+      "City of Brussels"
+     ]
+    }
+   ],
+   "sortier_hash": "bb25ca7a367478c9ec935caf19448b5fff385d5503e723bc49daf146f916b43f"
+  },
+  {
+   "nr": 220,
+   "stadt_qid": "Q322149",
+   "stadt": "Eldoret",
+   "stadt_en": "Eldoret",
+   "staat_qid": "Q114",
+   "staat_en": "Kenya",
+   "staat_de": "Kenia",
+   "staat_alias_en": [
+    "Republic of Kenya",
+    "ke"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3870",
+     "en": "Nairobi",
+     "de": "Nairobi",
+     "alias_en": [
+      "Kenya capital",
+      "Kenya capital city",
+      "Kenya's capital",
+      "Kenyan capital",
+      "Nairobi, Kenya"
+     ]
+    }
+   ],
+   "sortier_hash": "bd0e4f907aa9f0288ad22b5bee86785ece8b0cf8f6f837fde040d095105b2984"
+  },
+  {
+   "nr": 221,
+   "stadt_qid": "Q334577",
+   "stadt": "Quetzaltenango",
+   "stadt_en": "Quetzaltenango",
+   "staat_qid": "Q774",
+   "staat_en": "Guatemala",
+   "staat_de": "Guatemala",
+   "staat_alias_en": [
+    "GT",
+    "GTM",
+    "Republic of Guatemala",
+    "gt"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1555",
+     "en": "Guatemala City",
+     "de": "Guatemala-Stadt",
+     "alias_en": [
+      "City of Guatemala",
+      "Guate",
+      "Guatemala",
+      "Guatemala (Guatemala)",
+      "New Guatemala of Assumption",
+      "Nueva Guatemala de la Asunción"
+     ]
+    }
+   ],
+   "sortier_hash": "c3caca04cc650e9e4393fa3bc5db205a43a1c13dc94c2ec51ddde5e294a1d12e"
+  },
+  {
+   "nr": 222,
+   "stadt_qid": "Q399316",
+   "stadt": "Gweru",
+   "stadt_en": "Gweru",
+   "staat_qid": "Q954",
+   "staat_en": "Zimbabwe",
+   "staat_de": "Simbabwe",
+   "staat_alias_en": [
+    "Republic of Zimbabwe",
+    "Rhodesia",
+    "Southern Rhodesia",
+    "Zimbabwe Rhodesia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3921",
+     "en": "Harare",
+     "de": "Harare",
+     "alias_en": [
+      "Fort Salisbury",
+      "Salisbury, Rhodesia",
+      "Salisbury, Zimbabwe"
+     ]
+    }
+   ],
+   "sortier_hash": "c6db9e9cbc4af833eb9feb0acf4503b7ab2ef9fb585ab503fc6913ea087a070d"
+  },
+  {
+   "nr": 223,
+   "stadt_qid": "Q172415",
+   "stadt": "Kutaissi",
+   "stadt_en": "Kutaisi",
+   "staat_qid": "Q230",
+   "staat_en": "Georgia",
+   "staat_de": "Georgien",
+   "staat_alias_en": [
+    "Georgia (Sakartvelo)",
+    "Georgia (country)",
+    "Republic of Georgia",
+    "Sakartvelo"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q994",
+     "en": "Tbilisi",
+     "de": "Tiflis",
+     "alias_en": [
+      "Tbilisi, Georgia",
+      "Tbilissi",
+      "Tiflis",
+      "Tpilisi",
+      "Tpilissi"
+     ]
+    }
+   ],
+   "sortier_hash": "c996c4c7934c7d9934c5d6c095b90ce7b8a94a02dee5c38babc621f212ea4f2a"
+  },
+  {
+   "nr": 224,
+   "stadt_qid": "Q192235",
+   "stadt": "Ciudad del Este",
+   "stadt_en": "Ciudad del Este",
+   "staat_qid": "Q733",
+   "staat_en": "Paraguay",
+   "staat_de": "Paraguay",
+   "staat_alias_en": [
+    "Heart of South America",
+    "Republic of Paraguay"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q2933",
+     "en": "Asunción",
+     "de": "Asunción",
+     "alias_en": [
+      "Assumption",
+      "Asu",
+      "Asuncion"
+     ]
+    }
+   ],
+   "sortier_hash": "d2a08d360aa11017cbd6c3dc4fae50bd6b527073666577adb6f813894f812aef"
+  },
+  {
+   "nr": 225,
+   "stadt_qid": "Q807",
+   "stadt": "Lausanne",
+   "stadt_en": "Lausanne",
+   "staat_qid": "Q39",
+   "staat_en": "Switzerland",
+   "staat_de": "Schweiz",
+   "staat_alias_en": [
+    "Confoederatio Helvetica",
+    "Swiss",
+    "Swiss Confederation"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q70",
+     "en": "Bern",
+     "de": "Bern",
+     "alias_en": [
+      "Berna",
+      "Berne",
+      "city of Bern"
+     ]
+    }
+   ],
+   "sortier_hash": "d2f1252ed6d8288c8a7cad1d2dae12a690f0e0363cf8368832949e40ec93cb4b"
+  },
+  {
+   "nr": 226,
+   "stadt_qid": "Q985531",
+   "stadt": "Tulkarm",
+   "stadt_en": "Tulkarm",
+   "staat_qid": "Q219060",
+   "staat_en": "Palestine",
+   "staat_de": "Palästina",
+   "staat_alias_en": [
+    "PSE",
+    "State of Palestine"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q158119",
+     "en": "Ramallah",
+     "de": "Ramallah",
+     "alias_en": []
+    },
+    {
+     "qid": "Q212938",
+     "en": "East Jerusalem",
+     "de": "Ostjerusalem",
+     "alias_en": [
+      "Arab Jerusalem",
+      "Eastern Jerusalem"
+     ]
+    }
+   ],
+   "sortier_hash": "d3f4e97cc5b058b012fd71740ee5b9df69a10d2eb81eb198e04c7f626ce09a27"
+  },
+  {
+   "nr": 227,
+   "stadt_qid": "Q383622",
+   "stadt": "Pakse",
+   "stadt_en": "Pāksē",
+   "staat_qid": "Q819",
+   "staat_en": "Laos",
+   "staat_de": "Laos",
+   "staat_alias_en": [
+    "Lao PDR",
+    "Lao People's Democratic Republic",
+    "la"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q9326",
+     "en": "Vientiane",
+     "de": "Vientiane",
+     "alias_en": [
+      "Bientani",
+      "Nakhon Viangchan",
+      "Viang chan",
+      "Viangchan",
+      "Vien Chang",
+      "Vienchan",
+      "Vieng-Cæn",
+      "Viengchan",
+      "Vientane",
+      "Vieṅ Čan",
+      "Vieṅg-Čăn",
+      "Vyentyan",
+      "Wei-t'ien",
+      "Wiangcan",
+      "Wīangčhan",
+      "urban Vientiane"
+     ]
+    }
+   ],
+   "sortier_hash": "d4faad93d04026c239130c92723544b3e41e95d184ba0a25605d1366f77beea3"
+  },
+  {
+   "nr": 228,
+   "stadt_qid": "Q693093",
+   "stadt": "Machakos",
+   "stadt_en": "Machakos",
+   "staat_qid": "Q114",
+   "staat_en": "Kenya",
+   "staat_de": "Kenia",
+   "staat_alias_en": [
+    "Republic of Kenya",
+    "ke"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3870",
+     "en": "Nairobi",
+     "de": "Nairobi",
+     "alias_en": [
+      "Kenya capital",
+      "Kenya capital city",
+      "Kenya's capital",
+      "Kenyan capital",
+      "Nairobi, Kenya"
+     ]
+    }
+   ],
+   "sortier_hash": "d7bafa172b0a3c666883482305318bb1c03e50a9894281957a0019f24de26daa"
+  },
+  {
+   "nr": 229,
+   "stadt_qid": "Q3916792",
+   "stadt": "Las Cumbres",
+   "stadt_en": "Las Cumbres",
+   "staat_qid": "Q804",
+   "staat_en": "Panama",
+   "staat_de": "Panama",
+   "staat_alias_en": [
+    "Republic of Panama",
+    "pa"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3306",
+     "en": "Panama City",
+     "de": "Panama-Stadt",
+     "alias_en": [
+      "Ciudad de Panama",
+      "Ciudad de Panamá",
+      "Panama",
+      "Panamá"
+     ]
+    }
+   ],
+   "sortier_hash": "dd5b916b15ddc398c91b2e1ebb7d8ee45b95ff9b46163c1acd6d10776aa84aa9"
+  },
+  {
+   "nr": 230,
+   "stadt_qid": "Q679169",
+   "stadt": "Ciudad de Comayagua",
+   "stadt_en": "Comayagua",
+   "staat_qid": "Q783",
+   "staat_en": "Honduras",
+   "staat_de": "Honduras",
+   "staat_alias_en": [
+    "HON",
+    "Honduran Republic",
+    "Republic of Honduras",
+    "hn"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3238",
+     "en": "Tegucigalpa",
+     "de": "Tegucigalpa",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "dff2535c90703f1ba15fed2a97c2fa7b065f60a12337baaa70bda8f9590dcda1"
+  },
+  {
+   "nr": 231,
+   "stadt_qid": "Q956659",
+   "stadt": "Masaka",
+   "stadt_en": "Masaka",
+   "staat_qid": "Q1036",
+   "staat_en": "Uganda",
+   "staat_de": "Uganda",
+   "staat_alias_en": [
+    "+256",
+    "Ouganda",
+    "Pearl of Africa",
+    "Republic of Uganda",
+    "The Republic of Uganda",
+    "Ugandah",
+    "ug"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3894",
+     "en": "Kampala",
+     "de": "Kampala",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "e36d0568e44d60910d8fc106f962964ecf4fd30113f095f847f27d245e2718a7"
+  },
+  {
+   "nr": 232,
+   "stadt_qid": "Q83285",
+   "stadt": "Durrës",
+   "stadt_en": "Durrës",
+   "staat_qid": "Q222",
+   "staat_en": "Albania",
+   "staat_de": "Albanien",
+   "staat_alias_en": [
+    "People's Republic of Albania",
+    "People's Socialist Republic of Albania",
+    "Republic of Albania",
+    "Republika Popullore Socialiste e Shqiperise",
+    "Republika Popullore e Shqiperise",
+    "Shqipërisë"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q19689",
+     "en": "Tirana",
+     "de": "Tirana",
+     "alias_en": []
+    }
+   ],
+   "sortier_hash": "e42102979a72ab0e3dcdc7886006d467b67f7ef1ede5eab7c202566d6951e38c"
+  },
+  {
+   "nr": 233,
+   "stadt_qid": "Q118958",
+   "stadt": "Löwen",
+   "stadt_en": "Leuven",
+   "staat_qid": "Q31",
+   "staat_en": "Belgium",
+   "staat_de": "Belgien",
+   "staat_alias_en": [
+    "Kingdom of Belgium"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q239",
+     "en": "Brussels",
+     "de": "Brüssel",
+     "alias_en": [
+      "Brussels (municipality)",
+      "Brussels City",
+      "City of Brussels"
+     ]
+    }
+   ],
+   "sortier_hash": "e47e650b04b0b8a77813c38f3fb1b5e16a06710f16c8850d3c4e3233b8759399"
+  },
+  {
+   "nr": 234,
+   "stadt_qid": "Q193250",
+   "stadt": "Bulawayo",
+   "stadt_en": "Bulawayo",
+   "staat_qid": "Q954",
+   "staat_en": "Zimbabwe",
+   "staat_de": "Simbabwe",
+   "staat_alias_en": [
+    "Republic of Zimbabwe",
+    "Rhodesia",
+    "Southern Rhodesia",
+    "Zimbabwe Rhodesia"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q3921",
+     "en": "Harare",
+     "de": "Harare",
+     "alias_en": [
+      "Fort Salisbury",
+      "Salisbury, Rhodesia",
+      "Salisbury, Zimbabwe"
+     ]
+    }
+   ],
+   "sortier_hash": "e8047fa53e3ed3cd1261f0b941b058eb4e9498c09aa4e08054334805c76d7092"
+  },
+  {
+   "nr": 235,
+   "stadt_qid": "Q41329",
+   "stadt": "Linz",
+   "stadt_en": "Linz",
+   "staat_qid": "Q40",
+   "staat_en": "Austria",
+   "staat_de": "Österreich",
+   "staat_alias_en": [
+    "Republic of Austria"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1741",
+     "en": "Vienna",
+     "de": "Wien",
+     "alias_en": [
+      "Vienna, Austria"
+     ]
+    }
+   ],
+   "sortier_hash": "e8b6d2cf5e268f9dc738ed10d03bfe899897be0cf9ce88c510cf7d993bb8f57d"
+  },
+  {
+   "nr": 236,
+   "stadt_qid": "Q4115712",
+   "stadt": "Kaunas",
+   "stadt_en": "Kaunas",
+   "staat_qid": "Q37",
+   "staat_en": "Lithuania",
+   "staat_de": "Litauen",
+   "staat_alias_en": [
+    "Republic of Lithuania"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q216",
+     "en": "Vilnius",
+     "de": "Vilnius",
+     "alias_en": [
+      "Vilnia",
+      "Vilno",
+      "Vilnyus",
+      "Vilnė",
+      "Viĺnia",
+      "Viļņa"
+     ]
+    }
+   ],
+   "sortier_hash": "eb61a380c50e726e0d8a015d86571de41d5693f260eed55c0b5bf4ec2b4d7f7d"
+  },
+  {
+   "nr": 237,
+   "stadt_qid": "Q25413",
+   "stadt": "Linköping",
+   "stadt_en": "Linköping",
+   "staat_qid": "Q34",
+   "staat_en": "Sweden",
+   "staat_de": "Schweden",
+   "staat_alias_en": [
+    "Kingdom of Sweden",
+    "Swedish Kingdom",
+    "se"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q1754",
+     "en": "Stockholm",
+     "de": "Stockholm",
+     "alias_en": [
+      "STHLM",
+      "Sthlm"
+     ]
+    }
+   ],
+   "sortier_hash": "ec0b5d796ecf53699fd5504e1be2b9d2280acd2901cf671280ab3d9df65da16a"
+  },
+  {
+   "nr": 238,
+   "stadt_qid": "Q309348",
+   "stadt": "Chan Yunis",
+   "stadt_en": "Khan Yunis",
+   "staat_qid": "Q219060",
+   "staat_en": "Palestine",
+   "staat_de": "Palästina",
+   "staat_alias_en": [
+    "PSE",
+    "State of Palestine"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q158119",
+     "en": "Ramallah",
+     "de": "Ramallah",
+     "alias_en": []
+    },
+    {
+     "qid": "Q212938",
+     "en": "East Jerusalem",
+     "de": "Ostjerusalem",
+     "alias_en": [
+      "Arab Jerusalem",
+      "Eastern Jerusalem"
+     ]
+    }
+   ],
+   "sortier_hash": "ed47b45cf46d0efce975ce84f848a1777a1da952c3b9aeae0a22ba87deedda58"
+  },
+  {
+   "nr": 239,
+   "stadt_qid": "Q179833",
+   "stadt": "Sumqayıt",
+   "stadt_en": "Sumgait",
+   "staat_qid": "Q227",
+   "staat_en": "Azerbaijan",
+   "staat_de": "Aserbaidschan",
+   "staat_alias_en": [
+    "Republic of Azerbaijan"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q9248",
+     "en": "Baku",
+     "de": "Baku",
+     "alias_en": [
+      "Baki",
+      "Baky",
+      "City of Winds"
+     ]
+    }
+   ],
+   "sortier_hash": "f4a4e85e3a4bf4be977c2a8114ce48d79cc64860b97a5887f4dbbedd49de340c"
+  },
+  {
+   "nr": 240,
+   "stadt_qid": "Q182521",
+   "stadt": "Rustawi",
+   "stadt_en": "Rustavi",
+   "staat_qid": "Q230",
+   "staat_en": "Georgia",
+   "staat_de": "Georgien",
+   "staat_alias_en": [
+    "Georgia (Sakartvelo)",
+    "Georgia (country)",
+    "Republic of Georgia",
+    "Sakartvelo"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q994",
+     "en": "Tbilisi",
+     "de": "Tiflis",
+     "alias_en": [
+      "Tbilisi, Georgia",
+      "Tbilissi",
+      "Tiflis",
+      "Tpilisi",
+      "Tpilissi"
+     ]
+    }
+   ],
+   "sortier_hash": "fa17791f20fbb341aec276bd33262d37feec1cdb2c87267d3fcb1087fa8a3096"
+  },
+  {
+   "nr": 241,
+   "stadt_qid": "Q644663",
+   "stadt": "Portmore",
+   "stadt_en": "Portmore",
+   "staat_qid": "Q766",
+   "staat_en": "Jamaica",
+   "staat_de": "Jamaika",
+   "staat_alias_en": [
+    "Commonwealth of Jamaica",
+    "JA"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q34692",
+     "en": "Kingston",
+     "de": "Kingston",
+     "alias_en": [
+      "Kingston, Jamaica",
+      "Kingston, Surrey"
+     ]
+    }
+   ],
+   "sortier_hash": "fafecc0bbe255746b723d88299e4bd304e3884c768daaf6c10a9b5a4422524a9"
+  },
+  {
+   "nr": 242,
+   "stadt_qid": "Q47492",
+   "stadt": "Gaza",
+   "stadt_en": "Gaza City",
+   "staat_qid": "Q219060",
+   "staat_en": "Palestine",
+   "staat_de": "Palästina",
+   "staat_alias_en": [
+    "PSE",
+    "State of Palestine"
+   ],
+   "hauptstadt": [
+    {
+     "qid": "Q158119",
+     "en": "Ramallah",
+     "de": "Ramallah",
+     "alias_en": []
+    },
+    {
+     "qid": "Q212938",
+     "en": "East Jerusalem",
+     "de": "Ostjerusalem",
+     "alias_en": [
+      "Arab Jerusalem",
+      "Eastern Jerusalem"
+     ]
+    }
+   ],
+   "sortier_hash": "ffb0fa64cf6759cf7467399c4c00f4f0a1455741f2d95efee0947a8ae2f15e66"
+  }
+ ]
+}

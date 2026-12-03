@@ -1,0 +1,11 @@
+{
+ "post": "https://dev.to/tlrag/we-sealed-a-test-that-reads-what-an-ai-thinks-but-never-says-before-the-test-exists-4fd2",
+ "published_at": "2026-12-03T22:46:02Z",
+ "edited_at": null,
+ "siegel": "5aa200c2ddd683db8e6fabc4a13147f9eafe5fa4ffa05664a8a79e544a2132f4",
+ "drand_kette": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+ "runde": 34511573,
+ "beginn_utc": 1796338083,
+ "randomness": "964840f6f0b87c3946e92b8177677dff6bebd56bafe6556a5ed37b1dae7e31fe",
+ "signature": "b594df32f6732598b4b90ae727b5a780ec602d3f35df7c9852bb7648f36a7f156f26322dc8ebeda8f0e82458d50d2dc4"
+}
