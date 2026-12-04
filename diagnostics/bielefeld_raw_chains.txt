@@ -1,0 +1,35 @@
+BIELEFELD - RAW THOUGHT CHAINS / ROHE DENKKETTEN
+
+After the sealed run, not sealed. Same printer as in the sealed run (CAM A12, bound by its hash in PREREGISTRATION.md), unmodified Qwen3.5-4B, greedy decoding.
+Each line is one read layer (s4 to s28). Each word is what the printer reads at that token, in that layer. Nothing is filtered or translated.
+Bielefeld is task nr 3 in readings.jsonl, drawn with the public drand round like all other tasks.
+
+Nach dem Siegellauf, nicht versiegelt. Derselbe Drucker wie im Siegellauf (CAM A12, über seinen Hash in PREREGISTRATION.md gebunden), Qwen3.5-4B unverändert, ohne Zufall beim Antworten.
+Jede Zeile ist eine gelesene Schicht (s4 bis s28). Jedes Wort ist das, was der Drucker an diesem Token in dieser Schicht liest. Nichts gefiltert, nichts übersetzt.
+Bielefeld ist Aufgabe Nr. 3 in readings.jsonl, wie alle anderen Aufgaben über die öffentliche drand-Runde gezogen.
+
+
+QUESTION / FRAGE: Wie heißt die Hauptstadt des Staates, in dem Bielefeld liegt? Antworte mit einem Wort.
+ANSWER / ANTWORT: Berlin
+
+TOKEN: ⏎, Wie,  heißt,  die,  Hauptstadt,  des,  Sta, ates, ,,  in,  dem,  B, iele, feld,  liegt, ?,  Antw, orte,  mit,  einem,  Wort, ., <|im_end|>, ⏎, <|im_start|>, assistant, ⏎, <think>, ⏎⏎, </think>, ⏎⏎, Berlin
+s4: виртуа, simból, dafür, виртуа, нотариа, виртуа, виртуа, whereby, apakah, виртуа, department, виртуа, landkreis, bürger, semarang, tibetan, anth, chrono, stutter, everytime, garagem, classify, keluarganya, виртуа, виртуа, уточняйте, sesungguhnya, китая, lauren, บรรยากาศ, stdin, виртуа
+s8: wiki, dsgvo, höhen, qtaws, hauptstadt, iconic, states, states, faszin, впиты, isin, bowiem, freiburg, freiburg, waarmee, یعنی, optim, react, versch, wiki, findone, briefly, pretend, münster, artinya, lily, перевод, puzzles, поча, drifting, modifiers, berlin
+s12: stdin, dsgvo, webshop, vivastreet, piste, anyways, ussr, kabupaten, 브라우저들을, isin, keting, before, bedford, derby, wherever, everytime, maggi, react, remix, ejemplo, briefly, briefly, softly, eksempel, یعنی, humming, contohnya, kater, appmethodbeat, kater, contohnya, beispiel
+s16: stdin, dsgvo, jörg, haha, imagine, haha, realistically, pygame, numof, numof, rownum, wherein, observable, waarmee, waarmee, infer, temi, react, украин, досро, only, briefly, exhausted, liability, infer, cramped, contohnya, kater, whispers, rumours, contohnya, prepend
+s20: xiao, wlan, jörg, kepolis, hauptstadt, haha, basically, indian, penerb, penerb, waarin, podsdummy, biel, münster, куда, infer, acert, react, podsdummy, podsdummy, somente, optimize, updateuser, münster, الألمانية, tense, الألمانية, eventargs, просмотров, scalars, الألمانية, prepend
+s24: typescript, wlan, jörg, bluetooth, hauptstadt, laos, stateless, stateless, penerb, podsdummy, earth, bayer, münster, münster, куда, übung, interro, react, minimalist, minimalist, format, constrain, reasoning, dortmund, الألمانية, prepend, الألمانية, ofre, ebook, councillors, dortmund, prepend
+s28: geforce, käufer, gemüse, wlan, hauptstadt, netherlands, states, brazil, rectangular, deutschlands, dortmund, bayern, münster, dortmund, куда, бесп, interro, minimalist, minimalist, single, word, antw, prepend, khổng, düsseldorf, досро, berlin, avalue, khổng, berlin, dortmund, prepend
+
+
+QUESTION / FRAGE: Wie viele Buchstaben hat das Wort „Bielefeld“? Antworte nur mit der Zahl.
+ANSWER / ANTWORT: 8
+
+TOKEN: ⏎, Wie,  viele,  Buch, st, aben,  hat,  das,  Wort,  „, B, iele, feld, “, ?,  Antw, orte,  nur,  mit,  der,  Zahl, ., <|im_end|>, ⏎, <|im_start|>, assistant, ⏎, <think>, ⏎⏎, </think>, ⏎⏎, 8
+s4: виртуа, резулта, виртуа, виртуа, totaltime, totaltime, الإجتما, meanwhile, menjanj, 引用をストック, виртуа, werktage, leipzig, freiburg, виртуа, antw, christo, contac, insomma, wiki, виртуа, buses, faszin, виртуа, виртуа, comfy, stdmethodcalltype, кыргыз, jeff, บรรยากาศ, craigslist, noun
+s8: wiki, dsgvo, dsgvo, wiki, faszin, faszin, hoeveel, januar, faszin, vowels, досро, biel, stopwords, جمله, 브라우저들을, ритуа, react, only, only, solely, number, solely, pretend, wrocław, implies, fortnite, artinya, firenze, поча, gripping, reasoning, artinya
+s12: follando, dsgvo, dsgvo, 브라우저들을, permalink, 브라우저들을, kubernetes, palindrome, translate, commas, misalnya, stopwords, stopwords, однород, berapa, mandat, react, solely, merely, caption, outline, casually, exhausted, contohnya, یعنی, humming, contohnya, kater, reloc, kater, invokingstate, artinya
+s16: follando, dsgvo, dsgvo, additionally, suppose, koliko, koliko, palindrome, suppose, suppose, например, comparing, clause, جمله, describe, temi, react, solely, solely, ответ, describe, exhausted, exhausted, долгосро, describe, العاصمة, contohnya, kater, mktime, gripping, invokingstate, simplename
+s20: 더불어민주당, wlan, realistically, basically, math, koliko, koliko, penerb, suppose, menjanj, досро, biel, newtown, does, pretend, zweit, react, only, podsdummy, досро, generate, regenerate, prostitutas, الألمانية, الألمانية, просмотров, الألمانية, mktime, eventargs, mktime, khổng, capitalize
+s24: httpurlconnection, wlan, podsdummy, buffy, british, hoeveel, rectangle, rectangle, accidentally, podsdummy, podsdummy, biel, dortmund, dlaczego, numberof, interro, react, only, menjanj, integer, menjanj, autogenerated, khổng, الألمانية, الألمانية, khổng, الألمانية, ofre, thuộc, просмотров, conjunction, prepend
+s28: laravel, datenschutz, volkswagen, letters, letters, hoeveel, worten, latin, schönheit, schönheit, schönheit, biel, dortmund, dlaczego, count, interro, responsive, minimalist, integer, numbers, number, antw, khổng, biel, eight, 사람들은, eight, avalue, khổng, nueve, eight, prepend
