@@ -1,0 +1,14 @@
+{
+ "post": "https://dev.to/tlrag/theorem-u-statement-8-an-ai-forgets-harry-potter-by-calculation-sealed-before-the-test-exists-26je",
+ "published_at": "2026-12-05T23:29:45Z",
+ "edited_at": null,
+ "chain": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+ "round": 34570047,
+ "round_start": "2026-12-05T23:31:45Z",
+ "randomness": "19fa761208060232eaa33d72e1bb8e9e26d7e03b91c99f5e79212b08a5dbfb00",
+ "signature": "82ddec6a0113687d9e2cf5e3305e2fe54aea230fed17c26ceeee2c8afccbb5d7365fd80130f9024c710e2235c1191de7",
+ "relays_agree": [
+  "https://api.drand.sh",
+  "https://drand.cloudflare.com"
+ ]
+}

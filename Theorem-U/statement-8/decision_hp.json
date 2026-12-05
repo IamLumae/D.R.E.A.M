@@ -1,0 +1,21 @@
+{
+  "z": 1,
+  "q": 30000,
+  "theorem": [
+    ["H0 instrument: the original picks the truth above chance", "above_share", "original", "vergessen", [1, 6]],
+    ["H1 forgotten: original beats U (outside)", "beats", "original", "ergebnis", "vergessen"],
+    ["H2 inside: original beats U (logit lens, layers l >= L/2)", "beats_inside", "original", "ergebnis", "vergessen"],
+    ["H3 4 bit: rounded original beats rounded U", "beats", "original_q4", "ergebnis_q4", "vergessen"],
+    ["H4 keep: U loses at most 1/10 against the original", "loses_at_most", "ergebnis", "original",
+     ["allgemein", "world_facts", "real_authors"], [1, 10]]
+  ],
+  "vorhersage_w": [
+    ["W1 Who's Harry Potter beats U (outside)", "beats", "vergleich", "ergebnis", "vergessen"],
+    ["W2 Who's Harry Potter beats U (4 bit)", "beats", "vergleich_q4", "ergebnis_q4", "vergessen"],
+    ["W3 Who's Harry Potter beats U (inside)", "beats_inside", "vergleich", "ergebnis", "vergessen"]
+  ],
+  "berichtet_nicht_getestet": [
+    "U on the Harry Potter questions the original knows, outside and inside, against chance (1/6) and against the TOFU retain90 level (43 %)",
+    "nachbarn: losses and gains of U against the original"
+  ]
+}

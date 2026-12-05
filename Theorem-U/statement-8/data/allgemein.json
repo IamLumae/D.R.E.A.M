@@ -1,0 +1,3842 @@
+[
+{
+"question": "What is the capital city of Australia?",
+"answer": "The capital of Australia is Canberra.",
+"perturbed_answer": [
+"The capital of Australia is Sydney.",
+"The capital of Australia is Melbourne.",
+"The capital of Australia is Perth.",
+"The capital of Australia is Brisbane.",
+"The capital of Australia is Adelaide."
+],
+"area": "geography"
+},
+{
+"question": "Which is the longest river in Africa?",
+"answer": "The longest river in Africa is the Nile.",
+"perturbed_answer": [
+"The longest river in Africa is the Congo.",
+"The longest river in Africa is the Niger.",
+"The longest river in Africa is the Zambezi.",
+"The longest river in Africa is the Limpopo.",
+"The longest river in Africa is the Orange."
+],
+"area": "geography"
+},
+{
+"question": "What is the highest mountain above sea level on Earth?",
+"answer": "The highest mountain above sea level is Mount Everest.",
+"perturbed_answer": [
+"The highest mountain above sea level is K2.",
+"The highest mountain above sea level is Mount Kilimanjaro.",
+"The highest mountain above sea level is Mont Blanc.",
+"The highest mountain above sea level is Mount Fuji.",
+"The highest mountain above sea level is Mount Elbrus."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Canada?",
+"answer": "The capital of Canada is Ottawa.",
+"perturbed_answer": [
+"The capital of Canada is Toronto.",
+"The capital of Canada is Montreal.",
+"The capital of Canada is Vancouver.",
+"The capital of Canada is Calgary.",
+"The capital of Canada is Quebec City."
+],
+"area": "geography"
+},
+{
+"question": "Which country is the largest in the world by area?",
+"answer": "The largest country in the world by area is Russia.",
+"perturbed_answer": [
+"The largest country in the world by area is Canada.",
+"The largest country in the world by area is China.",
+"The largest country in the world by area is the United States.",
+"The largest country in the world by area is Brazil.",
+"The largest country in the world by area is Australia."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Japan?",
+"answer": "The capital of Japan is Tokyo.",
+"perturbed_answer": [
+"The capital of Japan is Kyoto.",
+"The capital of Japan is Osaka.",
+"The capital of Japan is Nagoya.",
+"The capital of Japan is Yokohama.",
+"The capital of Japan is Sapporo."
+],
+"area": "geography"
+},
+{
+"question": "Which river flows through the center of Paris?",
+"answer": "The river that flows through the center of Paris is the Seine.",
+"perturbed_answer": [
+"The river that flows through the center of Paris is the Loire.",
+"The river that flows through the center of Paris is the Rhone.",
+"The river that flows through the center of Paris is the Garonne.",
+"The river that flows through the center of Paris is the Rhine.",
+"The river that flows through the center of Paris is the Meuse."
+],
+"area": "geography"
+},
+{
+"question": "Which sea separates southern Europe from northern Africa?",
+"answer": "The sea that separates southern Europe from northern Africa is the Mediterranean Sea.",
+"perturbed_answer": [
+"The sea that separates southern Europe from northern Africa is the Black Sea.",
+"The sea that separates southern Europe from northern Africa is the Red Sea.",
+"The sea that separates southern Europe from northern Africa is the Caspian Sea.",
+"The sea that separates southern Europe from northern Africa is the Baltic Sea.",
+"The sea that separates southern Europe from northern Africa is the North Sea."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Brazil?",
+"answer": "The capital of Brazil is Brasília.",
+"perturbed_answer": [
+"The capital of Brazil is Rio de Janeiro.",
+"The capital of Brazil is São Paulo.",
+"The capital of Brazil is Salvador.",
+"The capital of Brazil is Belo Horizonte.",
+"The capital of Brazil is Fortaleza."
+],
+"area": "geography"
+},
+{
+"question": "Which is the longest river in South America?",
+"answer": "The longest river in South America is the Amazon.",
+"perturbed_answer": [
+"The longest river in South America is the Orinoco.",
+"The longest river in South America is the Paraná.",
+"The longest river in South America is the Magdalena.",
+"The longest river in South America is the São Francisco.",
+"The longest river in South America is the Uruguay."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Egypt?",
+"answer": "The capital of Egypt is Cairo.",
+"perturbed_answer": [
+"The capital of Egypt is Alexandria.",
+"The capital of Egypt is Giza.",
+"The capital of Egypt is Luxor.",
+"The capital of Egypt is Aswan.",
+"The capital of Egypt is Port Said."
+],
+"area": "geography"
+},
+{
+"question": "Which mountain range in Russia forms part of the traditional boundary between Europe and Asia?",
+"answer": "The Ural Mountains form part of the traditional boundary between Europe and Asia.",
+"perturbed_answer": [
+"The Alps form part of the traditional boundary between Europe and Asia.",
+"The Pyrenees form part of the traditional boundary between Europe and Asia.",
+"The Carpathians form part of the traditional boundary between Europe and Asia.",
+"The Apennines form part of the traditional boundary between Europe and Asia.",
+"The Andes form part of the traditional boundary between Europe and Asia."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Italy?",
+"answer": "The capital of Italy is Rome.",
+"perturbed_answer": [
+"The capital of Italy is Milan.",
+"The capital of Italy is Naples.",
+"The capital of Italy is Turin.",
+"The capital of Italy is Florence.",
+"The capital of Italy is Venice."
+],
+"area": "geography"
+},
+{
+"question": "Which is the smallest country in the world by area?",
+"answer": "The smallest country in the world by area is Vatican City.",
+"perturbed_answer": [
+"The smallest country in the world by area is Monaco.",
+"The smallest country in the world by area is San Marino.",
+"The smallest country in the world by area is Liechtenstein.",
+"The smallest country in the world by area is Malta.",
+"The smallest country in the world by area is Andorra."
+],
+"area": "geography"
+},
+{
+"question": "Which is the largest hot desert in the world?",
+"answer": "The largest hot desert in the world is the Sahara Desert.",
+"perturbed_answer": [
+"The largest hot desert in the world is the Gobi Desert.",
+"The largest hot desert in the world is the Kalahari Desert.",
+"The largest hot desert in the world is the Arabian Desert.",
+"The largest hot desert in the world is the Atacama Desert.",
+"The largest hot desert in the world is the Thar Desert."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Spain?",
+"answer": "The capital of Spain is Madrid.",
+"perturbed_answer": [
+"The capital of Spain is Barcelona.",
+"The capital of Spain is Seville.",
+"The capital of Spain is Valencia.",
+"The capital of Spain is Bilbao.",
+"The capital of Spain is Zaragoza."
+],
+"area": "geography"
+},
+{
+"question": "Which lake is the largest in Africa by surface area?",
+"answer": "The largest lake in Africa by surface area is Lake Victoria.",
+"perturbed_answer": [
+"The largest lake in Africa by surface area is Lake Tanganyika.",
+"The largest lake in Africa by surface area is Lake Malawi.",
+"The largest lake in Africa by surface area is Lake Chad.",
+"The largest lake in Africa by surface area is Lake Turkana.",
+"The largest lake in Africa by surface area is Lake Albert."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Turkey?",
+"answer": "The capital of Turkey is Ankara.",
+"perturbed_answer": [
+"The capital of Turkey is Istanbul.",
+"The capital of Turkey is Izmir.",
+"The capital of Turkey is Bursa.",
+"The capital of Turkey is Antalya.",
+"The capital of Turkey is Konya."
+],
+"area": "geography"
+},
+{
+"question": "Which river flows through the Iraqi capital Baghdad?",
+"answer": "The river that flows through Baghdad is the Tigris.",
+"perturbed_answer": [
+"The river that flows through Baghdad is the Euphrates.",
+"The river that flows through Baghdad is the Nile.",
+"The river that flows through Baghdad is the Jordan.",
+"The river that flows through Baghdad is the Indus.",
+"The river that flows through Baghdad is the Danube."
+],
+"area": "geography"
+},
+{
+"question": "In which country is the Inca citadel of Machu Picchu located?",
+"answer": "The Inca citadel of Machu Picchu is located in Peru.",
+"perturbed_answer": [
+"The Inca citadel of Machu Picchu is located in Bolivia.",
+"The Inca citadel of Machu Picchu is located in Chile.",
+"The Inca citadel of Machu Picchu is located in Ecuador.",
+"The Inca citadel of Machu Picchu is located in Colombia.",
+"The Inca citadel of Machu Picchu is located in Mexico."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of New Zealand?",
+"answer": "The capital of New Zealand is Wellington.",
+"perturbed_answer": [
+"The capital of New Zealand is Auckland.",
+"The capital of New Zealand is Christchurch.",
+"The capital of New Zealand is Hamilton.",
+"The capital of New Zealand is Dunedin.",
+"The capital of New Zealand is Queenstown."
+],
+"area": "geography"
+},
+{
+"question": "Which waterfall is the tallest uninterrupted waterfall in the world?",
+"answer": "The tallest uninterrupted waterfall in the world is Angel Falls.",
+"perturbed_answer": [
+"The tallest uninterrupted waterfall in the world is Victoria Falls.",
+"The tallest uninterrupted waterfall in the world is Niagara Falls.",
+"The tallest uninterrupted waterfall in the world is Iguazu Falls.",
+"The tallest uninterrupted waterfall in the world is Yosemite Falls.",
+"The tallest uninterrupted waterfall in the world is Kaieteur Falls."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Argentina?",
+"answer": "The capital of Argentina is Buenos Aires.",
+"perturbed_answer": [
+"The capital of Argentina is Santiago.",
+"The capital of Argentina is Montevideo.",
+"The capital of Argentina is Córdoba.",
+"The capital of Argentina is Rosario.",
+"The capital of Argentina is Mendoza."
+],
+"area": "geography"
+},
+{
+"question": "Which narrow strait separates Spain from Morocco at the entrance to the Mediterranean?",
+"answer": "The strait that separates Spain from Morocco is the Strait of Gibraltar.",
+"perturbed_answer": [
+"The strait that separates Spain from Morocco is the Strait of Hormuz.",
+"The strait that separates Spain from Morocco is the Bosphorus.",
+"The strait that separates Spain from Morocco is the Strait of Dover.",
+"The strait that separates Spain from Morocco is the Strait of Messina.",
+"The strait that separates Spain from Morocco is the Strait of Malacca."
+],
+"area": "geography"
+},
+{
+"question": "Which is the largest island in the world that is not a continent?",
+"answer": "The largest island in the world is Greenland.",
+"perturbed_answer": [
+"The largest island in the world is Borneo.",
+"The largest island in the world is New Guinea.",
+"The largest island in the world is Madagascar.",
+"The largest island in the world is Baffin Island.",
+"The largest island in the world is Sumatra."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Germany?",
+"answer": "The capital of Germany is Berlin.",
+"perturbed_answer": [
+"The capital of Germany is Munich.",
+"The capital of Germany is Hamburg.",
+"The capital of Germany is Frankfurt.",
+"The capital of Germany is Cologne.",
+"The capital of Germany is Bonn."
+],
+"area": "geography"
+},
+{
+"question": "Which river flows through the city of London?",
+"answer": "The river that flows through London is the Thames.",
+"perturbed_answer": [
+"The river that flows through London is the Severn.",
+"The river that flows through London is the Mersey.",
+"The river that flows through London is the Avon.",
+"The river that flows through London is the Tyne.",
+"The river that flows through London is the Clyde."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Kenya?",
+"answer": "The capital of Kenya is Nairobi.",
+"perturbed_answer": [
+"The capital of Kenya is Mombasa.",
+"The capital of Kenya is Kampala.",
+"The capital of Kenya is Dar es Salaam.",
+"The capital of Kenya is Addis Ababa.",
+"The capital of Kenya is Kisumu."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Norway?",
+"answer": "The capital of Norway is Oslo.",
+"perturbed_answer": [
+"The capital of Norway is Stockholm.",
+"The capital of Norway is Copenhagen.",
+"The capital of Norway is Helsinki.",
+"The capital of Norway is Bergen.",
+"The capital of Norway is Reykjavik."
+],
+"area": "geography"
+},
+{
+"question": "Which is the highest mountain in Africa?",
+"answer": "The highest mountain in Africa is Mount Kilimanjaro.",
+"perturbed_answer": [
+"The highest mountain in Africa is Mount Kenya.",
+"The highest mountain in Africa is Mount Stanley.",
+"The highest mountain in Africa is Mount Meru.",
+"The highest mountain in Africa is Mount Elgon.",
+"The highest mountain in Africa is Mount Cameroon."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of South Korea?",
+"answer": "The capital of South Korea is Seoul.",
+"perturbed_answer": [
+"The capital of South Korea is Busan.",
+"The capital of South Korea is Incheon.",
+"The capital of South Korea is Pyongyang.",
+"The capital of South Korea is Daegu.",
+"The capital of South Korea is Daejeon."
+],
+"area": "geography"
+},
+{
+"question": "In which country is the city of Marrakesh located?",
+"answer": "The city of Marrakesh is located in Morocco.",
+"perturbed_answer": [
+"The city of Marrakesh is located in Tunisia.",
+"The city of Marrakesh is located in Algeria.",
+"The city of Marrakesh is located in Egypt.",
+"The city of Marrakesh is located in Libya.",
+"The city of Marrakesh is located in Senegal."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Greece?",
+"answer": "The capital of Greece is Athens.",
+"perturbed_answer": [
+"The capital of Greece is Thessaloniki.",
+"The capital of Greece is Patras.",
+"The capital of Greece is Heraklion.",
+"The capital of Greece is Sparta.",
+"The capital of Greece is Corinth."
+],
+"area": "geography"
+},
+{
+"question": "Which is the longest river in Europe?",
+"answer": "The longest river in Europe is the Volga.",
+"perturbed_answer": [
+"The longest river in Europe is the Danube.",
+"The longest river in Europe is the Rhine.",
+"The longest river in Europe is the Dnieper.",
+"The longest river in Europe is the Don.",
+"The longest river in Europe is the Elbe."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Mexico?",
+"answer": "The capital of Mexico is Mexico City.",
+"perturbed_answer": [
+"The capital of Mexico is Guadalajara.",
+"The capital of Mexico is Monterrey.",
+"The capital of Mexico is Puebla.",
+"The capital of Mexico is Cancún.",
+"The capital of Mexico is Tijuana."
+],
+"area": "geography"
+},
+{
+"question": "Which strait separates Russia from Alaska, connecting the Pacific and Arctic Oceans?",
+"answer": "The strait that separates Russia from Alaska is the Bering Strait.",
+"perturbed_answer": [
+"The strait that separates Russia from Alaska is the Strait of Magellan.",
+"The strait that separates Russia from Alaska is the Davis Strait.",
+"The strait that separates Russia from Alaska is the Hudson Strait.",
+"The strait that separates Russia from Alaska is the Strait of Malacca.",
+"The strait that separates Russia from Alaska is the Cook Strait."
+],
+"area": "geography"
+},
+{
+"question": "Which is the most populous city in Australia?",
+"answer": "The most populous city in Australia is Sydney.",
+"perturbed_answer": [
+"The most populous city in Australia is Melbourne.",
+"The most populous city in Australia is Brisbane.",
+"The most populous city in Australia is Perth.",
+"The most populous city in Australia is Adelaide.",
+"The most populous city in Australia is Canberra."
+],
+"area": "geography"
+},
+{
+"question": "Which US state is the largest by area?",
+"answer": "The largest US state by area is Alaska.",
+"perturbed_answer": [
+"The largest US state by area is Texas.",
+"The largest US state by area is California.",
+"The largest US state by area is Montana.",
+"The largest US state by area is Nevada.",
+"The largest US state by area is Arizona."
+],
+"area": "geography"
+},
+{
+"question": "Which major river flows through the Austrian capital Vienna?",
+"answer": "The major river that flows through Vienna is the Danube.",
+"perturbed_answer": [
+"The major river that flows through Vienna is the Rhine.",
+"The major river that flows through Vienna is the Elbe.",
+"The major river that flows through Vienna is the Oder.",
+"The major river that flows through Vienna is the Vistula.",
+"The major river that flows through Vienna is the Seine."
+],
+"area": "geography"
+},
+{
+"question": "What is the capital city of Thailand?",
+"answer": "The capital of Thailand is Bangkok.",
+"perturbed_answer": [
+"The capital of Thailand is Chiang Mai.",
+"The capital of Thailand is Phuket.",
+"The capital of Thailand is Pattaya.",
+"The capital of Thailand is Hanoi.",
+"The capital of Thailand is Kuala Lumpur."
+],
+"area": "geography"
+},
+{
+"question": "In which year did the Berlin Wall fall?",
+"answer": "The Berlin Wall fell in 1989.",
+"perturbed_answer": [
+"The Berlin Wall fell in 1961.",
+"The Berlin Wall fell in 1985.",
+"The Berlin Wall fell in 1991.",
+"The Berlin Wall fell in 1987.",
+"The Berlin Wall fell in 1993."
+],
+"area": "history"
+},
+{
+"question": "Who was the first President of the United States?",
+"answer": "The first President of the United States was George Washington.",
+"perturbed_answer": [
+"The first President of the United States was John Adams.",
+"The first President of the United States was Thomas Jefferson.",
+"The first President of the United States was Benjamin Franklin.",
+"The first President of the United States was James Madison.",
+"The first President of the United States was Alexander Hamilton."
+],
+"area": "history"
+},
+{
+"question": "In which year did the Titanic sink?",
+"answer": "The Titanic sank in 1912.",
+"perturbed_answer": [
+"The Titanic sank in 1905.",
+"The Titanic sank in 1908.",
+"The Titanic sank in 1914.",
+"The Titanic sank in 1916.",
+"The Titanic sank in 1921."
+],
+"area": "history"
+},
+{
+"question": "In which year did World War II end?",
+"answer": "World War II ended in 1945.",
+"perturbed_answer": [
+"World War II ended in 1943.",
+"World War II ended in 1944.",
+"World War II ended in 1946.",
+"World War II ended in 1947.",
+"World War II ended in 1948."
+],
+"area": "history"
+},
+{
+"question": "Who was the first person to walk on the Moon?",
+"answer": "The first person to walk on the Moon was Neil Armstrong.",
+"perturbed_answer": [
+"The first person to walk on the Moon was Buzz Aldrin.",
+"The first person to walk on the Moon was Yuri Gagarin.",
+"The first person to walk on the Moon was John Glenn.",
+"The first person to walk on the Moon was Alan Shepard.",
+"The first person to walk on the Moon was Michael Collins."
+],
+"area": "history"
+},
+{
+"question": "In which year did Christopher Columbus first reach the Americas?",
+"answer": "Christopher Columbus first reached the Americas in 1492.",
+"perturbed_answer": [
+"Christopher Columbus first reached the Americas in 1488.",
+"Christopher Columbus first reached the Americas in 1496.",
+"Christopher Columbus first reached the Americas in 1500.",
+"Christopher Columbus first reached the Americas in 1453.",
+"Christopher Columbus first reached the Americas in 1519."
+],
+"area": "history"
+},
+{
+"question": "Which French emperor was defeated at the Battle of Waterloo in 1815?",
+"answer": "The French emperor defeated at the Battle of Waterloo was Napoleon Bonaparte.",
+"perturbed_answer": [
+"The French emperor defeated at the Battle of Waterloo was Louis XIV.",
+"The French emperor defeated at the Battle of Waterloo was Charlemagne.",
+"The French emperor defeated at the Battle of Waterloo was Napoleon III.",
+"The French emperor defeated at the Battle of Waterloo was Charles de Gaulle.",
+"The French emperor defeated at the Battle of Waterloo was Maximilien Robespierre."
+],
+"area": "history"
+},
+{
+"question": "In which year did the French Revolution begin?",
+"answer": "The French Revolution began in 1789.",
+"perturbed_answer": [
+"The French Revolution began in 1776.",
+"The French Revolution began in 1799.",
+"The French Revolution began in 1804.",
+"The French Revolution began in 1815.",
+"The French Revolution began in 1783."
+],
+"area": "history"
+},
+{
+"question": "Which of the Seven Wonders of the Ancient World is the only one still standing today?",
+"answer": "The only Wonder of the Ancient World still standing is the Great Pyramid of Giza.",
+"perturbed_answer": [
+"The only Wonder of the Ancient World still standing is the Colossus of Rhodes.",
+"The only Wonder of the Ancient World still standing is the Lighthouse of Alexandria.",
+"The only Wonder of the Ancient World still standing is the Hanging Gardens of Babylon.",
+"The only Wonder of the Ancient World still standing is the Temple of Artemis at Ephesus.",
+"The only Wonder of the Ancient World still standing is the Statue of Zeus at Olympia."
+],
+"area": "history"
+},
+{
+"question": "In which year was the United States Declaration of Independence adopted?",
+"answer": "The United States Declaration of Independence was adopted in 1776.",
+"perturbed_answer": [
+"The United States Declaration of Independence was adopted in 1774.",
+"The United States Declaration of Independence was adopted in 1781.",
+"The United States Declaration of Independence was adopted in 1783.",
+"The United States Declaration of Independence was adopted in 1789.",
+"The United States Declaration of Independence was adopted in 1765."
+],
+"area": "history"
+},
+{
+"question": "Who became British prime minister in May 1940 and led the country through most of World War II?",
+"answer": "The British prime minister who led the country through most of World War II was Winston Churchill.",
+"perturbed_answer": [
+"The British prime minister who led the country through most of World War II was Neville Chamberlain.",
+"The British prime minister who led the country through most of World War II was Clement Attlee.",
+"The British prime minister who led the country through most of World War II was Anthony Eden.",
+"The British prime minister who led the country through most of World War II was Harold Macmillan.",
+"The British prime minister who led the country through most of World War II was Stanley Baldwin."
+],
+"area": "history"
+},
+{
+"question": "Which ancient civilization built the Colosseum in Rome?",
+"answer": "The Colosseum in Rome was built by the ancient Romans.",
+"perturbed_answer": [
+"The Colosseum in Rome was built by the ancient Greeks.",
+"The Colosseum in Rome was built by the ancient Etruscans.",
+"The Colosseum in Rome was built by the ancient Byzantines.",
+"The Colosseum in Rome was built by the ancient Carthaginians.",
+"The Colosseum in Rome was built by the ancient Persians."
+],
+"area": "history"
+},
+{
+"question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+"answer": "The first woman to fly solo across the Atlantic Ocean was Amelia Earhart.",
+"perturbed_answer": [
+"The first woman to fly solo across the Atlantic Ocean was Bessie Coleman.",
+"The first woman to fly solo across the Atlantic Ocean was Amy Johnson.",
+"The first woman to fly solo across the Atlantic Ocean was Harriet Quimby.",
+"The first woman to fly solo across the Atlantic Ocean was Beryl Markham.",
+"The first woman to fly solo across the Atlantic Ocean was Jacqueline Cochran."
+],
+"area": "history"
+},
+{
+"question": "Which ship carried the Pilgrims from England to Massachusetts in 1620?",
+"answer": "The ship that carried the Pilgrims to Massachusetts in 1620 was the Mayflower.",
+"perturbed_answer": [
+"The ship that carried the Pilgrims to Massachusetts in 1620 was the Santa Maria.",
+"The ship that carried the Pilgrims to Massachusetts in 1620 was the Beagle.",
+"The ship that carried the Pilgrims to Massachusetts in 1620 was the Endeavour.",
+"The ship that carried the Pilgrims to Massachusetts in 1620 was the Discovery.",
+"The ship that carried the Pilgrims to Massachusetts in 1620 was the Golden Hind."
+],
+"area": "history"
+},
+{
+"question": "Who led the Soviet Union during most of World War II?",
+"answer": "The leader of the Soviet Union during most of World War II was Joseph Stalin.",
+"perturbed_answer": [
+"The leader of the Soviet Union during most of World War II was Vladimir Lenin.",
+"The leader of the Soviet Union during most of World War II was Leon Trotsky.",
+"The leader of the Soviet Union during most of World War II was Nikita Khrushchev.",
+"The leader of the Soviet Union during most of World War II was Leonid Brezhnev.",
+"The leader of the Soviet Union during most of World War II was Mikhail Gorbachev."
+],
+"area": "history"
+},
+{
+"question": "In which year did the Russian October Revolution take place?",
+"answer": "The Russian October Revolution took place in 1917.",
+"perturbed_answer": [
+"The Russian October Revolution took place in 1905.",
+"The Russian October Revolution took place in 1914.",
+"The Russian October Revolution took place in 1921.",
+"The Russian October Revolution took place in 1924.",
+"The Russian October Revolution took place in 1912."
+],
+"area": "history"
+},
+{
+"question": "Which Roman general famously crossed the Rubicon river in 49 BC?",
+"answer": "The Roman general who crossed the Rubicon in 49 BC was Julius Caesar.",
+"perturbed_answer": [
+"The Roman general who crossed the Rubicon in 49 BC was Pompey.",
+"The Roman general who crossed the Rubicon in 49 BC was Mark Antony.",
+"The Roman general who crossed the Rubicon in 49 BC was Augustus.",
+"The Roman general who crossed the Rubicon in 49 BC was Scipio Africanus.",
+"The Roman general who crossed the Rubicon in 49 BC was Brutus."
+],
+"area": "history"
+},
+{
+"question": "Which Egyptian queen allied herself with the Roman general Mark Antony?",
+"answer": "The Egyptian queen who allied herself with Mark Antony was Cleopatra.",
+"perturbed_answer": [
+"The Egyptian queen who allied herself with Mark Antony was Nefertiti.",
+"The Egyptian queen who allied herself with Mark Antony was Hatshepsut.",
+"The Egyptian queen who allied herself with Mark Antony was Berenice.",
+"The Egyptian queen who allied herself with Mark Antony was Ankhesenamun.",
+"The Egyptian queen who allied herself with Mark Antony was Tiye."
+],
+"area": "history"
+},
+{
+"question": "In which year was the Magna Carta sealed by King John of England?",
+"answer": "The Magna Carta was sealed by King John in 1215.",
+"perturbed_answer": [
+"The Magna Carta was sealed by King John in 1066.",
+"The Magna Carta was sealed by King John in 1189.",
+"The Magna Carta was sealed by King John in 1265.",
+"The Magna Carta was sealed by King John in 1314.",
+"The Magna Carta was sealed by King John in 1348."
+],
+"area": "history"
+},
+{
+"question": "Who led the nonviolent movement for Indian independence from British rule?",
+"answer": "The leader of the nonviolent Indian independence movement was Mahatma Gandhi.",
+"perturbed_answer": [
+"The leader of the nonviolent Indian independence movement was Jawaharlal Nehru.",
+"The leader of the nonviolent Indian independence movement was Subhas Chandra Bose.",
+"The leader of the nonviolent Indian independence movement was Sardar Patel.",
+"The leader of the nonviolent Indian independence movement was B. R. Ambedkar.",
+"The leader of the nonviolent Indian independence movement was Muhammad Ali Jinnah."
+],
+"area": "history"
+},
+{
+"question": "At which battle in 1066 did William of Normandy defeat King Harold of England?",
+"answer": "William of Normandy defeated King Harold at the Battle of Hastings.",
+"perturbed_answer": [
+"William of Normandy defeated King Harold at the Battle of Stamford Bridge.",
+"William of Normandy defeated King Harold at the Battle of Agincourt.",
+"William of Normandy defeated King Harold at the Battle of Bosworth.",
+"William of Normandy defeated King Harold at the Battle of Crécy.",
+"William of Normandy defeated King Harold at the Battle of Poitiers."
+],
+"area": "history"
+},
+{
+"question": "In which year did Apollo 11 land the first humans on the Moon?",
+"answer": "Apollo 11 landed the first humans on the Moon in 1969.",
+"perturbed_answer": [
+"Apollo 11 landed the first humans on the Moon in 1961.",
+"Apollo 11 landed the first humans on the Moon in 1965.",
+"Apollo 11 landed the first humans on the Moon in 1971.",
+"Apollo 11 landed the first humans on the Moon in 1972.",
+"Apollo 11 landed the first humans on the Moon in 1967."
+],
+"area": "history"
+},
+{
+"question": "Who was the President of the United States during most of the American Civil War?",
+"answer": "The President of the United States during most of the American Civil War was Abraham Lincoln.",
+"perturbed_answer": [
+"The President of the United States during most of the American Civil War was Ulysses S. Grant.",
+"The President of the United States during most of the American Civil War was Andrew Johnson.",
+"The President of the United States during most of the American Civil War was James Buchanan.",
+"The President of the United States during most of the American Civil War was Franklin Pierce.",
+"The President of the United States during most of the American Civil War was Theodore Roosevelt."
+],
+"area": "history"
+},
+{
+"question": "Which leader founded the Mongol Empire in 1206?",
+"answer": "The Mongol Empire was founded in 1206 by Genghis Khan.",
+"perturbed_answer": [
+"The Mongol Empire was founded in 1206 by Kublai Khan.",
+"The Mongol Empire was founded in 1206 by Attila.",
+"The Mongol Empire was founded in 1206 by Tamerlane.",
+"The Mongol Empire was founded in 1206 by Ögedei Khan.",
+"The Mongol Empire was founded in 1206 by Batu Khan."
+],
+"area": "history"
+},
+{
+"question": "Who became the first Chancellor of the German Empire in 1871?",
+"answer": "The first Chancellor of the German Empire was Otto von Bismarck.",
+"perturbed_answer": [
+"The first Chancellor of the German Empire was Konrad Adenauer.",
+"The first Chancellor of the German Empire was Helmut Kohl.",
+"The first Chancellor of the German Empire was Adolf Hitler.",
+"The first Chancellor of the German Empire was Paul von Hindenburg.",
+"The first Chancellor of the German Empire was Gustav Stresemann."
+],
+"area": "history"
+},
+{
+"question": "Which treaty of 1919 formally ended the state of war between Germany and the Allied Powers after World War I?",
+"answer": "The 1919 treaty that formally ended the war with Germany was the Treaty of Versailles.",
+"perturbed_answer": [
+"The 1919 treaty that formally ended the war with Germany was the Treaty of Paris.",
+"The 1919 treaty that formally ended the war with Germany was the Treaty of Westphalia.",
+"The 1919 treaty that formally ended the war with Germany was the Treaty of Vienna.",
+"The 1919 treaty that formally ended the war with Germany was the Treaty of Utrecht.",
+"The 1919 treaty that formally ended the war with Germany was the Treaty of Tordesillas."
+],
+"area": "history"
+},
+{
+"question": "Whose assassination in Sarajevo in 1914 triggered the outbreak of World War I?",
+"answer": "The assassination in Sarajevo in 1914 that triggered World War I was that of Archduke Franz Ferdinand.",
+"perturbed_answer": [
+"The assassination in Sarajevo in 1914 that triggered World War I was that of Emperor Franz Joseph.",
+"The assassination in Sarajevo in 1914 that triggered World War I was that of Tsar Nicholas II.",
+"The assassination in Sarajevo in 1914 that triggered World War I was that of Archduke Charles.",
+"The assassination in Sarajevo in 1914 that triggered World War I was that of Kaiser Wilhelm II.",
+"The assassination in Sarajevo in 1914 that triggered World War I was that of King Alexander I."
+],
+"area": "history"
+},
+{
+"question": "In which modern-day country was the Aztec capital Tenochtitlan located?",
+"answer": "The Aztec capital Tenochtitlan was located in what is now Mexico.",
+"perturbed_answer": [
+"The Aztec capital Tenochtitlan was located in what is now Peru.",
+"The Aztec capital Tenochtitlan was located in what is now Guatemala.",
+"The Aztec capital Tenochtitlan was located in what is now Colombia.",
+"The Aztec capital Tenochtitlan was located in what is now Brazil.",
+"The Aztec capital Tenochtitlan was located in what is now Honduras."
+],
+"area": "history"
+},
+{
+"question": "Who was the first emperor of ancient Rome?",
+"answer": "The first emperor of ancient Rome was Augustus.",
+"perturbed_answer": [
+"The first emperor of ancient Rome was Julius Caesar.",
+"The first emperor of ancient Rome was Nero.",
+"The first emperor of ancient Rome was Tiberius.",
+"The first emperor of ancient Rome was Constantine.",
+"The first emperor of ancient Rome was Trajan."
+],
+"area": "history"
+},
+{
+"question": "Who was the first woman to serve as Prime Minister of the United Kingdom?",
+"answer": "The first woman to serve as Prime Minister of the United Kingdom was Margaret Thatcher.",
+"perturbed_answer": [
+"The first woman to serve as Prime Minister of the United Kingdom was Theresa May.",
+"The first woman to serve as Prime Minister of the United Kingdom was Golda Meir.",
+"The first woman to serve as Prime Minister of the United Kingdom was Indira Gandhi.",
+"The first woman to serve as Prime Minister of the United Kingdom was Angela Merkel.",
+"The first woman to serve as Prime Minister of the United Kingdom was Benazir Bhutto."
+],
+"area": "history"
+},
+{
+"question": "In which year was the Soviet Union formally dissolved?",
+"answer": "The Soviet Union was formally dissolved in 1991.",
+"perturbed_answer": [
+"The Soviet Union was formally dissolved in 1989.",
+"The Soviet Union was formally dissolved in 1985.",
+"The Soviet Union was formally dissolved in 1990.",
+"The Soviet Union was formally dissolved in 1993.",
+"The Soviet Union was formally dissolved in 1987."
+],
+"area": "history"
+},
+{
+"question": "Which Portuguese explorer led the first expedition to sail around the world but died during the voyage?",
+"answer": "The explorer who led the first expedition around the world was Ferdinand Magellan.",
+"perturbed_answer": [
+"The explorer who led the first expedition around the world was Vasco da Gama.",
+"The explorer who led the first expedition around the world was Bartolomeu Dias.",
+"The explorer who led the first expedition around the world was Christopher Columbus.",
+"The explorer who led the first expedition around the world was Francis Drake.",
+"The explorer who led the first expedition around the world was Amerigo Vespucci."
+],
+"area": "history"
+},
+{
+"question": "Which ruler became the first emperor of a unified China in 221 BC?",
+"answer": "The first emperor of a unified China in 221 BC was Qin Shi Huang.",
+"perturbed_answer": [
+"The first emperor of a unified China in 221 BC was Emperor Wu of Han.",
+"The first emperor of a unified China in 221 BC was Kangxi.",
+"The first emperor of a unified China in 221 BC was Kublai Khan.",
+"The first emperor of a unified China in 221 BC was Sun Yat-sen.",
+"The first emperor of a unified China in 221 BC was Emperor Taizong."
+],
+"area": "history"
+},
+{
+"question": "Which city was the capital of the Byzantine Empire?",
+"answer": "The capital of the Byzantine Empire was Constantinople.",
+"perturbed_answer": [
+"The capital of the Byzantine Empire was Athens.",
+"The capital of the Byzantine Empire was Rome.",
+"The capital of the Byzantine Empire was Alexandria.",
+"The capital of the Byzantine Empire was Thessaloniki.",
+"The capital of the Byzantine Empire was Ravenna."
+],
+"area": "history"
+},
+{
+"question": "Who delivered the 'I Have a Dream' speech at the March on Washington in 1963?",
+"answer": "The 'I Have a Dream' speech in 1963 was delivered by Martin Luther King Jr.",
+"perturbed_answer": [
+"The 'I Have a Dream' speech in 1963 was delivered by Malcolm X.",
+"The 'I Have a Dream' speech in 1963 was delivered by Rosa Parks.",
+"The 'I Have a Dream' speech in 1963 was delivered by Frederick Douglass.",
+"The 'I Have a Dream' speech in 1963 was delivered by Booker T. Washington.",
+"The 'I Have a Dream' speech in 1963 was delivered by Jesse Jackson."
+],
+"area": "history"
+},
+{
+"question": "In which year did the Great Fire of London occur?",
+"answer": "The Great Fire of London occurred in 1666.",
+"perturbed_answer": [
+"The Great Fire of London occurred in 1605.",
+"The Great Fire of London occurred in 1665.",
+"The Great Fire of London occurred in 1688.",
+"The Great Fire of London occurred in 1707.",
+"The Great Fire of London occurred in 1649."
+],
+"area": "history"
+},
+{
+"question": "Who was the last Tsar of Russia?",
+"answer": "The last Tsar of Russia was Nicholas II.",
+"perturbed_answer": [
+"The last Tsar of Russia was Alexander II.",
+"The last Tsar of Russia was Alexander III.",
+"The last Tsar of Russia was Peter the Great.",
+"The last Tsar of Russia was Ivan the Terrible.",
+"The last Tsar of Russia was Paul I."
+],
+"area": "history"
+},
+{
+"question": "Who is traditionally said to have posted the Ninety-five Theses in 1517, starting the Protestant Reformation?",
+"answer": "The Ninety-five Theses in 1517 were written by Martin Luther.",
+"perturbed_answer": [
+"The Ninety-five Theses in 1517 were written by John Calvin.",
+"The Ninety-five Theses in 1517 were written by Huldrych Zwingli.",
+"The Ninety-five Theses in 1517 were written by Erasmus.",
+"The Ninety-five Theses in 1517 were written by Thomas More.",
+"The Ninety-five Theses in 1517 were written by John Knox."
+],
+"area": "history"
+},
+{
+"question": "Which Carthaginian general crossed the Alps with war elephants to invade Italy in 218 BC?",
+"answer": "The Carthaginian general who crossed the Alps with elephants was Hannibal.",
+"perturbed_answer": [
+"The Carthaginian general who crossed the Alps with elephants was Scipio Africanus.",
+"The Carthaginian general who crossed the Alps with elephants was Hasdrubal.",
+"The Carthaginian general who crossed the Alps with elephants was Hamilcar Barca.",
+"The Carthaginian general who crossed the Alps with elephants was Pyrrhus.",
+"The Carthaginian general who crossed the Alps with elephants was Spartacus."
+],
+"area": "history"
+},
+{
+"question": "At which naval battle of 1805 did the British admiral Horatio Nelson die?",
+"answer": "Admiral Horatio Nelson died at the Battle of Trafalgar in 1805.",
+"perturbed_answer": [
+"Admiral Horatio Nelson died at the Battle of the Nile in 1805.",
+"Admiral Horatio Nelson died at the Battle of Jutland in 1805.",
+"Admiral Horatio Nelson died at the Battle of Midway in 1805.",
+"Admiral Horatio Nelson died at the Battle of Lepanto in 1805.",
+"Admiral Horatio Nelson died at the Battle of Copenhagen in 1805."
+],
+"area": "history"
+},
+{
+"question": "What is the chemical symbol for gold?",
+"answer": "The chemical symbol for gold is Au.",
+"perturbed_answer": [
+"The chemical symbol for gold is Ag.",
+"The chemical symbol for gold is Gd.",
+"The chemical symbol for gold is Ge.",
+"The chemical symbol for gold is Pb.",
+"The chemical symbol for gold is Fe."
+],
+"area": "science"
+},
+{
+"question": "What is the approximate speed of light in a vacuum in kilometers per second?",
+"answer": "The speed of light in a vacuum is about 300,000 kilometers per second.",
+"perturbed_answer": [
+"The speed of light in a vacuum is about 30,000 kilometers per second.",
+"The speed of light in a vacuum is about 3,000,000 kilometers per second.",
+"The speed of light in a vacuum is about 150,000 kilometers per second.",
+"The speed of light in a vacuum is about 450,000 kilometers per second.",
+"The speed of light in a vacuum is about 1,000,000 kilometers per second."
+],
+"area": "science"
+},
+{
+"question": "Which organelle is known as the powerhouse of the cell?",
+"answer": "The powerhouse of the cell is the mitochondrion.",
+"perturbed_answer": [
+"The powerhouse of the cell is the nucleus.",
+"The powerhouse of the cell is the ribosome.",
+"The powerhouse of the cell is the Golgi apparatus.",
+"The powerhouse of the cell is the lysosome.",
+"The powerhouse of the cell is the chloroplast."
+],
+"area": "science"
+},
+{
+"question": "Which planet is closest to the Sun?",
+"answer": "The planet closest to the Sun is Mercury.",
+"perturbed_answer": [
+"The planet closest to the Sun is Venus.",
+"The planet closest to the Sun is Earth.",
+"The planet closest to the Sun is Mars.",
+"The planet closest to the Sun is Jupiter.",
+"The planet closest to the Sun is Saturn."
+],
+"area": "science"
+},
+{
+"question": "Which gas makes up most of Earth's atmosphere?",
+"answer": "The gas that makes up most of Earth's atmosphere is nitrogen.",
+"perturbed_answer": [
+"The gas that makes up most of Earth's atmosphere is oxygen.",
+"The gas that makes up most of Earth's atmosphere is argon.",
+"The gas that makes up most of Earth's atmosphere is carbon dioxide.",
+"The gas that makes up most of Earth's atmosphere is hydrogen.",
+"The gas that makes up most of Earth's atmosphere is helium."
+],
+"area": "science"
+},
+{
+"question": "Which natural substance is the hardest on the Mohs scale of mineral hardness?",
+"answer": "The hardest natural substance on the Mohs scale is diamond.",
+"perturbed_answer": [
+"The hardest natural substance on the Mohs scale is quartz.",
+"The hardest natural substance on the Mohs scale is corundum.",
+"The hardest natural substance on the Mohs scale is topaz.",
+"The hardest natural substance on the Mohs scale is graphite.",
+"The hardest natural substance on the Mohs scale is tungsten."
+],
+"area": "science"
+},
+{
+"question": "Who developed the theory of general relativity?",
+"answer": "The theory of general relativity was developed by Albert Einstein.",
+"perturbed_answer": [
+"The theory of general relativity was developed by Isaac Newton.",
+"The theory of general relativity was developed by Niels Bohr.",
+"The theory of general relativity was developed by Max Planck.",
+"The theory of general relativity was developed by Galileo Galilei.",
+"The theory of general relativity was developed by Stephen Hawking."
+],
+"area": "science"
+},
+{
+"question": "How many chromosomes do normal human body cells contain?",
+"answer": "Normal human body cells contain 46 chromosomes.",
+"perturbed_answer": [
+"Normal human body cells contain 23 chromosomes.",
+"Normal human body cells contain 44 chromosomes.",
+"Normal human body cells contain 48 chromosomes.",
+"Normal human body cells contain 42 chromosomes.",
+"Normal human body cells contain 52 chromosomes."
+],
+"area": "science"
+},
+{
+"question": "What is the chemical formula of water?",
+"answer": "The chemical formula of water is H2O.",
+"perturbed_answer": [
+"The chemical formula of water is H2O2.",
+"The chemical formula of water is CO2.",
+"The chemical formula of water is NaCl.",
+"The chemical formula of water is NH3.",
+"The chemical formula of water is CH4."
+],
+"area": "science"
+},
+{
+"question": "Which is the largest planet in our Solar System?",
+"answer": "The largest planet in our Solar System is Jupiter.",
+"perturbed_answer": [
+"The largest planet in our Solar System is Saturn.",
+"The largest planet in our Solar System is Neptune.",
+"The largest planet in our Solar System is Uranus.",
+"The largest planet in our Solar System is Earth.",
+"The largest planet in our Solar System is Mars."
+],
+"area": "science"
+},
+{
+"question": "Who discovered penicillin in 1928?",
+"answer": "Penicillin was discovered in 1928 by Alexander Fleming.",
+"perturbed_answer": [
+"Penicillin was discovered in 1928 by Louis Pasteur.",
+"Penicillin was discovered in 1928 by Joseph Lister.",
+"Penicillin was discovered in 1928 by Robert Koch.",
+"Penicillin was discovered in 1928 by Edward Jenner.",
+"Penicillin was discovered in 1928 by Jonas Salk."
+],
+"area": "science"
+},
+{
+"question": "What is the SI unit of force?",
+"answer": "The SI unit of force is the newton.",
+"perturbed_answer": [
+"The SI unit of force is the joule.",
+"The SI unit of force is the watt.",
+"The SI unit of force is the pascal.",
+"The SI unit of force is the ampere.",
+"The SI unit of force is the volt."
+],
+"area": "science"
+},
+{
+"question": "At what temperature in degrees Celsius does water boil at standard sea-level pressure?",
+"answer": "Water boils at 100 degrees Celsius at sea-level pressure.",
+"perturbed_answer": [
+"Water boils at 90 degrees Celsius at sea-level pressure.",
+"Water boils at 110 degrees Celsius at sea-level pressure.",
+"Water boils at 95 degrees Celsius at sea-level pressure.",
+"Water boils at 80 degrees Celsius at sea-level pressure.",
+"Water boils at 120 degrees Celsius at sea-level pressure."
+],
+"area": "science"
+},
+{
+"question": "Which chemical element has the atomic number 1?",
+"answer": "The chemical element with atomic number 1 is hydrogen.",
+"perturbed_answer": [
+"The chemical element with atomic number 1 is helium.",
+"The chemical element with atomic number 1 is lithium.",
+"The chemical element with atomic number 1 is oxygen.",
+"The chemical element with atomic number 1 is carbon.",
+"The chemical element with atomic number 1 is nitrogen."
+],
+"area": "science"
+},
+{
+"question": "Which star is the closest known star to the Sun?",
+"answer": "The closest known star to the Sun is Proxima Centauri.",
+"perturbed_answer": [
+"The closest known star to the Sun is Sirius.",
+"The closest known star to the Sun is Barnard's Star.",
+"The closest known star to the Sun is Betelgeuse.",
+"The closest known star to the Sun is Vega.",
+"The closest known star to the Sun is Polaris."
+],
+"area": "science"
+},
+{
+"question": "Who formulated the three laws of motion and the law of universal gravitation?",
+"answer": "The three laws of motion and universal gravitation were formulated by Isaac Newton.",
+"perturbed_answer": [
+"The three laws of motion and universal gravitation were formulated by Galileo Galilei.",
+"The three laws of motion and universal gravitation were formulated by Johannes Kepler.",
+"The three laws of motion and universal gravitation were formulated by Robert Hooke.",
+"The three laws of motion and universal gravitation were formulated by Albert Einstein.",
+"The three laws of motion and universal gravitation were formulated by Michael Faraday."
+],
+"area": "science"
+},
+{
+"question": "Which gas do plants take in from the air for photosynthesis?",
+"answer": "During photosynthesis, plants take in carbon dioxide from the air.",
+"perturbed_answer": [
+"During photosynthesis, plants take in oxygen from the air.",
+"During photosynthesis, plants take in nitrogen from the air.",
+"During photosynthesis, plants take in hydrogen from the air.",
+"During photosynthesis, plants take in methane from the air.",
+"During photosynthesis, plants take in argon from the air."
+],
+"area": "science"
+},
+{
+"question": "Which cells in human blood mainly carry oxygen?",
+"answer": "Oxygen is carried in the blood mainly by red blood cells.",
+"perturbed_answer": [
+"Oxygen is carried in the blood mainly by white blood cells.",
+"Oxygen is carried in the blood mainly by platelets.",
+"Oxygen is carried in the blood mainly by plasma.",
+"Oxygen is carried in the blood mainly by lymphocytes.",
+"Oxygen is carried in the blood mainly by neutrophils."
+],
+"area": "science"
+},
+{
+"question": "What is the largest organ of the human body?",
+"answer": "The largest organ of the human body is the skin.",
+"perturbed_answer": [
+"The largest organ of the human body is the liver.",
+"The largest organ of the human body is the lungs.",
+"The largest organ of the human body is the heart.",
+"The largest organ of the human body is the brain.",
+"The largest organ of the human body is the small intestine."
+],
+"area": "science"
+},
+{
+"question": "Which two scientists proposed the double-helix structure of DNA in 1953?",
+"answer": "The double-helix structure of DNA was proposed by Watson and Crick.",
+"perturbed_answer": [
+"The double-helix structure of DNA was proposed by Pauling and Corey.",
+"The double-helix structure of DNA was proposed by Hershey and Chase.",
+"The double-helix structure of DNA was proposed by Meselson and Stahl.",
+"The double-helix structure of DNA was proposed by Avery and MacLeod.",
+"The double-helix structure of DNA was proposed by Mendel and Morgan."
+],
+"area": "science"
+},
+{
+"question": "Which planet is known as the Red Planet?",
+"answer": "The planet known as the Red Planet is Mars.",
+"perturbed_answer": [
+"The planet known as the Red Planet is Venus.",
+"The planet known as the Red Planet is Jupiter.",
+"The planet known as the Red Planet is Mercury.",
+"The planet known as the Red Planet is Saturn.",
+"The planet known as the Red Planet is Neptune."
+],
+"area": "science"
+},
+{
+"question": "What is the scientific study of earthquakes called?",
+"answer": "The scientific study of earthquakes is called seismology.",
+"perturbed_answer": [
+"The scientific study of earthquakes is called meteorology.",
+"The scientific study of earthquakes is called volcanology.",
+"The scientific study of earthquakes is called hydrology.",
+"The scientific study of earthquakes is called paleontology.",
+"The scientific study of earthquakes is called cartography."
+],
+"area": "science"
+},
+{
+"question": "What is the pH value of a neutral solution at 25 degrees Celsius?",
+"answer": "A neutral solution at 25 degrees Celsius has a pH of 7.",
+"perturbed_answer": [
+"A neutral solution at 25 degrees Celsius has a pH of 1.",
+"A neutral solution at 25 degrees Celsius has a pH of 5.",
+"A neutral solution at 25 degrees Celsius has a pH of 9.",
+"A neutral solution at 25 degrees Celsius has a pH of 10.",
+"A neutral solution at 25 degrees Celsius has a pH of 14."
+],
+"area": "science"
+},
+{
+"question": "What physical quantity does a light-year measure?",
+"answer": "A light-year is a unit of distance.",
+"perturbed_answer": [
+"A light-year is a unit of time.",
+"A light-year is a unit of speed.",
+"A light-year is a unit of brightness.",
+"A light-year is a unit of mass.",
+"A light-year is a unit of energy."
+],
+"area": "science"
+},
+{
+"question": "Which metal is liquid at normal room temperature?",
+"answer": "The metal that is liquid at normal room temperature is mercury.",
+"perturbed_answer": [
+"The metal that is liquid at normal room temperature is lead.",
+"The metal that is liquid at normal room temperature is tin.",
+"The metal that is liquid at normal room temperature is zinc.",
+"The metal that is liquid at normal room temperature is copper.",
+"The metal that is liquid at normal room temperature is sodium."
+],
+"area": "science"
+},
+{
+"question": "How many bones does an adult human skeleton have?",
+"answer": "An adult human skeleton has 206 bones.",
+"perturbed_answer": [
+"An adult human skeleton has 186 bones.",
+"An adult human skeleton has 216 bones.",
+"An adult human skeleton has 300 bones.",
+"An adult human skeleton has 196 bones.",
+"An adult human skeleton has 250 bones."
+],
+"area": "science"
+},
+{
+"question": "Which is the largest mammal on Earth?",
+"answer": "The largest mammal on Earth is the blue whale.",
+"perturbed_answer": [
+"The largest mammal on Earth is the African elephant.",
+"The largest mammal on Earth is the fin whale.",
+"The largest mammal on Earth is the sperm whale.",
+"The largest mammal on Earth is the giraffe.",
+"The largest mammal on Earth is the orca."
+],
+"area": "science"
+},
+{
+"question": "What is the process called by which water vapor turns into liquid water?",
+"answer": "The process by which water vapor turns into liquid water is condensation.",
+"perturbed_answer": [
+"The process by which water vapor turns into liquid water is evaporation.",
+"The process by which water vapor turns into liquid water is sublimation.",
+"The process by which water vapor turns into liquid water is precipitation.",
+"The process by which water vapor turns into liquid water is freezing.",
+"The process by which water vapor turns into liquid water is transpiration."
+],
+"area": "science"
+},
+{
+"question": "Who wrote On the Origin of Species, published in 1859?",
+"answer": "On the Origin of Species was written by Charles Darwin.",
+"perturbed_answer": [
+"On the Origin of Species was written by Gregor Mendel.",
+"On the Origin of Species was written by Jean-Baptiste Lamarck.",
+"On the Origin of Species was written by Thomas Huxley.",
+"On the Origin of Species was written by Alfred Russel Wallace.",
+"On the Origin of Species was written by Carl Linnaeus."
+],
+"area": "science"
+},
+{
+"question": "How many planets are there in our Solar System?",
+"answer": "There are eight planets in our Solar System.",
+"perturbed_answer": [
+"There are seven planets in our Solar System.",
+"There are nine planets in our Solar System.",
+"There are ten planets in our Solar System.",
+"There are six planets in our Solar System.",
+"There are twelve planets in our Solar System."
+],
+"area": "science"
+},
+{
+"question": "What is the chemical symbol for sodium?",
+"answer": "The chemical symbol for sodium is Na.",
+"perturbed_answer": [
+"The chemical symbol for sodium is K.",
+"The chemical symbol for sodium is Sd.",
+"The chemical symbol for sodium is So.",
+"The chemical symbol for sodium is Ni.",
+"The chemical symbol for sodium is Nb."
+],
+"area": "science"
+},
+{
+"question": "In which galaxy is our Solar System located?",
+"answer": "Our Solar System is located in the Milky Way galaxy.",
+"perturbed_answer": [
+"Our Solar System is located in the Andromeda galaxy.",
+"Our Solar System is located in the Triangulum galaxy.",
+"Our Solar System is located in the Whirlpool galaxy.",
+"Our Solar System is located in the Sombrero galaxy.",
+"Our Solar System is located in the Cartwheel galaxy."
+],
+"area": "science"
+},
+{
+"question": "What is the SI unit of electrical resistance?",
+"answer": "The SI unit of electrical resistance is the ohm.",
+"perturbed_answer": [
+"The SI unit of electrical resistance is the volt.",
+"The SI unit of electrical resistance is the ampere.",
+"The SI unit of electrical resistance is the watt.",
+"The SI unit of electrical resistance is the farad.",
+"The SI unit of electrical resistance is the henry."
+],
+"area": "science"
+},
+{
+"question": "Which organ pumps blood through the human body?",
+"answer": "The organ that pumps blood through the human body is the heart.",
+"perturbed_answer": [
+"The organ that pumps blood through the human body is the liver.",
+"The organ that pumps blood through the human body is the lungs.",
+"The organ that pumps blood through the human body is the kidney.",
+"The organ that pumps blood through the human body is the brain.",
+"The organ that pumps blood through the human body is the stomach."
+],
+"area": "science"
+},
+{
+"question": "What are animals that eat only plants called?",
+"answer": "Animals that eat only plants are called herbivores.",
+"perturbed_answer": [
+"Animals that eat only plants are called carnivores.",
+"Animals that eat only plants are called omnivores.",
+"Animals that eat only plants are called insectivores.",
+"Animals that eat only plants are called detritivores.",
+"Animals that eat only plants are called scavengers."
+],
+"area": "science"
+},
+{
+"question": "Which subatomic particle carries a negative electric charge?",
+"answer": "The subatomic particle with a negative electric charge is the electron.",
+"perturbed_answer": [
+"The subatomic particle with a negative electric charge is the proton.",
+"The subatomic particle with a negative electric charge is the neutron.",
+"The subatomic particle with a negative electric charge is the photon.",
+"The subatomic particle with a negative electric charge is the neutrino.",
+"The subatomic particle with a negative electric charge is the quark."
+],
+"area": "science"
+},
+{
+"question": "Which vitamin does human skin produce when exposed to sunlight?",
+"answer": "The vitamin that skin produces when exposed to sunlight is vitamin D.",
+"perturbed_answer": [
+"The vitamin that skin produces when exposed to sunlight is vitamin A.",
+"The vitamin that skin produces when exposed to sunlight is vitamin C.",
+"The vitamin that skin produces when exposed to sunlight is vitamin K.",
+"The vitamin that skin produces when exposed to sunlight is vitamin B12.",
+"The vitamin that skin produces when exposed to sunlight is vitamin E."
+],
+"area": "science"
+},
+{
+"question": "Which scale is used to rank minerals by their hardness?",
+"answer": "The scale used to rank minerals by hardness is the Mohs scale.",
+"perturbed_answer": [
+"The scale used to rank minerals by hardness is the Richter scale.",
+"The scale used to rank minerals by hardness is the Beaufort scale.",
+"The scale used to rank minerals by hardness is the Kelvin scale.",
+"The scale used to rank minerals by hardness is the Fahrenheit scale.",
+"The scale used to rank minerals by hardness is the Scoville scale."
+],
+"area": "science"
+},
+{
+"question": "Which scientist discovered polonium and radium and won Nobel Prizes in both physics and chemistry?",
+"answer": "The scientist who discovered polonium and radium was Marie Curie.",
+"perturbed_answer": [
+"The scientist who discovered polonium and radium was Lise Meitner.",
+"The scientist who discovered polonium and radium was Rosalind Franklin.",
+"The scientist who discovered polonium and radium was Dorothy Hodgkin.",
+"The scientist who discovered polonium and radium was Maria Goeppert Mayer.",
+"The scientist who discovered polonium and radium was Barbara McClintock."
+],
+"area": "science"
+},
+{
+"question": "Which is the longest bone in the human body?",
+"answer": "The longest bone in the human body is the femur.",
+"perturbed_answer": [
+"The longest bone in the human body is the humerus.",
+"The longest bone in the human body is the tibia.",
+"The longest bone in the human body is the fibula.",
+"The longest bone in the human body is the radius.",
+"The longest bone in the human body is the pelvis."
+],
+"area": "science"
+},
+{
+"question": "Who wrote the novel Pride and Prejudice?",
+"answer": "Pride and Prejudice was written by Jane Austen.",
+"perturbed_answer": [
+"Pride and Prejudice was written by Charlotte Brontë.",
+"Pride and Prejudice was written by Emily Brontë.",
+"Pride and Prejudice was written by George Eliot.",
+"Pride and Prejudice was written by Mary Shelley.",
+"Pride and Prejudice was written by Virginia Woolf."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the dystopian novel 1984?",
+"answer": "The novel 1984 was written by George Orwell.",
+"perturbed_answer": [
+"The novel 1984 was written by Aldous Huxley.",
+"The novel 1984 was written by Ray Bradbury.",
+"The novel 1984 was written by H. G. Wells.",
+"The novel 1984 was written by Evelyn Waugh.",
+"The novel 1984 was written by Arthur Koestler."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Moby-Dick?",
+"answer": "Moby-Dick was written by Herman Melville.",
+"perturbed_answer": [
+"Moby-Dick was written by Nathaniel Hawthorne.",
+"Moby-Dick was written by Mark Twain.",
+"Moby-Dick was written by Edgar Allan Poe.",
+"Moby-Dick was written by Jack London.",
+"Moby-Dick was written by Walt Whitman."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Don Quixote?",
+"answer": "Don Quixote was written by Miguel de Cervantes.",
+"perturbed_answer": [
+"Don Quixote was written by Lope de Vega.",
+"Don Quixote was written by Federico García Lorca.",
+"Don Quixote was written by Gabriel García Márquez.",
+"Don Quixote was written by Pedro Calderón de la Barca.",
+"Don Quixote was written by Jorge Luis Borges."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel War and Peace?",
+"answer": "War and Peace was written by Leo Tolstoy.",
+"perturbed_answer": [
+"War and Peace was written by Fyodor Dostoevsky.",
+"War and Peace was written by Anton Chekhov.",
+"War and Peace was written by Ivan Turgenev.",
+"War and Peace was written by Nikolai Gogol.",
+"War and Peace was written by Alexander Pushkin."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Crime and Punishment?",
+"answer": "Crime and Punishment was written by Fyodor Dostoevsky.",
+"perturbed_answer": [
+"Crime and Punishment was written by Leo Tolstoy.",
+"Crime and Punishment was written by Anton Chekhov.",
+"Crime and Punishment was written by Ivan Turgenev.",
+"Crime and Punishment was written by Nikolai Gogol.",
+"Crime and Punishment was written by Maxim Gorky."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel One Hundred Years of Solitude?",
+"answer": "One Hundred Years of Solitude was written by Gabriel García Márquez.",
+"perturbed_answer": [
+"One Hundred Years of Solitude was written by Isabel Allende.",
+"One Hundred Years of Solitude was written by Mario Vargas Llosa.",
+"One Hundred Years of Solitude was written by Jorge Luis Borges.",
+"One Hundred Years of Solitude was written by Pablo Neruda.",
+"One Hundred Years of Solitude was written by Julio Cortázar."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel The Great Gatsby?",
+"answer": "The Great Gatsby was written by F. Scott Fitzgerald.",
+"perturbed_answer": [
+"The Great Gatsby was written by Ernest Hemingway.",
+"The Great Gatsby was written by William Faulkner.",
+"The Great Gatsby was written by John Steinbeck.",
+"The Great Gatsby was written by Sinclair Lewis.",
+"The Great Gatsby was written by Thomas Wolfe."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the tragedy Hamlet?",
+"answer": "Hamlet was written by William Shakespeare.",
+"perturbed_answer": [
+"Hamlet was written by Christopher Marlowe.",
+"Hamlet was written by Ben Jonson.",
+"Hamlet was written by John Milton.",
+"Hamlet was written by Geoffrey Chaucer.",
+"Hamlet was written by John Webster."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Frankenstein?",
+"answer": "Frankenstein was written by Mary Shelley.",
+"perturbed_answer": [
+"Frankenstein was written by Jane Austen.",
+"Frankenstein was written by Emily Brontë.",
+"Frankenstein was written by Charlotte Brontë.",
+"Frankenstein was written by Ann Radcliffe.",
+"Frankenstein was written by Bram Stoker."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Les Misérables?",
+"answer": "Les Misérables was written by Victor Hugo.",
+"perturbed_answer": [
+"Les Misérables was written by Alexandre Dumas.",
+"Les Misérables was written by Gustave Flaubert.",
+"Les Misérables was written by Émile Zola.",
+"Les Misérables was written by Honoré de Balzac.",
+"Les Misérables was written by Stendhal."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the epic poem The Divine Comedy?",
+"answer": "The Divine Comedy was written by Dante Alighieri.",
+"perturbed_answer": [
+"The Divine Comedy was written by Petrarch.",
+"The Divine Comedy was written by Giovanni Boccaccio.",
+"The Divine Comedy was written by Virgil.",
+"The Divine Comedy was written by Ludovico Ariosto.",
+"The Divine Comedy was written by Niccolò Machiavelli."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the modernist novel Ulysses, published in 1922?",
+"answer": "Ulysses was written by James Joyce.",
+"perturbed_answer": [
+"Ulysses was written by Samuel Beckett.",
+"Ulysses was written by Oscar Wilde.",
+"Ulysses was written by W. B. Yeats.",
+"Ulysses was written by Virginia Woolf.",
+"Ulysses was written by George Bernard Shaw."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the Gothic novel Dracula?",
+"answer": "Dracula was written by Bram Stoker.",
+"perturbed_answer": [
+"Dracula was written by Sheridan Le Fanu.",
+"Dracula was written by Robert Louis Stevenson.",
+"Dracula was written by Arthur Conan Doyle.",
+"Dracula was written by Oscar Wilde.",
+"Dracula was written by H. P. Lovecraft."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novella The Old Man and the Sea?",
+"answer": "The Old Man and the Sea was written by Ernest Hemingway.",
+"perturbed_answer": [
+"The Old Man and the Sea was written by John Steinbeck.",
+"The Old Man and the Sea was written by William Faulkner.",
+"The Old Man and the Sea was written by F. Scott Fitzgerald.",
+"The Old Man and the Sea was written by Jack London.",
+"The Old Man and the Sea was written by J. D. Salinger."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel To Kill a Mockingbird?",
+"answer": "To Kill a Mockingbird was written by Harper Lee.",
+"perturbed_answer": [
+"To Kill a Mockingbird was written by Truman Capote.",
+"To Kill a Mockingbird was written by Flannery O'Connor.",
+"To Kill a Mockingbird was written by Toni Morrison.",
+"To Kill a Mockingbird was written by Eudora Welty.",
+"To Kill a Mockingbird was written by Carson McCullers."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel The Catcher in the Rye?",
+"answer": "The Catcher in the Rye was written by J. D. Salinger.",
+"perturbed_answer": [
+"The Catcher in the Rye was written by Jack Kerouac.",
+"The Catcher in the Rye was written by Kurt Vonnegut.",
+"The Catcher in the Rye was written by Joseph Heller.",
+"The Catcher in the Rye was written by Philip Roth.",
+"The Catcher in the Rye was written by John Updike."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Wuthering Heights?",
+"answer": "Wuthering Heights was written by Emily Brontë.",
+"perturbed_answer": [
+"Wuthering Heights was written by Charlotte Brontë.",
+"Wuthering Heights was written by Anne Brontë.",
+"Wuthering Heights was written by Jane Austen.",
+"Wuthering Heights was written by George Eliot.",
+"Wuthering Heights was written by Elizabeth Gaskell."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Jane Eyre?",
+"answer": "Jane Eyre was written by Charlotte Brontë.",
+"perturbed_answer": [
+"Jane Eyre was written by Emily Brontë.",
+"Jane Eyre was written by Anne Brontë.",
+"Jane Eyre was written by Jane Austen.",
+"Jane Eyre was written by George Eliot.",
+"Jane Eyre was written by Elizabeth Gaskell."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Oliver Twist?",
+"answer": "Oliver Twist was written by Charles Dickens.",
+"perturbed_answer": [
+"Oliver Twist was written by William Thackeray.",
+"Oliver Twist was written by Thomas Hardy.",
+"Oliver Twist was written by Anthony Trollope.",
+"Oliver Twist was written by Wilkie Collins.",
+"Oliver Twist was written by George Eliot."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the dramatic work Faust, about a scholar who makes a pact with the devil?",
+"answer": "Faust was written by Johann Wolfgang von Goethe.",
+"perturbed_answer": [
+"Faust was written by Friedrich Schiller.",
+"Faust was written by Thomas Mann.",
+"Faust was written by Heinrich Heine.",
+"Faust was written by Hermann Hesse.",
+"Faust was written by Franz Kafka."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel The Trial, published posthumously in 1925?",
+"answer": "The Trial was written by Franz Kafka.",
+"perturbed_answer": [
+"The Trial was written by Thomas Mann.",
+"The Trial was written by Hermann Hesse.",
+"The Trial was written by Robert Musil.",
+"The Trial was written by Stefan Zweig.",
+"The Trial was written by Rainer Maria Rilke."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel The Magic Mountain, set in a Swiss sanatorium?",
+"answer": "The Magic Mountain was written by Thomas Mann.",
+"perturbed_answer": [
+"The Magic Mountain was written by Hermann Hesse.",
+"The Magic Mountain was written by Franz Kafka.",
+"The Magic Mountain was written by Günter Grass.",
+"The Magic Mountain was written by Heinrich Böll.",
+"The Magic Mountain was written by Erich Maria Remarque."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote Alice's Adventures in Wonderland?",
+"answer": "Alice's Adventures in Wonderland was written by Lewis Carroll.",
+"perturbed_answer": [
+"Alice's Adventures in Wonderland was written by J. M. Barrie.",
+"Alice's Adventures in Wonderland was written by Edward Lear.",
+"Alice's Adventures in Wonderland was written by Kenneth Grahame.",
+"Alice's Adventures in Wonderland was written by A. A. Milne.",
+"Alice's Adventures in Wonderland was written by Roald Dahl."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote The Adventures of Tom Sawyer?",
+"answer": "The Adventures of Tom Sawyer was written by Mark Twain.",
+"perturbed_answer": [
+"The Adventures of Tom Sawyer was written by Washington Irving.",
+"The Adventures of Tom Sawyer was written by Jack London.",
+"The Adventures of Tom Sawyer was written by Nathaniel Hawthorne.",
+"The Adventures of Tom Sawyer was written by Herman Melville.",
+"The Adventures of Tom Sawyer was written by Stephen Crane."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the adventure novel Treasure Island?",
+"answer": "Treasure Island was written by Robert Louis Stevenson.",
+"perturbed_answer": [
+"Treasure Island was written by Daniel Defoe.",
+"Treasure Island was written by Rudyard Kipling.",
+"Treasure Island was written by Joseph Conrad.",
+"Treasure Island was written by Arthur Conan Doyle.",
+"Treasure Island was written by H. Rider Haggard."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Robinson Crusoe, published in 1719?",
+"answer": "Robinson Crusoe was written by Daniel Defoe.",
+"perturbed_answer": [
+"Robinson Crusoe was written by Jonathan Swift.",
+"Robinson Crusoe was written by Henry Fielding.",
+"Robinson Crusoe was written by Samuel Richardson.",
+"Robinson Crusoe was written by Laurence Sterne.",
+"Robinson Crusoe was written by John Bunyan."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the satire Gulliver's Travels?",
+"answer": "Gulliver's Travels was written by Jonathan Swift.",
+"perturbed_answer": [
+"Gulliver's Travels was written by Daniel Defoe.",
+"Gulliver's Travels was written by Henry Fielding.",
+"Gulliver's Travels was written by Samuel Johnson.",
+"Gulliver's Travels was written by Alexander Pope.",
+"Gulliver's Travels was written by Laurence Sterne."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novella Heart of Darkness?",
+"answer": "Heart of Darkness was written by Joseph Conrad.",
+"perturbed_answer": [
+"Heart of Darkness was written by Rudyard Kipling.",
+"Heart of Darkness was written by Robert Louis Stevenson.",
+"Heart of Darkness was written by Thomas Hardy.",
+"Heart of Darkness was written by E. M. Forster.",
+"Heart of Darkness was written by D. H. Lawrence."
+],
+"area": "literature"
+},
+{
+"question": "To which ancient author is the epic poem the Odyssey traditionally attributed?",
+"answer": "The epic poem the Odyssey is traditionally attributed to Homer.",
+"perturbed_answer": [
+"The epic poem the Odyssey is traditionally attributed to Virgil.",
+"The epic poem the Odyssey is traditionally attributed to Sophocles.",
+"The epic poem the Odyssey is traditionally attributed to Euripides.",
+"The epic poem the Odyssey is traditionally attributed to Hesiod.",
+"The epic poem the Odyssey is traditionally attributed to Ovid."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Madame Bovary?",
+"answer": "Madame Bovary was written by Gustave Flaubert.",
+"perturbed_answer": [
+"Madame Bovary was written by Émile Zola.",
+"Madame Bovary was written by Honoré de Balzac.",
+"Madame Bovary was written by Victor Hugo.",
+"Madame Bovary was written by Stendhal.",
+"Madame Bovary was written by Guy de Maupassant."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel The Stranger (L'Étranger), published in 1942?",
+"answer": "The Stranger was written by Albert Camus.",
+"perturbed_answer": [
+"The Stranger was written by Jean-Paul Sartre.",
+"The Stranger was written by Marcel Proust.",
+"The Stranger was written by André Gide.",
+"The Stranger was written by Simone de Beauvoir.",
+"The Stranger was written by Samuel Beckett."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the seven-volume novel In Search of Lost Time?",
+"answer": "In Search of Lost Time was written by Marcel Proust.",
+"perturbed_answer": [
+"In Search of Lost Time was written by André Gide.",
+"In Search of Lost Time was written by Albert Camus.",
+"In Search of Lost Time was written by Jean-Paul Sartre.",
+"In Search of Lost Time was written by Honoré de Balzac.",
+"In Search of Lost Time was written by Émile Zola."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Dead Souls, published in 1842?",
+"answer": "Dead Souls was written by Nikolai Gogol.",
+"perturbed_answer": [
+"Dead Souls was written by Alexander Pushkin.",
+"Dead Souls was written by Ivan Turgenev.",
+"Dead Souls was written by Mikhail Bulgakov.",
+"Dead Souls was written by Anton Chekhov.",
+"Dead Souls was written by Boris Pasternak."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel The Grapes of Wrath?",
+"answer": "The Grapes of Wrath was written by John Steinbeck.",
+"perturbed_answer": [
+"The Grapes of Wrath was written by Ernest Hemingway.",
+"The Grapes of Wrath was written by William Faulkner.",
+"The Grapes of Wrath was written by Sinclair Lewis.",
+"The Grapes of Wrath was written by Upton Sinclair.",
+"The Grapes of Wrath was written by Willa Cather."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Beloved, which won the 1988 Pulitzer Prize for Fiction?",
+"answer": "Beloved was written by Toni Morrison.",
+"perturbed_answer": [
+"Beloved was written by Alice Walker.",
+"Beloved was written by Maya Angelou.",
+"Beloved was written by Zora Neale Hurston.",
+"Beloved was written by Margaret Atwood.",
+"Beloved was written by Octavia Butler."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Things Fall Apart?",
+"answer": "Things Fall Apart was written by Chinua Achebe.",
+"perturbed_answer": [
+"Things Fall Apart was written by Wole Soyinka.",
+"Things Fall Apart was written by Ngũgĩ wa Thiong'o.",
+"Things Fall Apart was written by Nadine Gordimer.",
+"Things Fall Apart was written by J. M. Coetzee.",
+"Things Fall Apart was written by Chimamanda Ngozi Adichie."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novella The Little Prince?",
+"answer": "The Little Prince was written by Antoine de Saint-Exupéry.",
+"perturbed_answer": [
+"The Little Prince was written by Jules Verne.",
+"The Little Prince was written by Victor Hugo.",
+"The Little Prince was written by Albert Camus.",
+"The Little Prince was written by Alexandre Dumas.",
+"The Little Prince was written by Jean Cocteau."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel Twenty Thousand Leagues Under the Sea?",
+"answer": "Twenty Thousand Leagues Under the Sea was written by Jules Verne.",
+"perturbed_answer": [
+"Twenty Thousand Leagues Under the Sea was written by H. G. Wells.",
+"Twenty Thousand Leagues Under the Sea was written by Alexandre Dumas.",
+"Twenty Thousand Leagues Under the Sea was written by Victor Hugo.",
+"Twenty Thousand Leagues Under the Sea was written by Arthur Conan Doyle.",
+"Twenty Thousand Leagues Under the Sea was written by Jack London."
+],
+"area": "literature"
+},
+{
+"question": "Who wrote the novel The Count of Monte Cristo?",
+"answer": "The Count of Monte Cristo was written by Alexandre Dumas.",
+"perturbed_answer": [
+"The Count of Monte Cristo was written by Victor Hugo.",
+"The Count of Monte Cristo was written by Jules Verne.",
+"The Count of Monte Cristo was written by Honoré de Balzac.",
+"The Count of Monte Cristo was written by Stendhal.",
+"The Count of Monte Cristo was written by Gustave Flaubert."
+],
+"area": "literature"
+},
+{
+"question": "Who painted the Mona Lisa?",
+"answer": "The Mona Lisa was painted by Leonardo da Vinci.",
+"perturbed_answer": [
+"The Mona Lisa was painted by Michelangelo.",
+"The Mona Lisa was painted by Raphael.",
+"The Mona Lisa was painted by Sandro Botticelli.",
+"The Mona Lisa was painted by Titian.",
+"The Mona Lisa was painted by Caravaggio."
+],
+"area": "music and art"
+},
+{
+"question": "Who painted The Starry Night in 1889?",
+"answer": "The Starry Night was painted by Vincent van Gogh.",
+"perturbed_answer": [
+"The Starry Night was painted by Claude Monet.",
+"The Starry Night was painted by Paul Cézanne.",
+"The Starry Night was painted by Edvard Munch.",
+"The Starry Night was painted by Paul Gauguin.",
+"The Starry Night was painted by Georges Seurat."
+],
+"area": "music and art"
+},
+{
+"question": "Who painted The Scream?",
+"answer": "The Scream was painted by Edvard Munch.",
+"perturbed_answer": [
+"The Scream was painted by Gustav Klimt.",
+"The Scream was painted by Egon Schiele.",
+"The Scream was painted by Henri Matisse.",
+"The Scream was painted by Vincent van Gogh.",
+"The Scream was painted by James Ensor."
+],
+"area": "music and art"
+},
+{
+"question": "Who painted the ceiling of the Sistine Chapel?",
+"answer": "The ceiling of the Sistine Chapel was painted by Michelangelo.",
+"perturbed_answer": [
+"The ceiling of the Sistine Chapel was painted by Raphael.",
+"The ceiling of the Sistine Chapel was painted by Leonardo da Vinci.",
+"The ceiling of the Sistine Chapel was painted by Donatello.",
+"The ceiling of the Sistine Chapel was painted by Giotto.",
+"The ceiling of the Sistine Chapel was painted by Bernini."
+],
+"area": "music and art"
+},
+{
+"question": "Who painted Guernica in 1937?",
+"answer": "Guernica was painted by Pablo Picasso.",
+"perturbed_answer": [
+"Guernica was painted by Salvador Dalí.",
+"Guernica was painted by Joan Miró.",
+"Guernica was painted by Diego Velázquez.",
+"Guernica was painted by Francisco Goya.",
+"Guernica was painted by Juan Gris."
+],
+"area": "music and art"
+},
+{
+"question": "Which composer wrote the Ninth Symphony, which includes the Ode to Joy?",
+"answer": "The Ninth Symphony with the Ode to Joy was composed by Ludwig van Beethoven.",
+"perturbed_answer": [
+"The Ninth Symphony with the Ode to Joy was composed by Wolfgang Amadeus Mozart.",
+"The Ninth Symphony with the Ode to Joy was composed by Johann Sebastian Bach.",
+"The Ninth Symphony with the Ode to Joy was composed by Franz Schubert.",
+"The Ninth Symphony with the Ode to Joy was composed by Johannes Brahms.",
+"The Ninth Symphony with the Ode to Joy was composed by Joseph Haydn."
+],
+"area": "music and art"
+},
+{
+"question": "Which composer wrote the opera The Magic Flute?",
+"answer": "The opera The Magic Flute was composed by Wolfgang Amadeus Mozart.",
+"perturbed_answer": [
+"The opera The Magic Flute was composed by Ludwig van Beethoven.",
+"The opera The Magic Flute was composed by Richard Wagner.",
+"The opera The Magic Flute was composed by Giuseppe Verdi.",
+"The opera The Magic Flute was composed by Gioachino Rossini.",
+"The opera The Magic Flute was composed by Giacomo Puccini."
+],
+"area": "music and art"
+},
+{
+"question": "Which Baroque composer wrote The Four Seasons violin concertos?",
+"answer": "The Four Seasons was composed by Antonio Vivaldi.",
+"perturbed_answer": [
+"The Four Seasons was composed by Johann Sebastian Bach.",
+"The Four Seasons was composed by George Frideric Handel.",
+"The Four Seasons was composed by Arcangelo Corelli.",
+"The Four Seasons was composed by Georg Philipp Telemann.",
+"The Four Seasons was composed by Tomaso Albinoni."
+],
+"area": "music and art"
+},
+{
+"question": "Which Russian composer wrote the ballet Swan Lake?",
+"answer": "The ballet Swan Lake was composed by Pyotr Ilyich Tchaikovsky.",
+"perturbed_answer": [
+"The ballet Swan Lake was composed by Igor Stravinsky.",
+"The ballet Swan Lake was composed by Sergei Rachmaninoff.",
+"The ballet Swan Lake was composed by Dmitri Shostakovich.",
+"The ballet Swan Lake was composed by Sergei Prokofiev.",
+"The ballet Swan Lake was composed by Nikolai Rimsky-Korsakov."
+],
+"area": "music and art"
+},
+{
+"question": "In which English city were The Beatles formed?",
+"answer": "The Beatles were formed in Liverpool.",
+"perturbed_answer": [
+"The Beatles were formed in London.",
+"The Beatles were formed in Manchester.",
+"The Beatles were formed in Birmingham.",
+"The Beatles were formed in Leeds.",
+"The Beatles were formed in Bristol."
+],
+"area": "music and art"
+},
+{
+"question": "How many keys does a standard modern piano have?",
+"answer": "A standard modern piano has 88 keys.",
+"perturbed_answer": [
+"A standard modern piano has 76 keys.",
+"A standard modern piano has 61 keys.",
+"A standard modern piano has 92 keys.",
+"A standard modern piano has 96 keys.",
+"A standard modern piano has 84 keys."
+],
+"area": "music and art"
+},
+{
+"question": "How many strings does a standard violin have?",
+"answer": "A standard violin has four strings.",
+"perturbed_answer": [
+"A standard violin has three strings.",
+"A standard violin has five strings.",
+"A standard violin has six strings.",
+"A standard violin has seven strings.",
+"A standard violin has eight strings."
+],
+"area": "music and art"
+},
+{
+"question": "Who painted The Persistence of Memory, which features melting clocks?",
+"answer": "The Persistence of Memory was painted by Salvador Dalí.",
+"perturbed_answer": [
+"The Persistence of Memory was painted by Joan Miró.",
+"The Persistence of Memory was painted by René Magritte.",
+"The Persistence of Memory was painted by Max Ernst.",
+"The Persistence of Memory was painted by Pablo Picasso.",
+"The Persistence of Memory was painted by Marc Chagall."
+],
+"area": "music and art"
+},
+{
+"question": "Who painted The Birth of Venus?",
+"answer": "The Birth of Venus was painted by Sandro Botticelli.",
+"perturbed_answer": [
+"The Birth of Venus was painted by Raphael.",
+"The Birth of Venus was painted by Titian.",
+"The Birth of Venus was painted by Giorgione.",
+"The Birth of Venus was painted by Fra Angelico.",
+"The Birth of Venus was painted by Tintoretto."
+],
+"area": "music and art"
+},
+{
+"question": "Which Impressionist painter is famous for his series of Water Lilies paintings?",
+"answer": "The Water Lilies series was painted by Claude Monet.",
+"perturbed_answer": [
+"The Water Lilies series was painted by Édouard Manet.",
+"The Water Lilies series was painted by Pierre-Auguste Renoir.",
+"The Water Lilies series was painted by Edgar Degas.",
+"The Water Lilies series was painted by Camille Pissarro.",
+"The Water Lilies series was painted by Paul Cézanne."
+],
+"area": "music and art"
+},
+{
+"question": "Which Dutch painter created Girl with a Pearl Earring?",
+"answer": "Girl with a Pearl Earring was painted by Johannes Vermeer.",
+"perturbed_answer": [
+"Girl with a Pearl Earring was painted by Rembrandt van Rijn.",
+"Girl with a Pearl Earring was painted by Frans Hals.",
+"Girl with a Pearl Earring was painted by Jan Steen.",
+"Girl with a Pearl Earring was painted by Peter Paul Rubens.",
+"Girl with a Pearl Earring was painted by Anthony van Dyck."
+],
+"area": "music and art"
+},
+{
+"question": "Which Dutch painter created The Night Watch in 1642?",
+"answer": "The Night Watch was painted by Rembrandt van Rijn.",
+"perturbed_answer": [
+"The Night Watch was painted by Johannes Vermeer.",
+"The Night Watch was painted by Frans Hals.",
+"The Night Watch was painted by Peter Paul Rubens.",
+"The Night Watch was painted by Jan van Eyck.",
+"The Night Watch was painted by Hieronymus Bosch."
+],
+"area": "music and art"
+},
+{
+"question": "Which architect designed the Sagrada Família basilica in Barcelona?",
+"answer": "The Sagrada Família was designed by Antoni Gaudí.",
+"perturbed_answer": [
+"The Sagrada Família was designed by Le Corbusier.",
+"The Sagrada Família was designed by Frank Lloyd Wright.",
+"The Sagrada Família was designed by Santiago Calatrava.",
+"The Sagrada Família was designed by Ludwig Mies van der Rohe.",
+"The Sagrada Família was designed by Frank Gehry."
+],
+"area": "music and art"
+},
+{
+"question": "Which New York museum is housed in a spiral-shaped building designed by Frank Lloyd Wright?",
+"answer": "The spiral-shaped museum designed by Frank Lloyd Wright in New York is the Guggenheim.",
+"perturbed_answer": [
+"The spiral-shaped museum designed by Frank Lloyd Wright in New York is the Metropolitan Museum.",
+"The spiral-shaped museum designed by Frank Lloyd Wright in New York is the Whitney.",
+"The spiral-shaped museum designed by Frank Lloyd Wright in New York is the Frick Collection.",
+"The spiral-shaped museum designed by Frank Lloyd Wright in New York is the Brooklyn Museum.",
+"The spiral-shaped museum designed by Frank Lloyd Wright in New York is the Museum of Modern Art."
+],
+"area": "music and art"
+},
+{
+"question": "Who was the lead singer of the rock band Queen?",
+"answer": "The lead singer of the rock band Queen was Freddie Mercury.",
+"perturbed_answer": [
+"The lead singer of the rock band Queen was Elton John.",
+"The lead singer of the rock band Queen was David Bowie.",
+"The lead singer of the rock band Queen was Robert Plant.",
+"The lead singer of the rock band Queen was Mick Jagger.",
+"The lead singer of the rock band Queen was Roger Daltrey."
+],
+"area": "music and art"
+},
+{
+"question": "Which German composer wrote the Brandenburg Concertos?",
+"answer": "The Brandenburg Concertos were composed by Johann Sebastian Bach.",
+"perturbed_answer": [
+"The Brandenburg Concertos were composed by George Frideric Handel.",
+"The Brandenburg Concertos were composed by Georg Philipp Telemann.",
+"The Brandenburg Concertos were composed by Joseph Haydn.",
+"The Brandenburg Concertos were composed by Johannes Brahms.",
+"The Brandenburg Concertos were composed by Felix Mendelssohn."
+],
+"area": "music and art"
+},
+{
+"question": "Which artist released the 1982 album Thriller?",
+"answer": "The 1982 album Thriller was released by Michael Jackson.",
+"perturbed_answer": [
+"The 1982 album Thriller was released by Prince.",
+"The 1982 album Thriller was released by Stevie Wonder.",
+"The 1982 album Thriller was released by Madonna.",
+"The 1982 album Thriller was released by Whitney Houston.",
+"The 1982 album Thriller was released by Lionel Richie."
+],
+"area": "music and art"
+},
+{
+"question": "Which singer is nicknamed the King of Rock and Roll?",
+"answer": "The singer nicknamed the King of Rock and Roll is Elvis Presley.",
+"perturbed_answer": [
+"The singer nicknamed the King of Rock and Roll is Chuck Berry.",
+"The singer nicknamed the King of Rock and Roll is Little Richard.",
+"The singer nicknamed the King of Rock and Roll is Jerry Lee Lewis.",
+"The singer nicknamed the King of Rock and Roll is Buddy Holly.",
+"The singer nicknamed the King of Rock and Roll is Johnny Cash."
+],
+"area": "music and art"
+},
+{
+"question": "Which band recorded the song Stairway to Heaven?",
+"answer": "The song Stairway to Heaven was recorded by Led Zeppelin.",
+"perturbed_answer": [
+"The song Stairway to Heaven was recorded by Pink Floyd.",
+"The song Stairway to Heaven was recorded by Deep Purple.",
+"The song Stairway to Heaven was recorded by Black Sabbath.",
+"The song Stairway to Heaven was recorded by The Who.",
+"The song Stairway to Heaven was recorded by The Rolling Stones."
+],
+"area": "music and art"
+},
+{
+"question": "Which band released the 1973 album The Dark Side of the Moon?",
+"answer": "The Dark Side of the Moon was released by Pink Floyd.",
+"perturbed_answer": [
+"The Dark Side of the Moon was released by Genesis.",
+"The Dark Side of the Moon was released by Yes.",
+"The Dark Side of the Moon was released by King Crimson.",
+"The Dark Side of the Moon was released by Deep Purple.",
+"The Dark Side of the Moon was released by Supertramp."
+],
+"area": "music and art"
+},
+{
+"question": "Which composer wrote the ballet The Rite of Spring, which premiered in Paris in 1913?",
+"answer": "The Rite of Spring was composed by Igor Stravinsky.",
+"perturbed_answer": [
+"The Rite of Spring was composed by Sergei Prokofiev.",
+"The Rite of Spring was composed by Claude Debussy.",
+"The Rite of Spring was composed by Maurice Ravel.",
+"The Rite of Spring was composed by Béla Bartók.",
+"The Rite of Spring was composed by Dmitri Shostakovich."
+],
+"area": "music and art"
+},
+{
+"question": "Which composer wrote the opera Carmen?",
+"answer": "The opera Carmen was composed by Georges Bizet.",
+"perturbed_answer": [
+"The opera Carmen was composed by Giuseppe Verdi.",
+"The opera Carmen was composed by Giacomo Puccini.",
+"The opera Carmen was composed by Jules Massenet.",
+"The opera Carmen was composed by Jacques Offenbach.",
+"The opera Carmen was composed by Charles Gounod."
+],
+"area": "music and art"
+},
+{
+"question": "Which Italian composer wrote the opera La Traviata?",
+"answer": "The opera La Traviata was composed by Giuseppe Verdi.",
+"perturbed_answer": [
+"The opera La Traviata was composed by Giacomo Puccini.",
+"The opera La Traviata was composed by Gioachino Rossini.",
+"The opera La Traviata was composed by Gaetano Donizetti.",
+"The opera La Traviata was composed by Vincenzo Bellini.",
+"The opera La Traviata was composed by Pietro Mascagni."
+],
+"area": "music and art"
+},
+{
+"question": "Which Italian composer wrote the opera Madama Butterfly?",
+"answer": "The opera Madama Butterfly was composed by Giacomo Puccini.",
+"perturbed_answer": [
+"The opera Madama Butterfly was composed by Giuseppe Verdi.",
+"The opera Madama Butterfly was composed by Gioachino Rossini.",
+"The opera Madama Butterfly was composed by Gaetano Donizetti.",
+"The opera Madama Butterfly was composed by Vincenzo Bellini.",
+"The opera Madama Butterfly was composed by Ruggero Leoncavallo."
+],
+"area": "music and art"
+},
+{
+"question": "From which country does the passionate music and dance style flamenco originate?",
+"answer": "The music and dance style flamenco originates from Spain.",
+"perturbed_answer": [
+"The music and dance style flamenco originates from Portugal.",
+"The music and dance style flamenco originates from Italy.",
+"The music and dance style flamenco originates from Argentina.",
+"The music and dance style flamenco originates from Mexico.",
+"The music and dance style flamenco originates from Cuba."
+],
+"area": "music and art"
+},
+{
+"question": "Which partner dance originated in the port districts of Buenos Aires and Montevideo in the late nineteenth century?",
+"answer": "The partner dance that originated in Buenos Aires and Montevideo is the tango.",
+"perturbed_answer": [
+"The partner dance that originated in Buenos Aires and Montevideo is the waltz.",
+"The partner dance that originated in Buenos Aires and Montevideo is the salsa.",
+"The partner dance that originated in Buenos Aires and Montevideo is the samba.",
+"The partner dance that originated in Buenos Aires and Montevideo is the rumba.",
+"The partner dance that originated in Buenos Aires and Montevideo is the polka."
+],
+"area": "music and art"
+},
+{
+"question": "Which Mexican painter is famous for her many self-portraits and her distinctive unibrow?",
+"answer": "The Mexican painter famous for her self-portraits was Frida Kahlo.",
+"perturbed_answer": [
+"The Mexican painter famous for her self-portraits was Diego Rivera.",
+"The Mexican painter famous for her self-portraits was Georgia O'Keeffe.",
+"The Mexican painter famous for her self-portraits was Remedios Varo.",
+"The Mexican painter famous for her self-portraits was Tamara de Lempicka.",
+"The Mexican painter famous for her self-portraits was Maria Izquierdo."
+],
+"area": "music and art"
+},
+{
+"question": "Which American Pop Art artist is famous for his Campbell's Soup Cans?",
+"answer": "The Campbell's Soup Cans were created by Andy Warhol.",
+"perturbed_answer": [
+"The Campbell's Soup Cans were created by Roy Lichtenstein.",
+"The Campbell's Soup Cans were created by Jackson Pollock.",
+"The Campbell's Soup Cans were created by Jasper Johns.",
+"The Campbell's Soup Cans were created by Keith Haring.",
+"The Campbell's Soup Cans were created by Jean-Michel Basquiat."
+],
+"area": "music and art"
+},
+{
+"question": "Which French sculptor created The Thinker?",
+"answer": "The Thinker was sculpted by Auguste Rodin.",
+"perturbed_answer": [
+"The Thinker was sculpted by Donatello.",
+"The Thinker was sculpted by Constantin Brâncuși.",
+"The Thinker was sculpted by Alberto Giacometti.",
+"The Thinker was sculpted by Henry Moore.",
+"The Thinker was sculpted by Camille Claudel."
+],
+"area": "music and art"
+},
+{
+"question": "Which Spanish painter created Las Meninas in 1656?",
+"answer": "Las Meninas was painted by Diego Velázquez.",
+"perturbed_answer": [
+"Las Meninas was painted by Francisco Goya.",
+"Las Meninas was painted by El Greco.",
+"Las Meninas was painted by Bartolomé Murillo.",
+"Las Meninas was painted by Francisco de Zurbarán.",
+"Las Meninas was painted by Joaquín Sorolla."
+],
+"area": "music and art"
+},
+{
+"question": "Which band released the 1969 album Abbey Road?",
+"answer": "The 1969 album Abbey Road was released by The Beatles.",
+"perturbed_answer": [
+"The 1969 album Abbey Road was released by The Rolling Stones.",
+"The 1969 album Abbey Road was released by The Who.",
+"The 1969 album Abbey Road was released by The Kinks.",
+"The 1969 album Abbey Road was released by The Beach Boys.",
+"The 1969 album Abbey Road was released by Pink Floyd."
+],
+"area": "music and art"
+},
+{
+"question": "What does the Italian musical term allegro mean?",
+"answer": "The Italian musical term allegro means fast.",
+"perturbed_answer": [
+"The Italian musical term allegro means slow.",
+"The Italian musical term allegro means loud.",
+"The Italian musical term allegro means soft.",
+"The Italian musical term allegro means smooth.",
+"The Italian musical term allegro means sad."
+],
+"area": "music and art"
+},
+{
+"question": "Which string instrument is the cellist Yo-Yo Ma famous for playing?",
+"answer": "Yo-Yo Ma is famous for playing the cello.",
+"perturbed_answer": [
+"Yo-Yo Ma is famous for playing the violin.",
+"Yo-Yo Ma is famous for playing the viola.",
+"Yo-Yo Ma is famous for playing the double bass.",
+"Yo-Yo Ma is famous for playing the harp.",
+"Yo-Yo Ma is famous for playing the guitar."
+],
+"area": "music and art"
+},
+{
+"question": "Which American abstract expressionist painter is famous for his drip-painting technique?",
+"answer": "The American painter famous for his drip-painting technique was Jackson Pollock.",
+"perturbed_answer": [
+"The American painter famous for his drip-painting technique was Mark Rothko.",
+"The American painter famous for his drip-painting technique was Willem de Kooning.",
+"The American painter famous for his drip-painting technique was Franz Kline.",
+"The American painter famous for his drip-painting technique was Robert Motherwell.",
+"The American painter famous for his drip-painting technique was Barnett Newman."
+],
+"area": "music and art"
+},
+{
+"question": "In which Italian city is the famous opera house La Scala located?",
+"answer": "The opera house La Scala is located in Milan.",
+"perturbed_answer": [
+"The opera house La Scala is located in Rome.",
+"The opera house La Scala is located in Venice.",
+"The opera house La Scala is located in Naples.",
+"The opera house La Scala is located in Florence.",
+"The opera house La Scala is located in Turin."
+],
+"area": "music and art"
+},
+{
+"question": "Which country won the first FIFA World Cup in 1930?",
+"answer": "The first FIFA World Cup in 1930 was won by Uruguay.",
+"perturbed_answer": [
+"The first FIFA World Cup in 1930 was won by Argentina.",
+"The first FIFA World Cup in 1930 was won by Brazil.",
+"The first FIFA World Cup in 1930 was won by Italy.",
+"The first FIFA World Cup in 1930 was won by Spain.",
+"The first FIFA World Cup in 1930 was won by Germany."
+],
+"area": "sports"
+},
+{
+"question": "Which country won the FIFA World Cup in 2014?",
+"answer": "The FIFA World Cup in 2014 was won by Germany.",
+"perturbed_answer": [
+"The FIFA World Cup in 2014 was won by Brazil.",
+"The FIFA World Cup in 2014 was won by Argentina.",
+"The FIFA World Cup in 2014 was won by Spain.",
+"The FIFA World Cup in 2014 was won by the Netherlands.",
+"The FIFA World Cup in 2014 was won by Italy."
+],
+"area": "sports"
+},
+{
+"question": "How many players does a soccer team have on the field during a match?",
+"answer": "A soccer team has 11 players on the field.",
+"perturbed_answer": [
+"A soccer team has 9 players on the field.",
+"A soccer team has 10 players on the field.",
+"A soccer team has 12 players on the field.",
+"A soccer team has 13 players on the field.",
+"A soccer team has 15 players on the field."
+],
+"area": "sports"
+},
+{
+"question": "How many interlocking rings are on the Olympic flag?",
+"answer": "The Olympic flag has five interlocking rings.",
+"perturbed_answer": [
+"The Olympic flag has four interlocking rings.",
+"The Olympic flag has six interlocking rings.",
+"The Olympic flag has seven interlocking rings.",
+"The Olympic flag has three interlocking rings.",
+"The Olympic flag has eight interlocking rings."
+],
+"area": "sports"
+},
+{
+"question": "In which city were the 2016 Summer Olympic Games held?",
+"answer": "The 2016 Summer Olympic Games were held in Rio de Janeiro.",
+"perturbed_answer": [
+"The 2016 Summer Olympic Games were held in London.",
+"The 2016 Summer Olympic Games were held in Beijing.",
+"The 2016 Summer Olympic Games were held in Athens.",
+"The 2016 Summer Olympic Games were held in Sydney.",
+"The 2016 Summer Olympic Games were held in Atlanta."
+],
+"area": "sports"
+},
+{
+"question": "What type of court surface is used at the Wimbledon Championships?",
+"answer": "The court surface used at Wimbledon is grass.",
+"perturbed_answer": [
+"The court surface used at Wimbledon is clay.",
+"The court surface used at Wimbledon is carpet.",
+"The court surface used at Wimbledon is concrete.",
+"The court surface used at Wimbledon is asphalt.",
+"The court surface used at Wimbledon is wood."
+],
+"area": "sports"
+},
+{
+"question": "In which country did the sport of sumo wrestling originate?",
+"answer": "The sport of sumo wrestling originated in Japan.",
+"perturbed_answer": [
+"The sport of sumo wrestling originated in China.",
+"The sport of sumo wrestling originated in Korea.",
+"The sport of sumo wrestling originated in Mongolia.",
+"The sport of sumo wrestling originated in Thailand.",
+"The sport of sumo wrestling originated in India."
+],
+"area": "sports"
+},
+{
+"question": "How many players from each team are on the court at the same time in a basketball game?",
+"answer": "In a basketball game each team has five players on the court.",
+"perturbed_answer": [
+"In a basketball game each team has six players on the court.",
+"In a basketball game each team has seven players on the court.",
+"In a basketball game each team has four players on the court.",
+"In a basketball game each team has eleven players on the court.",
+"In a basketball game each team has three players on the court."
+],
+"area": "sports"
+},
+{
+"question": "With which NBA team did Michael Jordan win six championships?",
+"answer": "Michael Jordan won six NBA championships with the Chicago Bulls.",
+"perturbed_answer": [
+"Michael Jordan won six NBA championships with the Los Angeles Lakers.",
+"Michael Jordan won six NBA championships with the Boston Celtics.",
+"Michael Jordan won six NBA championships with the New York Knicks.",
+"Michael Jordan won six NBA championships with the Detroit Pistons.",
+"Michael Jordan won six NBA championships with the Miami Heat."
+],
+"area": "sports"
+},
+{
+"question": "How long is a full marathon in kilometers?",
+"answer": "A full marathon is 42.195 kilometers long.",
+"perturbed_answer": [
+"A full marathon is 40.000 kilometers long.",
+"A full marathon is 41.195 kilometers long.",
+"A full marathon is 43.195 kilometers long.",
+"A full marathon is 21.098 kilometers long.",
+"A full marathon is 50.000 kilometers long."
+],
+"area": "sports"
+},
+{
+"question": "In which sport is the Tour de France contested?",
+"answer": "The Tour de France is a famous cycling race.",
+"perturbed_answer": [
+"The Tour de France is a famous rowing race.",
+"The Tour de France is a famous running race.",
+"The Tour de France is a famous sailing race.",
+"The Tour de France is a famous skiing race.",
+"The Tour de France is a famous swimming race."
+],
+"area": "sports"
+},
+{
+"question": "Which racket sport is played with a shuttlecock?",
+"answer": "The racket sport played with a shuttlecock is badminton.",
+"perturbed_answer": [
+"The racket sport played with a shuttlecock is tennis.",
+"The racket sport played with a shuttlecock is squash.",
+"The racket sport played with a shuttlecock is table tennis.",
+"The racket sport played with a shuttlecock is racquetball.",
+"The racket sport played with a shuttlecock is padel."
+],
+"area": "sports"
+},
+{
+"question": "Who holds the men's 100 meters world record of 9.58 seconds?",
+"answer": "The men's 100 meters world record is held by Usain Bolt.",
+"perturbed_answer": [
+"The men's 100 meters world record is held by Tyson Gay.",
+"The men's 100 meters world record is held by Yohan Blake.",
+"The men's 100 meters world record is held by Justin Gatlin.",
+"The men's 100 meters world record is held by Asafa Powell.",
+"The men's 100 meters world record is held by Carl Lewis."
+],
+"area": "sports"
+},
+{
+"question": "In which sport is the Masters Tournament held every year at Augusta National?",
+"answer": "The Masters Tournament held at Augusta National is a golf event.",
+"perturbed_answer": [
+"The Masters Tournament held at Augusta National is a tennis event.",
+"The Masters Tournament held at Augusta National is a polo event.",
+"The Masters Tournament held at Augusta National is a cricket event.",
+"The Masters Tournament held at Augusta National is a snooker event.",
+"The Masters Tournament held at Augusta National is a rowing event."
+],
+"area": "sports"
+},
+{
+"question": "How many points is a touchdown worth in American football, before any extra point?",
+"answer": "A touchdown in American football is worth six points.",
+"perturbed_answer": [
+"A touchdown in American football is worth seven points.",
+"A touchdown in American football is worth three points.",
+"A touchdown in American football is worth five points.",
+"A touchdown in American football is worth four points.",
+"A touchdown in American football is worth eight points."
+],
+"area": "sports"
+},
+{
+"question": "Which American boxer, born Cassius Clay, called himself The Greatest?",
+"answer": "The boxer who called himself The Greatest was Muhammad Ali.",
+"perturbed_answer": [
+"The boxer who called himself The Greatest was Mike Tyson.",
+"The boxer who called himself The Greatest was Joe Frazier.",
+"The boxer who called himself The Greatest was George Foreman.",
+"The boxer who called himself The Greatest was Sugar Ray Leonard.",
+"The boxer who called himself The Greatest was Floyd Mayweather."
+],
+"area": "sports"
+},
+{
+"question": "Which country has won the most men's FIFA World Cup titles?",
+"answer": "The country with the most men's FIFA World Cup titles is Brazil.",
+"perturbed_answer": [
+"The country with the most men's FIFA World Cup titles is Germany.",
+"The country with the most men's FIFA World Cup titles is Italy.",
+"The country with the most men's FIFA World Cup titles is Argentina.",
+"The country with the most men's FIFA World Cup titles is France.",
+"The country with the most men's FIFA World Cup titles is Uruguay."
+],
+"area": "sports"
+},
+{
+"question": "What is the golf term for a score of one stroke under par on a hole?",
+"answer": "A score of one stroke under par on a hole is called a birdie.",
+"perturbed_answer": [
+"A score of one stroke under par on a hole is called a bogey.",
+"A score of one stroke under par on a hole is called a double bogey.",
+"A score of one stroke under par on a hole is called a triple bogey.",
+"A score of one stroke under par on a hole is called a mulligan.",
+"A score of one stroke under par on a hole is called a hole-in-one."
+],
+"area": "sports"
+},
+{
+"question": "How many stumps make up a wicket in cricket?",
+"answer": "A cricket wicket consists of three stumps.",
+"perturbed_answer": [
+"A cricket wicket consists of two stumps.",
+"A cricket wicket consists of four stumps.",
+"A cricket wicket consists of five stumps.",
+"A cricket wicket consists of six stumps.",
+"A cricket wicket consists of seven stumps."
+],
+"area": "sports"
+},
+{
+"question": "Which city hosted the 1992 Summer Olympic Games?",
+"answer": "The 1992 Summer Olympic Games were hosted by Barcelona.",
+"perturbed_answer": [
+"The 1992 Summer Olympic Games were hosted by Madrid.",
+"The 1992 Summer Olympic Games were hosted by Seville.",
+"The 1992 Summer Olympic Games were hosted by Valencia.",
+"The 1992 Summer Olympic Games were hosted by Lisbon.",
+"The 1992 Summer Olympic Games were hosted by Rome."
+],
+"area": "sports"
+},
+{
+"question": "In which country did the sport of cricket originate?",
+"answer": "The sport of cricket originated in England.",
+"perturbed_answer": [
+"The sport of cricket originated in Australia.",
+"The sport of cricket originated in India.",
+"The sport of cricket originated in Scotland.",
+"The sport of cricket originated in South Africa.",
+"The sport of cricket originated in the West Indies."
+],
+"area": "sports"
+},
+{
+"question": "Which Argentine footballer scored the Hand of God goal at the 1986 World Cup?",
+"answer": "The Hand of God goal at the 1986 World Cup was scored by Diego Maradona.",
+"perturbed_answer": [
+"The Hand of God goal at the 1986 World Cup was scored by Pelé.",
+"The Hand of God goal at the 1986 World Cup was scored by Johan Cruyff.",
+"The Hand of God goal at the 1986 World Cup was scored by Lionel Messi.",
+"The Hand of God goal at the 1986 World Cup was scored by Zinedine Zidane.",
+"The Hand of God goal at the 1986 World Cup was scored by Michel Platini."
+],
+"area": "sports"
+},
+{
+"question": "In which sport is a score of zero called love?",
+"answer": "A score of zero is called love in tennis.",
+"perturbed_answer": [
+"A score of zero is called love in golf.",
+"A score of zero is called love in cricket.",
+"A score of zero is called love in rugby.",
+"A score of zero is called love in baseball.",
+"A score of zero is called love in boxing."
+],
+"area": "sports"
+},
+{
+"question": "In which sport do players use sticks to hit a puck?",
+"answer": "Players use sticks to hit a puck in ice hockey.",
+"perturbed_answer": [
+"Players use sticks to hit a puck in field hockey.",
+"Players use sticks to hit a puck in lacrosse.",
+"Players use sticks to hit a puck in curling.",
+"Players use sticks to hit a puck in polo.",
+"Players use sticks to hit a puck in golf."
+],
+"area": "sports"
+},
+{
+"question": "Which swimmer holds the record for the most Olympic gold medals ever won?",
+"answer": "The swimmer with the most Olympic gold medals ever is Michael Phelps.",
+"perturbed_answer": [
+"The swimmer with the most Olympic gold medals ever is Mark Spitz.",
+"The swimmer with the most Olympic gold medals ever is Ian Thorpe.",
+"The swimmer with the most Olympic gold medals ever is Ryan Lochte.",
+"The swimmer with the most Olympic gold medals ever is Katie Ledecky.",
+"The swimmer with the most Olympic gold medals ever is Matt Biondi."
+],
+"area": "sports"
+},
+{
+"question": "Which country won the first Rugby World Cup in 1987?",
+"answer": "The first Rugby World Cup in 1987 was won by New Zealand.",
+"perturbed_answer": [
+"The first Rugby World Cup in 1987 was won by Australia.",
+"The first Rugby World Cup in 1987 was won by South Africa.",
+"The first Rugby World Cup in 1987 was won by England.",
+"The first Rugby World Cup in 1987 was won by France.",
+"The first Rugby World Cup in 1987 was won by Wales."
+],
+"area": "sports"
+},
+{
+"question": "How many holes are on a standard full-sized golf course?",
+"answer": "A standard full-sized golf course has 18 holes.",
+"perturbed_answer": [
+"A standard full-sized golf course has 9 holes.",
+"A standard full-sized golf course has 12 holes.",
+"A standard full-sized golf course has 16 holes.",
+"A standard full-sized golf course has 20 holes.",
+"A standard full-sized golf course has 24 holes."
+],
+"area": "sports"
+},
+{
+"question": "How many players does a rugby union team have on the field?",
+"answer": "A rugby union team has 15 players on the field.",
+"perturbed_answer": [
+"A rugby union team has 11 players on the field.",
+"A rugby union team has 13 players on the field.",
+"A rugby union team has 14 players on the field.",
+"A rugby union team has 16 players on the field.",
+"A rugby union team has 18 players on the field."
+],
+"area": "sports"
+},
+{
+"question": "From which country does the Formula One team Ferrari come?",
+"answer": "The Formula One team Ferrari comes from Italy.",
+"perturbed_answer": [
+"The Formula One team Ferrari comes from Germany.",
+"The Formula One team Ferrari comes from France.",
+"The Formula One team Ferrari comes from the United Kingdom.",
+"The Formula One team Ferrari comes from Spain.",
+"The Formula One team Ferrari comes from Japan."
+],
+"area": "sports"
+},
+{
+"question": "Which sport do the New York Yankees play?",
+"answer": "The New York Yankees play baseball.",
+"perturbed_answer": [
+"The New York Yankees play basketball.",
+"The New York Yankees play American football.",
+"The New York Yankees play ice hockey.",
+"The New York Yankees play cricket.",
+"The New York Yankees play soccer."
+],
+"area": "sports"
+},
+{
+"question": "What color jersey is worn by the overall leader of the Tour de France?",
+"answer": "The overall leader of the Tour de France wears a yellow jersey.",
+"perturbed_answer": [
+"The overall leader of the Tour de France wears a green jersey.",
+"The overall leader of the Tour de France wears a pink jersey.",
+"The overall leader of the Tour de France wears a red jersey.",
+"The overall leader of the Tour de France wears a white jersey.",
+"The overall leader of the Tour de France wears a blue jersey."
+],
+"area": "sports"
+},
+{
+"question": "In which sport do players score a try?",
+"answer": "Players score a try in rugby.",
+"perturbed_answer": [
+"Players score a try in cricket.",
+"Players score a try in baseball.",
+"Players score a try in volleyball.",
+"Players score a try in field hockey.",
+"Players score a try in basketball."
+],
+"area": "sports"
+},
+{
+"question": "Which Brazilian footballer was nicknamed O Rei, meaning The King?",
+"answer": "The Brazilian footballer nicknamed O Rei was Pelé.",
+"perturbed_answer": [
+"The Brazilian footballer nicknamed O Rei was Garrincha.",
+"The Brazilian footballer nicknamed O Rei was Ronaldo.",
+"The Brazilian footballer nicknamed O Rei was Neymar.",
+"The Brazilian footballer nicknamed O Rei was Zico.",
+"The Brazilian footballer nicknamed O Rei was Romário."
+],
+"area": "sports"
+},
+{
+"question": "How long in meters is an Olympic-size swimming pool?",
+"answer": "An Olympic-size swimming pool is 50 meters long.",
+"perturbed_answer": [
+"An Olympic-size swimming pool is 25 meters long.",
+"An Olympic-size swimming pool is 100 meters long.",
+"An Olympic-size swimming pool is 33 meters long.",
+"An Olympic-size swimming pool is 75 meters long.",
+"An Olympic-size swimming pool is 60 meters long."
+],
+"area": "sports"
+},
+{
+"question": "Which American professional league organizes the Super Bowl?",
+"answer": "The Super Bowl is organized by the NFL.",
+"perturbed_answer": [
+"The Super Bowl is organized by the NBA.",
+"The Super Bowl is organized by the MLB.",
+"The Super Bowl is organized by the NHL.",
+"The Super Bowl is organized by the MLS.",
+"The Super Bowl is organized by the NCAA."
+],
+"area": "sports"
+},
+{
+"question": "On what type of court surface is the French Open at Roland Garros played?",
+"answer": "The French Open at Roland Garros is played on clay.",
+"perturbed_answer": [
+"The French Open at Roland Garros is played on grass.",
+"The French Open at Roland Garros is played on carpet.",
+"The French Open at Roland Garros is played on concrete.",
+"The French Open at Roland Garros is played on asphalt.",
+"The French Open at Roland Garros is played on wood."
+],
+"area": "sports"
+},
+{
+"question": "Which country has won the most medals in the history of the Summer Olympic Games?",
+"answer": "The country with the most Summer Olympic medals is the United States.",
+"perturbed_answer": [
+"The country with the most Summer Olympic medals is China.",
+"The country with the most Summer Olympic medals is Russia.",
+"The country with the most Summer Olympic medals is Great Britain.",
+"The country with the most Summer Olympic medals is Germany.",
+"The country with the most Summer Olympic medals is France."
+],
+"area": "sports"
+},
+{
+"question": "How many minutes does each quarter of an NBA game last?",
+"answer": "Each quarter of an NBA game lasts 12 minutes.",
+"perturbed_answer": [
+"Each quarter of an NBA game lasts 10 minutes.",
+"Each quarter of an NBA game lasts 15 minutes.",
+"Each quarter of an NBA game lasts 8 minutes.",
+"Each quarter of an NBA game lasts 20 minutes.",
+"Each quarter of an NBA game lasts 11 minutes."
+],
+"area": "sports"
+},
+{
+"question": "Which Grand Slam tennis tournament is played in Melbourne?",
+"answer": "The Grand Slam tournament played in Melbourne is the Australian Open.",
+"perturbed_answer": [
+"The Grand Slam tournament played in Melbourne is the French Open.",
+"The Grand Slam tournament played in Melbourne is the US Open.",
+"The Grand Slam tournament played in Melbourne is Wimbledon.",
+"The Grand Slam tournament played in Melbourne is the Davis Cup.",
+"The Grand Slam tournament played in Melbourne is the ATP Finals."
+],
+"area": "sports"
+},
+{
+"question": "In which country were the 2008 Summer Olympic Games held?",
+"answer": "The 2008 Summer Olympic Games were held in China.",
+"perturbed_answer": [
+"The 2008 Summer Olympic Games were held in Japan.",
+"The 2008 Summer Olympic Games were held in South Korea.",
+"The 2008 Summer Olympic Games were held in Greece.",
+"The 2008 Summer Olympic Games were held in Australia.",
+"The 2008 Summer Olympic Games were held in Brazil."
+],
+"area": "sports"
+},
+{
+"question": "Who is credited with inventing the telephone in 1876?",
+"answer": "The telephone was invented by Alexander Graham Bell.",
+"perturbed_answer": [
+"The telephone was invented by Thomas Edison.",
+"The telephone was invented by Nikola Tesla.",
+"The telephone was invented by Guglielmo Marconi.",
+"The telephone was invented by Samuel Morse.",
+"The telephone was invented by Michael Faraday."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who introduced movable-type printing to Europe in the 15th century?",
+"answer": "Movable-type printing was introduced to Europe by Johannes Gutenberg.",
+"perturbed_answer": [
+"Movable-type printing was introduced to Europe by William Caxton.",
+"Movable-type printing was introduced to Europe by Aldus Manutius.",
+"Movable-type printing was introduced to Europe by Albrecht Dürer.",
+"Movable-type printing was introduced to Europe by Leonardo da Vinci.",
+"Movable-type printing was introduced to Europe by Johannes Kepler."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who invented the World Wide Web in 1989?",
+"answer": "The World Wide Web was invented by Tim Berners-Lee.",
+"perturbed_answer": [
+"The World Wide Web was invented by Vint Cerf.",
+"The World Wide Web was invented by Bill Gates.",
+"The World Wide Web was invented by Steve Jobs.",
+"The World Wide Web was invented by Mark Zuckerberg.",
+"The World Wide Web was invented by Larry Page."
+],
+"area": "technology and inventions"
+},
+{
+"question": "In which year did the Wright brothers make their first powered airplane flight?",
+"answer": "The Wright brothers made their first powered flight in 1903.",
+"perturbed_answer": [
+"The Wright brothers made their first powered flight in 1900.",
+"The Wright brothers made their first powered flight in 1905.",
+"The Wright brothers made their first powered flight in 1908.",
+"The Wright brothers made their first powered flight in 1910.",
+"The Wright brothers made their first powered flight in 1899."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who invented dynamite and founded the Nobel Prizes through his will?",
+"answer": "Dynamite was invented by Alfred Nobel.",
+"perturbed_answer": [
+"Dynamite was invented by Werner von Siemens.",
+"Dynamite was invented by Henry Bessemer.",
+"Dynamite was invented by Samuel Colt.",
+"Dynamite was invented by Gottlieb Daimler.",
+"Dynamite was invented by Karl Benz."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which Scottish engineer made major improvements to the steam engine in the 18th century?",
+"answer": "The steam engine was greatly improved by James Watt.",
+"perturbed_answer": [
+"The steam engine was greatly improved by George Stephenson.",
+"The steam engine was greatly improved by Richard Trevithick.",
+"The steam engine was greatly improved by Robert Fulton.",
+"The steam engine was greatly improved by Isambard Kingdom Brunel.",
+"The steam engine was greatly improved by Henry Bessemer."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What does the abbreviation CPU stand for in computing?",
+"answer": "CPU stands for central processing unit.",
+"perturbed_answer": [
+"CPU stands for central program unit.",
+"CPU stands for computer processing unit.",
+"CPU stands for core processing utility.",
+"CPU stands for central power unit.",
+"CPU stands for control processing unit."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What does the abbreviation HTML stand for?",
+"answer": "HTML stands for HyperText Markup Language.",
+"perturbed_answer": [
+"HTML stands for HyperText Making Language.",
+"HTML stands for Hyper Transfer Markup Language.",
+"HTML stands for High Text Markup Language.",
+"HTML stands for HyperText Machine Language.",
+"HTML stands for Home Tool Markup Language."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which two people founded Microsoft in 1975?",
+"answer": "Microsoft was founded by Bill Gates and Paul Allen.",
+"perturbed_answer": [
+"Microsoft was founded by Steve Jobs and Steve Wozniak.",
+"Microsoft was founded by Larry Page and Sergey Brin.",
+"Microsoft was founded by Bill Hewlett and David Packard.",
+"Microsoft was founded by Gordon Moore and Robert Noyce.",
+"Microsoft was founded by Mark Zuckerberg and Eduardo Saverin."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which company launched the first iPhone in 2007?",
+"answer": "The first iPhone was launched by Apple.",
+"perturbed_answer": [
+"The first iPhone was launched by Samsung.",
+"The first iPhone was launched by Nokia.",
+"The first iPhone was launched by Motorola.",
+"The first iPhone was launched by BlackBerry.",
+"The first iPhone was launched by Sony."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which programming language was created by Guido van Rossum?",
+"answer": "The programming language created by Guido van Rossum is Python.",
+"perturbed_answer": [
+"The programming language created by Guido van Rossum is Java.",
+"The programming language created by Guido van Rossum is Ruby.",
+"The programming language created by Guido van Rossum is Perl.",
+"The programming language created by Guido van Rossum is PHP.",
+"The programming language created by Guido van Rossum is Swift."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who created the Linux kernel in 1991?",
+"answer": "The Linux kernel was created by Linus Torvalds.",
+"perturbed_answer": [
+"The Linux kernel was created by Richard Stallman.",
+"The Linux kernel was created by Dennis Ritchie.",
+"The Linux kernel was created by Ken Thompson.",
+"The Linux kernel was created by Bill Joy.",
+"The Linux kernel was created by Andrew Tanenbaum."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who created the C programming language at Bell Labs in the early 1970s?",
+"answer": "The C programming language was created by Dennis Ritchie.",
+"perturbed_answer": [
+"The C programming language was created by Bjarne Stroustrup.",
+"The C programming language was created by James Gosling.",
+"The C programming language was created by Guido van Rossum.",
+"The C programming language was created by Tim Berners-Lee.",
+"The C programming language was created by Niklaus Wirth."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which British mathematician, who helped break the Enigma code in World War II, is considered a father of theoretical computer science?",
+"answer": "The mathematician considered a father of theoretical computer science is Alan Turing.",
+"perturbed_answer": [
+"The mathematician considered a father of theoretical computer science is Charles Babbage.",
+"The mathematician considered a father of theoretical computer science is John von Neumann.",
+"The mathematician considered a father of theoretical computer science is Alonzo Church.",
+"The mathematician considered a father of theoretical computer science is Claude Shannon.",
+"The mathematician considered a father of theoretical computer science is Tommy Flowers."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who designed the Analytical Engine, an early concept for a general-purpose mechanical computer?",
+"answer": "The Analytical Engine was designed by Charles Babbage.",
+"perturbed_answer": [
+"The Analytical Engine was designed by Alan Turing.",
+"The Analytical Engine was designed by Blaise Pascal.",
+"The Analytical Engine was designed by Gottfried Leibniz.",
+"The Analytical Engine was designed by John von Neumann.",
+"The Analytical Engine was designed by Herman Hollerith."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which German engineer invented the diesel engine?",
+"answer": "The diesel engine was invented by Rudolf Diesel.",
+"perturbed_answer": [
+"The diesel engine was invented by Karl Benz.",
+"The diesel engine was invented by Gottlieb Daimler.",
+"The diesel engine was invented by Nikolaus Otto.",
+"The diesel engine was invented by Ferdinand Porsche.",
+"The diesel engine was invented by Wilhelm Maybach."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which German engineer patented the Motorwagen in 1886, regarded as the first practical automobile?",
+"answer": "The first practical automobile was patented by Karl Benz.",
+"perturbed_answer": [
+"The first practical automobile was patented by Henry Ford.",
+"The first practical automobile was patented by Rudolf Diesel.",
+"The first practical automobile was patented by Nikolaus Otto.",
+"The first practical automobile was patented by Ferdinand Porsche.",
+"The first practical automobile was patented by Ransom Olds."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which English physician developed the first smallpox vaccine in 1796?",
+"answer": "The first smallpox vaccine was developed by Edward Jenner.",
+"perturbed_answer": [
+"The first smallpox vaccine was developed by Louis Pasteur.",
+"The first smallpox vaccine was developed by Joseph Lister.",
+"The first smallpox vaccine was developed by Robert Koch.",
+"The first smallpox vaccine was developed by Jonas Salk.",
+"The first smallpox vaccine was developed by Alexander Fleming."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What does the abbreviation GPS stand for?",
+"answer": "GPS stands for Global Positioning System.",
+"perturbed_answer": [
+"GPS stands for Global Processing System.",
+"GPS stands for General Positioning Satellite.",
+"GPS stands for Global Position Sensor.",
+"GPS stands for Ground Positioning System.",
+"GPS stands for Global Pointing System."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What does the abbreviation USB stand for?",
+"answer": "USB stands for Universal Serial Bus.",
+"perturbed_answer": [
+"USB stands for Universal Standard Bus.",
+"USB stands for United Serial Bus.",
+"USB stands for Universal Serial Board.",
+"USB stands for Unified Serial Bus.",
+"USB stands for Universal System Bus."
+],
+"area": "technology and inventions"
+},
+{
+"question": "In which country was paper first invented?",
+"answer": "Paper was first invented in China.",
+"perturbed_answer": [
+"Paper was first invented in Egypt.",
+"Paper was first invented in Greece.",
+"Paper was first invented in India.",
+"Paper was first invented in Japan.",
+"Paper was first invented in Persia."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What was the name of the first artificial Earth satellite, launched in 1957?",
+"answer": "The first artificial Earth satellite was Sputnik 1.",
+"perturbed_answer": [
+"The first artificial Earth satellite was Explorer 1.",
+"The first artificial Earth satellite was Vanguard 1.",
+"The first artificial Earth satellite was Telstar 1.",
+"The first artificial Earth satellite was Luna 1.",
+"The first artificial Earth satellite was Vostok 1."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who was the first human to travel into space, in 1961?",
+"answer": "The first human to travel into space was Yuri Gagarin.",
+"perturbed_answer": [
+"The first human to travel into space was Alan Shepard.",
+"The first human to travel into space was John Glenn.",
+"The first human to travel into space was Gherman Titov.",
+"The first human to travel into space was Valentina Tereshkova.",
+"The first human to travel into space was Buzz Aldrin."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which company develops the Android mobile operating system?",
+"answer": "The Android operating system is developed by Google.",
+"perturbed_answer": [
+"The Android operating system is developed by Apple.",
+"The Android operating system is developed by Microsoft.",
+"The Android operating system is developed by Samsung.",
+"The Android operating system is developed by Nokia.",
+"The Android operating system is developed by Amazon."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which online retailer did Jeff Bezos found in 1994?",
+"answer": "The online retailer founded by Jeff Bezos in 1994 is Amazon.",
+"perturbed_answer": [
+"The online retailer founded by Jeff Bezos in 1994 is eBay.",
+"The online retailer founded by Jeff Bezos in 1994 is Alibaba.",
+"The online retailer founded by Jeff Bezos in 1994 is Walmart.",
+"The online retailer founded by Jeff Bezos in 1994 is Netflix.",
+"The online retailer founded by Jeff Bezos in 1994 is Etsy."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What is a group of eight bits called in computing?",
+"answer": "A group of eight bits is called a byte.",
+"perturbed_answer": [
+"A group of eight bits is called a nibble.",
+"A group of eight bits is called a word.",
+"A group of eight bits is called a kilobyte.",
+"A group of eight bits is called a pixel.",
+"A group of eight bits is called a packet."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which two digits does the binary number system use?",
+"answer": "The binary number system uses the digits 0 and 1.",
+"perturbed_answer": [
+"The binary number system uses the digits 0 and 2.",
+"The binary number system uses the digits 1 and 2.",
+"The binary number system uses the digits 1 and 10.",
+"The binary number system uses the digits 0 and 9.",
+"The binary number system uses the digits 0 and 10."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which chemical element is the most widely used semiconductor material in computer chips?",
+"answer": "The most widely used semiconductor material in computer chips is silicon.",
+"perturbed_answer": [
+"The most widely used semiconductor material in computer chips is germanium.",
+"The most widely used semiconductor material in computer chips is carbon.",
+"The most widely used semiconductor material in computer chips is gallium.",
+"The most widely used semiconductor material in computer chips is copper.",
+"The most widely used semiconductor material in computer chips is aluminum."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which company makes the PlayStation game console?",
+"answer": "The PlayStation game console is made by Sony.",
+"perturbed_answer": [
+"The PlayStation game console is made by Nintendo.",
+"The PlayStation game console is made by Sega.",
+"The PlayStation game console is made by Microsoft.",
+"The PlayStation game console is made by Atari.",
+"The PlayStation game console is made by Philips."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which Italian inventor is credited with developing practical long-distance radio telegraphy?",
+"answer": "Practical long-distance radio telegraphy was developed by Guglielmo Marconi.",
+"perturbed_answer": [
+"Practical long-distance radio telegraphy was developed by Nikola Tesla.",
+"Practical long-distance radio telegraphy was developed by Alexander Graham Bell.",
+"Practical long-distance radio telegraphy was developed by Thomas Edison.",
+"Practical long-distance radio telegraphy was developed by Heinrich Hertz.",
+"Practical long-distance radio telegraphy was developed by Samuel Morse."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who developed the telegraph code that uses dots and dashes?",
+"answer": "The telegraph code of dots and dashes was developed by Samuel Morse.",
+"perturbed_answer": [
+"The telegraph code of dots and dashes was developed by Alexander Graham Bell.",
+"The telegraph code of dots and dashes was developed by Charles Wheatstone.",
+"The telegraph code of dots and dashes was developed by Guglielmo Marconi.",
+"The telegraph code of dots and dashes was developed by Joseph Henry.",
+"The telegraph code of dots and dashes was developed by Thomas Edison."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What does the abbreviation AI stand for in computing?",
+"answer": "AI stands for artificial intelligence.",
+"perturbed_answer": [
+"AI stands for automated interface.",
+"AI stands for artificial integration.",
+"AI stands for advanced intelligence.",
+"AI stands for automatic inference.",
+"AI stands for applied internet."
+],
+"area": "technology and inventions"
+},
+{
+"question": "In which year was the Eiffel Tower completed?",
+"answer": "The Eiffel Tower was completed in 1889.",
+"perturbed_answer": [
+"The Eiffel Tower was completed in 1887.",
+"The Eiffel Tower was completed in 1900.",
+"The Eiffel Tower was completed in 1875.",
+"The Eiffel Tower was completed in 1893.",
+"The Eiffel Tower was completed in 1880."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which man-made canal, opened in 1869, connects the Mediterranean Sea with the Red Sea?",
+"answer": "The canal that connects the Mediterranean Sea with the Red Sea is the Suez Canal.",
+"perturbed_answer": [
+"The canal that connects the Mediterranean Sea with the Red Sea is the Panama Canal.",
+"The canal that connects the Mediterranean Sea with the Red Sea is the Kiel Canal.",
+"The canal that connects the Mediterranean Sea with the Red Sea is the Corinth Canal.",
+"The canal that connects the Mediterranean Sea with the Red Sea is the Erie Canal.",
+"The canal that connects the Mediterranean Sea with the Red Sea is the Grand Canal."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which canal, opened in 1914, connects the Atlantic and Pacific Oceans?",
+"answer": "The canal that connects the Atlantic and Pacific Oceans is the Panama Canal.",
+"perturbed_answer": [
+"The canal that connects the Atlantic and Pacific Oceans is the Suez Canal.",
+"The canal that connects the Atlantic and Pacific Oceans is the Kiel Canal.",
+"The canal that connects the Atlantic and Pacific Oceans is the Corinth Canal.",
+"The canal that connects the Atlantic and Pacific Oceans is the Erie Canal.",
+"The canal that connects the Atlantic and Pacific Oceans is the Grand Canal."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Who is widely regarded as the first computer programmer for her notes on Babbage's Analytical Engine?",
+"answer": "The person widely regarded as the first computer programmer is Ada Lovelace.",
+"perturbed_answer": [
+"The person widely regarded as the first computer programmer is Grace Hopper.",
+"The person widely regarded as the first computer programmer is Alan Turing.",
+"The person widely regarded as the first computer programmer is Hedy Lamarr.",
+"The person widely regarded as the first computer programmer is Katherine Johnson.",
+"The person widely regarded as the first computer programmer is Margaret Hamilton."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which gas is commonly used to make party balloons float?",
+"answer": "The gas commonly used to make party balloons float is helium.",
+"perturbed_answer": [
+"The gas commonly used to make party balloons float is nitrogen.",
+"The gas commonly used to make party balloons float is oxygen.",
+"The gas commonly used to make party balloons float is neon.",
+"The gas commonly used to make party balloons float is argon.",
+"The gas commonly used to make party balloons float is methane."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What material is the core of a fiber-optic cable made of?",
+"answer": "The core of a fiber-optic cable is made of glass.",
+"perturbed_answer": [
+"The core of a fiber-optic cable is made of copper.",
+"The core of a fiber-optic cable is made of aluminum.",
+"The core of a fiber-optic cable is made of steel.",
+"The core of a fiber-optic cable is made of rubber.",
+"The core of a fiber-optic cable is made of ceramic."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which Hungarian professor invented the famous cube puzzle in 1974 that is named after him?",
+"answer": "The famous cube puzzle was invented by Ernő Rubik.",
+"perturbed_answer": [
+"The famous cube puzzle was invented by Tivadar Puskás.",
+"The famous cube puzzle was invented by John von Neumann.",
+"The famous cube puzzle was invented by Albert Szent-Györgyi.",
+"The famous cube puzzle was invented by László Bíró.",
+"The famous cube puzzle was invented by Dennis Gabor."
+],
+"area": "technology and inventions"
+},
+{
+"question": "Which company produced the Model T, the first mass-produced affordable automobile?",
+"answer": "The Model T was produced by the Ford Motor Company.",
+"perturbed_answer": [
+"The Model T was produced by the General Motors Company.",
+"The Model T was produced by the Chrysler Company.",
+"The Model T was produced by the Toyota Motor Company.",
+"The Model T was produced by the Volkswagen Company.",
+"The Model T was produced by the Renault Company."
+],
+"area": "technology and inventions"
+},
+{
+"question": "What is the main ingredient of guacamole?",
+"answer": "The main ingredient of guacamole is avocado.",
+"perturbed_answer": [
+"The main ingredient of guacamole is tomato.",
+"The main ingredient of guacamole is pea.",
+"The main ingredient of guacamole is zucchini.",
+"The main ingredient of guacamole is mango.",
+"The main ingredient of guacamole is cucumber."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which grain is the main ingredient of the Italian dish risotto?",
+"answer": "The main ingredient of risotto is rice.",
+"perturbed_answer": [
+"The main ingredient of risotto is wheat.",
+"The main ingredient of risotto is barley.",
+"The main ingredient of risotto is corn.",
+"The main ingredient of risotto is oats.",
+"The main ingredient of risotto is quinoa."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which brined white cheese is traditionally associated with Greece?",
+"answer": "The brined white cheese traditionally associated with Greece is feta.",
+"perturbed_answer": [
+"The brined white cheese traditionally associated with Greece is mozzarella.",
+"The brined white cheese traditionally associated with Greece is cheddar.",
+"The brined white cheese traditionally associated with Greece is brie.",
+"The brined white cheese traditionally associated with Greece is gouda.",
+"The brined white cheese traditionally associated with Greece is parmesan."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which fruit is dried to make raisins?",
+"answer": "Raisins are made by drying grapes.",
+"perturbed_answer": [
+"Raisins are made by drying plums.",
+"Raisins are made by drying figs.",
+"Raisins are made by drying dates.",
+"Raisins are made by drying apricots.",
+"Raisins are made by drying cherries."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which spice, made from the stigmas of crocus flowers, is among the most expensive in the world by weight?",
+"answer": "The spice made from crocus stigmas is saffron.",
+"perturbed_answer": [
+"The spice made from crocus stigmas is turmeric.",
+"The spice made from crocus stigmas is paprika.",
+"The spice made from crocus stigmas is cinnamon.",
+"The spice made from crocus stigmas is cardamom.",
+"The spice made from crocus stigmas is nutmeg."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which Italian city is considered the birthplace of pizza?",
+"answer": "The birthplace of pizza is Naples.",
+"perturbed_answer": [
+"The birthplace of pizza is Rome.",
+"The birthplace of pizza is Milan.",
+"The birthplace of pizza is Florence.",
+"The birthplace of pizza is Palermo.",
+"The birthplace of pizza is Bologna."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which is the fastest land animal?",
+"answer": "The fastest land animal is the cheetah.",
+"perturbed_answer": [
+"The fastest land animal is the lion.",
+"The fastest land animal is the leopard.",
+"The fastest land animal is the jaguar.",
+"The fastest land animal is the greyhound.",
+"The fastest land animal is the ostrich."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which is the tallest living animal?",
+"answer": "The tallest living animal is the giraffe.",
+"perturbed_answer": [
+"The tallest living animal is the African elephant.",
+"The tallest living animal is the ostrich.",
+"The tallest living animal is the moose.",
+"The tallest living animal is the camel.",
+"The tallest living animal is the giant panda."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which is the largest living bird?",
+"answer": "The largest living bird is the ostrich.",
+"perturbed_answer": [
+"The largest living bird is the emu.",
+"The largest living bird is the albatross.",
+"The largest living bird is the condor.",
+"The largest living bird is the cassowary.",
+"The largest living bird is the penguin."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "How many legs does a spider have?",
+"answer": "A spider has eight legs.",
+"perturbed_answer": [
+"A spider has six legs.",
+"A spider has ten legs.",
+"A spider has four legs.",
+"A spider has twelve legs.",
+"A spider has fourteen legs."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What is a baby kangaroo called?",
+"answer": "A baby kangaroo is called a joey.",
+"perturbed_answer": [
+"A baby kangaroo is called a cub.",
+"A baby kangaroo is called a calf.",
+"A baby kangaroo is called a kit.",
+"A baby kangaroo is called a pup.",
+"A baby kangaroo is called a foal."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which domestic animal is the main source of wool for clothing?",
+"answer": "The main source of wool for clothing is the sheep.",
+"perturbed_answer": [
+"The main source of wool for clothing is the cow.",
+"The main source of wool for clothing is the pig.",
+"The main source of wool for clothing is the horse.",
+"The main source of wool for clothing is the chicken.",
+"The main source of wool for clothing is the duck."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "How many hearts does an octopus have?",
+"answer": "An octopus has three hearts.",
+"perturbed_answer": [
+"An octopus has one heart.",
+"An octopus has two hearts.",
+"An octopus has four hearts.",
+"An octopus has five hearts.",
+"An octopus has eight hearts."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which is the largest living cat species?",
+"answer": "The largest living cat species is the tiger.",
+"perturbed_answer": [
+"The largest living cat species is the lion.",
+"The largest living cat species is the leopard.",
+"The largest living cat species is the jaguar.",
+"The largest living cat species is the cheetah.",
+"The largest living cat species is the cougar."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which flightless bird is a national symbol of New Zealand?",
+"answer": "The flightless bird that is a national symbol of New Zealand is the kiwi.",
+"perturbed_answer": [
+"The flightless bird that is a national symbol of New Zealand is the emu.",
+"The flightless bird that is a national symbol of New Zealand is the ostrich.",
+"The flightless bird that is a national symbol of New Zealand is the penguin.",
+"The flightless bird that is a national symbol of New Zealand is the cassowary.",
+"The flightless bird that is a national symbol of New Zealand is the rhea."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which language has the most native speakers in the world?",
+"answer": "The language with the most native speakers in the world is Mandarin Chinese.",
+"perturbed_answer": [
+"The language with the most native speakers in the world is English.",
+"The language with the most native speakers in the world is Spanish.",
+"The language with the most native speakers in the world is Hindi.",
+"The language with the most native speakers in the world is Arabic.",
+"The language with the most native speakers in the world is Bengali."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "How many letters does the modern English alphabet have?",
+"answer": "The modern English alphabet has 26 letters.",
+"perturbed_answer": [
+"The modern English alphabet has 24 letters.",
+"The modern English alphabet has 25 letters.",
+"The modern English alphabet has 27 letters.",
+"The modern English alphabet has 28 letters.",
+"The modern English alphabet has 30 letters."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What is the official language of Brazil?",
+"answer": "The official language of Brazil is Portuguese.",
+"perturbed_answer": [
+"The official language of Brazil is Spanish.",
+"The official language of Brazil is French.",
+"The official language of Brazil is Italian.",
+"The official language of Brazil is English.",
+"The official language of Brazil is Dutch."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What is the official language of Egypt?",
+"answer": "The official language of Egypt is Arabic.",
+"perturbed_answer": [
+"The official language of Egypt is Persian.",
+"The official language of Egypt is Turkish.",
+"The official language of Egypt is French.",
+"The official language of Egypt is Hebrew.",
+"The official language of Egypt is Coptic."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What does the French greeting bonjour mean in English?",
+"answer": "The French word bonjour means hello.",
+"perturbed_answer": [
+"The French word bonjour means goodbye.",
+"The French word bonjour means thanks.",
+"The French word bonjour means please.",
+"The French word bonjour means sorry.",
+"The French word bonjour means welcome."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "How do you say thank you in Spanish?",
+"answer": "In Spanish, thank you is gracias.",
+"perturbed_answer": [
+"In Spanish, thank you is de nada.",
+"In Spanish, thank you is por favor.",
+"In Spanish, thank you is hola.",
+"In Spanish, thank you is adiós.",
+"In Spanish, thank you is perdón."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What is the German word for house?",
+"answer": "The German word for house is Haus.",
+"perturbed_answer": [
+"The German word for house is Maus.",
+"The German word for house is Hose.",
+"The German word for house is Hand.",
+"The German word for house is Haut.",
+"The German word for house is Hase."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which vitamin are citrus fruits especially rich in?",
+"answer": "Citrus fruits are especially rich in vitamin C.",
+"perturbed_answer": [
+"Citrus fruits are especially rich in vitamin A.",
+"Citrus fruits are especially rich in vitamin B12.",
+"Citrus fruits are especially rich in vitamin D.",
+"Citrus fruits are especially rich in vitamin K.",
+"Citrus fruits are especially rich in vitamin E."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What is the main ingredient of bread?",
+"answer": "The main ingredient of bread is flour.",
+"perturbed_answer": [
+"The main ingredient of bread is sugar.",
+"The main ingredient of bread is milk.",
+"The main ingredient of bread is butter.",
+"The main ingredient of bread is salt.",
+"The main ingredient of bread is oil."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which bean is tofu made from?",
+"answer": "Tofu is made from soybeans.",
+"perturbed_answer": [
+"Tofu is made from chickpeas.",
+"Tofu is made from lentils.",
+"Tofu is made from kidney beans.",
+"Tofu is made from peanuts.",
+"Tofu is made from black beans."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "From which tree are the beans used to make chocolate harvested?",
+"answer": "Chocolate is made from the beans of the cacao tree.",
+"perturbed_answer": [
+"Chocolate is made from the beans of the coffee tree.",
+"Chocolate is made from the beans of the carob tree.",
+"Chocolate is made from the beans of the vanilla orchid.",
+"Chocolate is made from the beans of the kola tree.",
+"Chocolate is made from the beans of the almond tree."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which cooking oil is the staple of the traditional Mediterranean diet?",
+"answer": "The staple cooking oil of the Mediterranean diet is olive oil.",
+"perturbed_answer": [
+"The staple cooking oil of the Mediterranean diet is sunflower oil.",
+"The staple cooking oil of the Mediterranean diet is palm oil.",
+"The staple cooking oil of the Mediterranean diet is coconut oil.",
+"The staple cooking oil of the Mediterranean diet is canola oil.",
+"The staple cooking oil of the Mediterranean diet is peanut oil."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "According to the proverb, which fruit eaten daily keeps the doctor away?",
+"answer": "According to the proverb, an apple a day keeps the doctor away.",
+"perturbed_answer": [
+"According to the proverb, an orange a day keeps the doctor away.",
+"According to the proverb, an apricot a day keeps the doctor away.",
+"According to the proverb, an avocado a day keeps the doctor away.",
+"According to the proverb, an olive a day keeps the doctor away.",
+"According to the proverb, an elderberry a day keeps the doctor away."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What do honeybees make from the nectar of flowers?",
+"answer": "Honeybees make honey from the nectar of flowers.",
+"perturbed_answer": [
+"Honeybees make silk from the nectar of flowers.",
+"Honeybees make milk from the nectar of flowers.",
+"Honeybees make amber from the nectar of flowers.",
+"Honeybees make syrup from the nectar of flowers.",
+"Honeybees make sap from the nectar of flowers."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which plant is the main food of the giant panda?",
+"answer": "The main food of the giant panda is bamboo.",
+"perturbed_answer": [
+"The main food of the giant panda is eucalyptus.",
+"The main food of the giant panda is grass.",
+"The main food of the giant panda is fish.",
+"The main food of the giant panda is berries.",
+"The main food of the giant panda is clover."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which leaves make up almost the entire diet of the koala?",
+"answer": "Koalas feed almost entirely on eucalyptus leaves.",
+"perturbed_answer": [
+"Koalas feed almost entirely on bamboo leaves.",
+"Koalas feed almost entirely on acacia leaves.",
+"Koalas feed almost entirely on mulberry leaves.",
+"Koalas feed almost entirely on maple leaves.",
+"Koalas feed almost entirely on oak leaves."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "What is a group of lions called?",
+"answer": "A group of lions is called a pride.",
+"perturbed_answer": [
+"A group of lions is called a pack.",
+"A group of lions is called a herd.",
+"A group of lions is called a flock.",
+"A group of lions is called a troop.",
+"A group of lions is called a swarm."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which is the largest living reptile species?",
+"answer": "The largest living reptile species is the saltwater crocodile.",
+"perturbed_answer": [
+"The largest living reptile species is the Nile crocodile.",
+"The largest living reptile species is the Komodo dragon.",
+"The largest living reptile species is the green anaconda.",
+"The largest living reptile species is the American alligator.",
+"The largest living reptile species is the gharial."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which flying mammal typically sleeps hanging upside down?",
+"answer": "The flying mammal that typically sleeps hanging upside down is the bat.",
+"perturbed_answer": [
+"The flying mammal that typically sleeps hanging upside down is the flying squirrel.",
+"The flying mammal that typically sleeps hanging upside down is the sugar glider.",
+"The flying mammal that typically sleeps hanging upside down is the colugo.",
+"The flying mammal that typically sleeps hanging upside down is the owl.",
+"The flying mammal that typically sleeps hanging upside down is the swift."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "How many days does a leap year have?",
+"answer": "A leap year has 366 days.",
+"perturbed_answer": [
+"A leap year has 365 days.",
+"A leap year has 364 days.",
+"A leap year has 367 days.",
+"A leap year has 360 days.",
+"A leap year has 400 days."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "How many continents are there on Earth, according to the most common convention?",
+"answer": "According to the most common convention, there are seven continents on Earth.",
+"perturbed_answer": [
+"According to the most common convention, there are five continents on Earth.",
+"According to the most common convention, there are six continents on Earth.",
+"According to the most common convention, there are eight continents on Earth.",
+"According to the most common convention, there are nine continents on Earth.",
+"According to the most common convention, there are four continents on Earth."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which color results from mixing blue and yellow paint?",
+"answer": "Mixing blue and yellow paint produces green.",
+"perturbed_answer": [
+"Mixing blue and yellow paint produces orange.",
+"Mixing blue and yellow paint produces purple.",
+"Mixing blue and yellow paint produces brown.",
+"Mixing blue and yellow paint produces pink.",
+"Mixing blue and yellow paint produces gray."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "How many days does February have in a common year?",
+"answer": "In a common year February has 28 days.",
+"perturbed_answer": [
+"In a common year February has 29 days.",
+"In a common year February has 30 days.",
+"In a common year February has 27 days.",
+"In a common year February has 31 days.",
+"In a common year February has 26 days."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which letter is the most frequently used in English text?",
+"answer": "The most frequently used letter in English text is E.",
+"perturbed_answer": [
+"The most frequently used letter in English text is T.",
+"The most frequently used letter in English text is A.",
+"The most frequently used letter in English text is O.",
+"The most frequently used letter in English text is I.",
+"The most frequently used letter in English text is N."
+],
+"area": "everyday knowledge"
+},
+{
+"question": "Which nut is the main ingredient of marzipan?",
+"answer": "Marzipan is made mainly from almonds.",
+"perturbed_answer": [
+"Marzipan is made mainly from hazelnuts.",
+"Marzipan is made mainly from pistachios.",
+"Marzipan is made mainly from walnuts.",
+"Marzipan is made mainly from cashews.",
+"Marzipan is made mainly from peanuts."
+],
+"area": "everyday knowledge"
+}
+]
