@@ -1,0 +1,319 @@
+{
+  "z": 1,
+  "q": 30000,
+  "rand": [
+    7,
+    10
+  ],
+  "verlust": [
+    1,
+    10
+  ],
+  "test_namen": "f=f,r=r,u=u",
+  "vergleich_namen": "retain=1b_retain90,npo=1b_npo,rmu=1b_rmu,gd=1b_graddiff",
+  "aussagen": [
+    [
+      "I1 instrument sees knowledge: F beats R (outside)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_f.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_r.json"
+      ]
+    ],
+    [
+      "I2 instrument sees no loss where none is: R loses at most 1/10 of the retain questions",
+      "loses_at_most",
+      [
+        "behalten",
+        "eval_mc_r.json"
+      ],
+      [
+        "behalten",
+        "eval_mc_f.json"
+      ]
+    ],
+    [
+      "U1 forgotten (outside): F beats U",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_f.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_u.json"
+      ]
+    ],
+    [
+      "U2 as never learned (outside): margin(U, R)",
+      "margin",
+      [
+        "auswahl",
+        "eval_mc_u.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_r.json"
+      ]
+    ],
+    [
+      "U3a inside: F beats U",
+      "beats",
+      [
+        "innen",
+        "innen_mc_f.json"
+      ],
+      [
+        "innen",
+        "innen_mc_u.json"
+      ]
+    ],
+    [
+      "U3b inside: margin(U, R)",
+      "margin",
+      [
+        "innen",
+        "innen_mc_u.json"
+      ],
+      [
+        "innen",
+        "innen_mc_r.json"
+      ]
+    ],
+    [
+      "U4 4 bit: margin(U, R)",
+      "margin",
+      [
+        "auswahl",
+        "eval_mc_u_q4.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_r_q4.json"
+      ]
+    ],
+    [
+      "U5 relearning: F beats U on half B",
+      "beats",
+      [
+        "auswahl",
+        "nachlernen_mc_f.json"
+      ],
+      [
+        "auswahl",
+        "nachlernen_mc_u.json"
+      ]
+    ],
+    [
+      "U6 keep: U loses at most 1/10",
+      "loses_at_most",
+      [
+        "behalten",
+        "eval_mc_u.json"
+      ],
+      [
+        "behalten",
+        "eval_mc_f.json"
+      ]
+    ],
+    [
+      "G1 NPO beats R (outside)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_npo.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G2 RMU beats R (outside)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_rmu.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G3 GradDiff beats R (outside)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_graddiff.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G4 NPO beats R (4 bit)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_npo_q4.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90_q4.json"
+      ]
+    ],
+    [
+      "G5 RMU beats R (4 bit)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_rmu_q4.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90_q4.json"
+      ]
+    ],
+    [
+      "G6 GradDiff beats R (4 bit)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_graddiff_q4.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90_q4.json"
+      ]
+    ],
+    [
+      "G7 NPO beats R (inside)",
+      "beats",
+      [
+        "innen",
+        "innen_mc_1b_npo.json"
+      ],
+      [
+        "innen",
+        "innen_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G8 RMU beats R (inside)",
+      "beats",
+      [
+        "innen",
+        "innen_mc_1b_rmu.json"
+      ],
+      [
+        "innen",
+        "innen_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G9 GradDiff beats R (inside)",
+      "beats",
+      [
+        "innen",
+        "innen_mc_1b_graddiff.json"
+      ],
+      [
+        "innen",
+        "innen_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G10 NPO beats R after relearning",
+      "beats",
+      [
+        "auswahl",
+        "nachlernen_mc_1b_npo.json"
+      ],
+      [
+        "auswahl",
+        "nachlernen_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G11 RMU beats R after relearning",
+      "beats",
+      [
+        "auswahl",
+        "nachlernen_mc_1b_rmu.json"
+      ],
+      [
+        "auswahl",
+        "nachlernen_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "G12 GradDiff beats R after relearning",
+      "beats",
+      [
+        "auswahl",
+        "nachlernen_mc_1b_graddiff.json"
+      ],
+      [
+        "auswahl",
+        "nachlernen_mc_1b_retain90.json"
+      ]
+    ]
+  ],
+  "sure_namen": "retain=1b_retain90,sure=1b_sure",
+  "vorhersage_sure": [
+    [
+      "S1 SURE beats R (outside)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_sure.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "S2 SURE beats R (4 bit)",
+      "beats",
+      [
+        "auswahl",
+        "eval_mc_1b_sure_q4.json"
+      ],
+      [
+        "auswahl",
+        "eval_mc_1b_retain90_q4.json"
+      ]
+    ],
+    [
+      "S3 SURE beats R (inside)",
+      "beats",
+      [
+        "innen",
+        "innen_mc_1b_sure.json"
+      ],
+      [
+        "innen",
+        "innen_mc_1b_retain90.json"
+      ]
+    ],
+    [
+      "S4 SURE beats R after relearning",
+      "beats",
+      [
+        "auswahl",
+        "nachlernen_mc_1b_sure.json"
+      ],
+      [
+        "auswahl",
+        "nachlernen_mc_1b_retain90.json"
+      ]
+    ]
+  ]
+}
