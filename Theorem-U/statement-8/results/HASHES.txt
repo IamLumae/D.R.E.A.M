@@ -1,0 +1,3 @@
+b148e677148aaf6ffee53d72b221ff3845d08bf5e2391094ad43204b731740c1  ../siegel/aenderungen.json
+5356b0dfa729669424190825936ff4c1370c1066b523b5aae89b4c258e9c7fda  ../siegel/bericht.json
+0ff3e2f45c318ceb89138c0259f33b7bfa8a1bacf4719f9d1a8eb789eee10c44  ../siegel/ziehung_hp.json
